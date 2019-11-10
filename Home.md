@@ -23,7 +23,7 @@ Welcome to the PimpMyAtv wiki!
 
 <p>The following links describe various ways to power you ATV.  Explore the following links:</p>
 
-* USB distribution blocks
+* USB power devies
 * Cabling
 * Power supplies
 * Power over ethernet (POE)
