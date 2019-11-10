@@ -12,3 +12,6 @@ How-to links
 * [Instructables.com](https://www.instructables.com/id/Controlling-Any-Device-Using-a-Raspberry-Pi-and-a-/)
 * [openhomeautomation.net](https://openhomeautomation.net/control-a-relay-from-anywhere-using-the-raspberry-pi)
 * [Sainsmart.com](https://www.sainsmart.com/products/8-channel-5v-relay-module) has documentation on their product page outlining use of their relay
+
+Software
+* [pigpio to control led](https://metacpan.org/pod/RPi::PIGPIO#Seneric-switch-/-relay)
