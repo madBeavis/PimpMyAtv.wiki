@@ -18,7 +18,7 @@ Picture:
 
 # Board outside of case
 
-If you don’t mind your devices being out of the cases, you can do a setup like the following few pictures.  If you need the Legos, try [eBricks](http://ebricks.com) website.
+If you don’t mind your devices being out of the cases, you can do a setup like the following few pictures.  If you need the Legos, try [eBricks](http://www.ebricksonline.com) website.
 
 Picture:
 * https://discordapp.com/channels/465247740553592832/590787129458688000/609514577851318492
