@@ -25,7 +25,7 @@ Welcome to the PimpMyAtv wiki!
 
 * [USB Power Devices](https://github.com/madBeavis/PimpMyAtv/wiki/USB-Power-Devices)
 * [Cabling](https://github.com/madBeavis/PimpMyAtv/wiki/Cabling)
-* Power supplies
+* [Power supplies](https://github.com/madBeavis/PimpMyAtv/wiki/Power-Supplies)
 * Power over ethernet (POE)
 
 ***
