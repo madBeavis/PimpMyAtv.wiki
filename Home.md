@@ -36,5 +36,5 @@ Welcome to the PimpMyAtv wiki!
 
 * [Passive](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#passive-cooling)
 * [Heatsinks](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#heatsinks)
-* [Outside of case](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#board-outside-of-case)
+* [Boards outside of case](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#board-outside-of-case)
 * [On case fans](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#fan-on-case)
