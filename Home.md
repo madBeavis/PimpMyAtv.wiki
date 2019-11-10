@@ -13,8 +13,23 @@ Welcome to the PimpMyAtv wiki!
 <h1>Safety</h1>
 <p>An unsafe set is just wrong.  You will invest a substantial amount of time, energy and money into obtaining and running a setup.  Spend some time to buy quality equipment that won't go up in smoke and burn your place down.  Determine electrical requirements for your setup, don't just daisy chain multiple cheap power strips together and hope for the best.</p>
 <p>Your environment can also impact your setup.  Animals can do all sorts of silly things with electronics, i.e. get tangled in them, urinate on them and chew on cords.  Offspring can wreak all sorts of havoc.</p>
-<ul>
-  <li>[Do not do this](https://discordapp.com/channels/465247740553592832/590787129458688000/638359898169802762)</li>
-</ul>
 
-[Do not do this](https://discordapp.com/channels/465247740553592832/590787129458688000/638359898169802762)
+* [Do not do this!](https://discordapp.com/channels/465247740553592832/590787129458688000/638359898169802762)
+
+***
+
+<h1>Powering devices</h1>
+<p>An ATV comes with a power brick you put in the outlet and then hookup up to your device.  However, you are not limited to using the stock power option provided to you.  This may work for a few devices, but quickly becomes unwieldy when you increase your device count, big power strips could be unbecoming depending on your situation and goals.  The power port on the back of your ATV is likely 5.5mm x 2.1mm barrel connector, although they may also be listed as 5.5mm x 2.5mm.</p>
+
+<p>The following links describe various ways to power you ATV.  Explore the following links:</p>
+* 
+
+***
+
+<h1>Cooling devices</h1>
+<p>Heat is detrimental to your devices.  Some unlucky folks have had them catch on fire.  Higher temperatures will cause throttling and instability, which will not help your mapping process.  Although the cases have holes in them, they are not suitable for proper cooling.  Approaches from passive to active have been utilized.</p>
+<p>The following links describe a few methods that have been utilized to cool devices:</p>
+* Passive
+* Heatsinks
+* Removing cases
+* In case fans
