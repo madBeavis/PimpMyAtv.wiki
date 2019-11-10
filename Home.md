@@ -7,7 +7,7 @@ This is designed as a beginner’s guide to accessories and modifications for An
 
 The goal of this guide is to provide beginners with ideas for creating a safe and efficient setup that works well.  I have wasted money getting to the setup that I use, i.e. 20+ USB A-A cables that I won’t ever use again.  I would have bought USB-barrel if I was aware of them  If you have an idea, feel free to submit it, so that others can benefit from your experience.  Your mileage may vary - it is up to you to research the products that will work best in your situation.
 
-Never forget the axiom of "a happy wife is a happy life".  Many tolerate our various levels of Pokémon engagement.  Don't piss them off with a half cocked setup that is a mess in our home.
+Never forget the axiom of "a happy wife is a happy life".  Many tolerate our various levels of Pokémon engagement.  Don't piss them off with a half cocked setup that is a mess in your home.
 
 ***
 
