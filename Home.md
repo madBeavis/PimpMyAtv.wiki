@@ -43,3 +43,7 @@ The following links describe a few methods that have been utilized to cool devic
 * [Heatsinks](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#heatsinks)
 * [Boards outside of case](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#board-outside-of-case)
 * [On case fans](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#fan-on-case)
+
+# Example setups
+
+There is a page dedicated to setups, head on over to the page and have a look.
