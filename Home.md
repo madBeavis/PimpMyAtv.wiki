@@ -16,3 +16,5 @@ Welcome to the PimpMyAtv wiki!
 <ul>
   <li>[Do not do this](https://discordapp.com/channels/465247740553592832/590787129458688000/638359898169802762)</li>
 </ul>
+
+[Do not do this](https://discordapp.com/channels/465247740553592832/590787129458688000/638359898169802762)
