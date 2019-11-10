@@ -14,5 +14,5 @@ Welcome to the PimpMyAtv wiki!
 <p>An unsafe set is just wrong.  You will invest a substantial amount of time, energy and money into obtaining and running a setup.  Spend some time to buy quality equipment that won't go up in smoke and burn your place down.  Determine electrical requirements for your setup, don't just daisy chain multiple cheap power strips together and hope for the best.</p>
 <p>Your environment can also impact your setup.  Animals can do all sorts of silly things with electronics, i.e. get tangled in them, urinate on them and chew on cords.  Offspring can wreak all sorts of havoc.</p>
 <ul>
-  <li>[Don't do this!](https://discordapp.com/channels/465247740553592832/590787129458688000/638359898169802762)</li>
+  <li>[Do not do this](https://discordapp.com/channels/465247740553592832/590787129458688000/638359898169802762)</li>
 </ul>
