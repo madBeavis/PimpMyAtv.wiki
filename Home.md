@@ -31,7 +31,7 @@ Welcome to the PimpMyAtv wiki!
 ***
 
 <h1>Cooling devices</h1>
-<p>Heat is detrimental to your devices.  Some unlucky folks have had them catch on fire.  Higher temperatures will cause throttling and instability, which will not help your mapping process.  Although the cases have holes in them, they are not suitable for proper cooling.  Approaches from passive to active have been utilized.</p>
+<p>Heat is detrimental to your devices.  It will at best lead to slower performance when the cpu throttles due to high temperatures.  Some unlucky folks have had them catch on fire.  Higher temperatures will cause throttling and instability, which will not help your mapping process.  Although the cases have holes in them, they are not suitable for proper cooling.  Approaches from passive to active have been utilized.</p>
 <p>The following links describe a few methods that have been utilized to cool devices:</p>
 
 * [Passive](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#passive-cooling)
