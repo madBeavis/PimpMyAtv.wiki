@@ -31,6 +31,7 @@ The following links describe various ways to power you ATV:
 * [Power supplies](https://github.com/madBeavis/PimpMyAtv/wiki/Power-Supplies)
 * [Power over ethernet (POE)](https://github.com/madBeavis/PimpMyAtv/wiki/Power-Over-Ethernet)
 * [Raspberry Pi using relays](https://github.com/madBeavis/PimpMyAtv/wiki/Raspberry-Pi-Power-Relays)
+* [Standalone power relays](https://github.com/madBeavis/PimpMyAtv/wiki/Standalone-Power-Relays)
 
 ***
 
