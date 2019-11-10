@@ -1,0 +1,11 @@
+The following pictures are of some setups of users, running the gamut from simple desktop to industrial grade, in no particular order.  Peruse through them to get some ideas.
+
+dongusthehunter
+* https://discordapp.com/channels/465247740553592832/502074808662622208/638522219647205377
+
+isdor (setup using relays and 5v power supply)
+* https://discordapp.com/channels/465247740553592832/590787129458688000/639507735146135552
+
+dkmur (well organized cabinet, Jay Pritchett would be proud)
+* https://discordapp.com/channels/465247740553592832/590787129458688000/638511814879215634
+* https://discordapp.com/channels/465247740553592832/590787129458688000/638512219650260992
