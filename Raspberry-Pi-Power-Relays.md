@@ -3,7 +3,7 @@ This page is begin roughed out.  I am currently researching this option for my s
 You can utilize a Raspberry Pi to control relays.  This can be used to provide and switch power to your ATV.  You will need a power supply also.  The tutorials provide software solutions to power them, some python command line and web interfaces.
 
 Product links
-* [16 channel relay board](https://www.amazon.com/Yiqigou-16-Channel-Optocoupler-Arduino-Raspberry/dp/B07Q7TMQCF/)
+* [16 channel relay board](https://www.amazon.com/Yiqigou-16-Channel-Optocoupler-Arduino-Raspberry/dp/B07Q5P82S2/)
 * [GPIO expansion boards](https://www.abelectronics.co.uk/p/54/io-pi-plus)
 
 How-to links
