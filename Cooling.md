@@ -10,30 +10,30 @@ The next easiest method would be to blow air across your ATV.  Probably cheap as
 
 Heatsinks can be utilized.  Start the hunt on eBay or Amazon, many are made for the Raspberry Pi.  They could prove useful when air is forced across them.
 
-Product links:
+Product links
 * https://www.amazon.com/gp/product/B01JB8MQ76/
 
-Example picture:
+Picture:
 * https://discordapp.com/channels/465247740553592832/590787129458688000/634687785961390110
 
 # Board outside of case
 
 If you don’t mind your devices being out of the cases, you can do a setup like the following few pictures.  If you need the Legos, try [eBricks](http://ebricks.com) website.
 
-Example picture:
+Picture:
 * https://discordapp.com/channels/465247740553592832/590787129458688000/609514577851318492
 
 # Fan on case
 
 If you want to keep the board in the case you may also utilize fans.  Buy a USB powered 40mm fan, disassemble the device, cut a hole with a Dremel or equivalent in the case, put it back together and attach it to the case by super glue and/or zip ties.  You can setup the fan to push air into the case or pull from it, I used push configuration.  I offset the fan relative to the center of the case, as there is a corner cutout on the board, as to force through as much of the case as possible.  Based off their description on Amazon, they use less than 100 milliamps current.
 
-Product Links
-https://www.amazon.com/gp/product/B07JK6WGYX/
-https://www.amazon.com/gp/product/B07SQ1FQDY/
-https://www.amazon.com/dp/B01BV1MTF0/
-https://www.amazon.com/Terminal-Negative-Indicator-Waterpoof-Automotive/dp/B07HDYQMB5/
-https://www.amazon.com/Areyourshop-5-5mm-2-5mm-Camera-Connectors/dp/B01CJE0ZLI
+Product Links:
+* https://www.amazon.com/gp/product/B07JK6WGYX/
+* https://www.amazon.com/gp/product/B07SQ1FQDY/
+* https://www.amazon.com/dp/B01BV1MTF0/
+* https://www.amazon.com/Terminal-Negative-Indicator-Waterpoof-Automotive/dp/B07HDYQMB5/
+* https://www.amazon.com/Areyourshop-5-5mm-2-5mm-Camera-Connectors/dp/B01CJE0ZLI
 
-Pictures
-https://discordapp.com/channels/465247740553592832/590787129458688000/622717884056993803
-https://discordapp.com/channels/465247740553592832/590787129458688000/622717884056993803
+Pictures:
+* https://discordapp.com/channels/465247740553592832/590787129458688000/622717884056993803
+* https://discordapp.com/channels/465247740553592832/590787129458688000/622717884056993803
