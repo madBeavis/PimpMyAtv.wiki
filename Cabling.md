@@ -1,5 +1,3 @@
-# Cabling
-
 When using a standard USB power device, you have two options to get power to your device.
 
 The first is a USB A-A cable.  No need to worry about USB2 or USB3.  A basic one can suffice as long as it can handle 1A of current.  These cables are usually the more expensive option.
