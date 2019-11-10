@@ -34,7 +34,7 @@ Welcome to the PimpMyAtv wiki!
 <p>Heat is detrimental to your devices.  Some unlucky folks have had them catch on fire.  Higher temperatures will cause throttling and instability, which will not help your mapping process.  Although the cases have holes in them, they are not suitable for proper cooling.  Approaches from passive to active have been utilized.</p>
 <p>The following links describe a few methods that have been utilized to cool devices:</p>
 
-* Passive
-* Heatsinks
-* Removing cases
-* In case fans
+* [Passive](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#passive-cooling)
+* [Heatsinks](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#heatsinks)
+* [Outside of case](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#board-outside-of-case)
+* [On case fans](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#fan-on-case)
