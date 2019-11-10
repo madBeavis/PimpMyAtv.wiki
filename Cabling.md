@@ -1,0 +1,11 @@
+# Cabling
+
+When using a standard USB power device, you have two options to get power to your device.
+
+The first is a USB A-A cable.  No need to worry about USB2 or USB3.  A basic one can suffice as long as it can handle 1A of current.  These cables are usually the more expensive option.
+
+* [USB A-A Cable](https://www.amazon.com/Besgoods-2-Pack-Braided-Transfer-Player/dp/B07FCWS5QC)
+
+The second and cheaper option is using a USB A to barrel connector (5.5mm x 2.1mm).  The ones I have purchased are on the order of $1.25 each.  This cable also works well on the x96mini when using ethernet, as it will lead to a cleaner install.
+
+* [USB A to barrel](https://www.amazon.com/gp/product/B073SNC45F/) 
