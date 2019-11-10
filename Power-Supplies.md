@@ -1,4 +1,4 @@
-A more involved and DIY method of powering a set of ATV would be to use a 5v power supply.  You would need to get the power to the devices from the power supply, with terminal blocks being one among a myriad of options.  One cabling option is to use pigtails.
+A more involved and DIY method of powering a set of ATV would be to use a 5v power supply.  You would need to get the power to the devices from the power supply, with terminal blocks being one among a myriad of options.  One cabling option is to use pigtails, with a link to connectors if you want to do your own wires.
 
 Amazon links for products are as follows:
 
