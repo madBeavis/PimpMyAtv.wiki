@@ -14,4 +14,4 @@ How-to links
 * [Sainsmart.com](https://www.sainsmart.com/products/8-channel-5v-relay-module) has documentation on their product page outlining use of their relay
 
 Software
-* [pigpio to control led](https://metacpan.org/pod/RPi::PIGPIO#Seneric-switch-/-relay)
+* [pigpio to control relay](https://metacpan.org/pod/RPi::PIGPIO#Seneric-switch-/-relay)
