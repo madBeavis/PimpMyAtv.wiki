@@ -31,8 +31,6 @@ Product Links:
 * https://www.amazon.com/gp/product/B07JK6WGYX/
 * https://www.amazon.com/gp/product/B07SQ1FQDY/
 * https://www.amazon.com/dp/B01BV1MTF0/
-* https://www.amazon.com/Terminal-Negative-Indicator-Waterpoof-Automotive/dp/B07HDYQMB5/
-* https://www.amazon.com/Areyourshop-5-5mm-2-5mm-Camera-Connectors/dp/B01CJE0ZLI
 
 Pictures:
 * https://discordapp.com/channels/465247740553592832/590787129458688000/622717884056993803
