@@ -5,6 +5,7 @@ You can utilize a Raspberry Pi to control relays.  This can be used to provide a
 Product links
 * [16 channel relay board](https://www.amazon.com/Yiqigou-16-Channel-Optocoupler-Arduino-Raspberry/dp/B07Q5P82S2/)
 * [GPIO expansion boards](https://www.abelectronics.co.uk/p/54/io-pi-plus)
+* [8 channel tcpip remote relays](https://www.sainsmart.com/products/imatic-rj45-tcp-ip-remote-control-board-with-8-ch-relay)
 
 How-to links
 * [https://tutorials-raspberrypi.com](https://tutorials-raspberrypi.com/raspberry-pi-control-relay-switch-via-gpio/)
