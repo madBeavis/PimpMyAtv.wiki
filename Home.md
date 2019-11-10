@@ -37,7 +37,7 @@ The following links describe various ways to power you ATV:
 
 # Cooling devices
 
-Heat is detrimental to your devices.  It will at best lead to slower performance when the cpu throttles due to high temperatures.  Some unlucky folks have had them catch on fire.  Higher temperatures will cause throttling and instability, which will not help your mapping process.  Although the cases have holes in them, they are not suitable for proper cooling.  Approaches from passive to active have been utilized.
+Heat is detrimental to your devices.  It will at best lead to slower performance when the cpu throttles due to high temperatures.  Some unlucky folks have had them catch on fire.  Although the cases have holes in them, they are not suitable for proper cooling.  Approaches from passive to active have been utilized.
 
 The following links describe a few methods that have been utilized to cool devices:
 
