@@ -1,4 +1,4 @@
-Welcome to the PimpMyAtv wiki!
+# Welcome to the Pimp My ATV wiki!
 
 ***
 
