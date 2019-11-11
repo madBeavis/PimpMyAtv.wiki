@@ -41,4 +41,4 @@ Pictures:
 I wanted to see what effect cooling had on an ATV.  This was conducted on a x96mini with a single speed 40mm fan.  Account was leveling in Paris.  Ambient temperature of 68°F.  It started with fan on.  Fan was turned off and let temperature plateau.  Then fan was turned on and run until I was happy with the temperature being stable.
 
 Link:
-* [x96mini temperature test](https://github.com/madBeavis/PimpMyAtv/blob/master/TestResults/MADmin-Temperature Testing - x96mini %26 40mm fan.pdf)
+* [x96mini temperature test](https://github.com/madBeavis/PimpMyAtv/blob/master/TestResults/MADmin%20-%20Temperature%20Testing%20-%20x96mini%20%26%2040mm%20fan.pdf)
