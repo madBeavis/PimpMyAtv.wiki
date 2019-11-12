@@ -14,14 +14,14 @@ Product links
 * [Heatsink #1](https://www.amazon.com/gp/product/B01JB8MQ76/)
 
 Picture:
-* https://discordapp.com/channels/465247740553592832/590787129458688000/634687785961390110
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Heatsinks/mudpunk01.jpg
 
 # Board outside of case
 
 If you don’t mind your devices being out of the cases, you can do a setup like the following few pictures.  If you need the Legos, try [eBricks](http://www.ebricksonline.com) website.
 
 Picture:
-* https://discordapp.com/channels/465247740553592832/590787129458688000/609514577851318492
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Misc/JabLuszko01.png
 
 # Fan on case
 
@@ -33,8 +33,8 @@ Product Links:
 * [40mm fan with controller](https://www.amazon.com/gp/product/B071JB9WYB/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)
 
 Pictures:
-* https://discordapp.com/channels/465247740553592832/590787129458688000/622717884056993803
-* https://discordapp.com/channels/465247740553592832/590787129458688000/622717884056993803
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Fans/beavis01.jpg
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Fans/beavis02.jpg
 
 # Test results
 
