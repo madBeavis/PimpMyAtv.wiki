@@ -3,17 +3,18 @@ The following pictures are of some setups of users, running the gamut from simpl
 The following links are all from the MAD discord.  If you would prefer your setup not included below, let me know and they will be removed.
 
 dongusthehunter (straighforward desktop setup)
-* https://discordapp.com/channels/465247740553592832/502074808662622208/638522219647205377
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/dongusthehunter01.jpg
 
 isdor (setup using pi, relays and 5v power supply)
-* https://discordapp.com/channels/465247740553592832/590787129458688000/639507735146135552
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/isdor01.jpg
 
 dkmur (well organized cabinet, Jay Pritchett would be proud)
-* https://discordapp.com/channels/465247740553592832/590787129458688000/638511814879215634
-* https://discordapp.com/channels/465247740553592832/590787129458688000/638512219650260992
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/dkmur01.jpg
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/dkmur02.jpg
 
-AcoVanConis (stack ATV outside of cases)
-* https://discordapp.com/channels/465247740553592832/590787129458688000/642407833144524810
+AcoVanConis (stacked ATV outside of cases)
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/AcoVanConis01.jpg
 
 Exus (ATV stored in styrofoam)
-* https://discordapp.com/channels/465247740553592832/590787129458688000/642394019057631264
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/exus01.jpg
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/exus02.jpg
