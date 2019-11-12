@@ -28,9 +28,9 @@ Picture:
 If you want to keep the board in the case you may also utilize fans.  Buy a USB powered 40mm fan, disassemble the device, cut a hole with a Dremel or equivalent in the case, put it back together and attach it to the case by super glue and/or zip ties.  You can setup the fan to push air into the case or pull from it, I used push configuration.  I offset the fan relative to the center of the case, as there is a corner cutout on the board, as to force through as much of the case as possible.  Based off their description on Amazon, they use less than 100 milliamps current.
 
 Product Links:
-* [40mm fans with 1x controller](https://www.amazon.com/gp/product/B07JK6WGYX/)
+* [40mm fans x2 with 1x shared controller](https://www.amazon.com/gp/product/B07JK6WGYX/)
 * [40mm fan](https://www.amazon.com/gp/product/B07SQ1FQDY/)
-* https://www.amazon.com/dp/B01BV1MTF0/
+* [40mm fan with controller](https://www.amazon.com/gp/product/B071JB9WYB/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)
 
 Pictures:
 * https://discordapp.com/channels/465247740553592832/590787129458688000/622717884056993803
