@@ -4,4 +4,5 @@ Some examples are below:
 
 * https://www.amazon.com/gp/product/B0773J4N43/
 * https://www.amazon.com/gp/product/B07MM3CXGC/
-* https://www.amazon.com/gp/product/B07C3CCLCM/
+* [22 port charger](https://www.amazon.com/gp/product/B07C3CCLCM/)
+* [100 port usb](https://www.amazon.com/Charging-Station-Noninterference-Multiport-Shopping/dp/B07R32GKN5/)
