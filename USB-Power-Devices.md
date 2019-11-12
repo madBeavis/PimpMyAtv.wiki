@@ -3,6 +3,6 @@ For methods not utilizing the stock brick, you will need a USB charger.  There a
 Some examples are below:
 
 * https://www.amazon.com/gp/product/B0773J4N43/
-* https://www.amazon.com/gp/product/B07MM3CXGC/
+* [No-name 10 port](https://www.amazon.com/gp/product/B07MM3CXGC/)
 * [22 port charger](https://www.amazon.com/gp/product/B07C3CCLCM/)
 * [100 port usb](https://www.amazon.com/Charging-Station-Noninterference-Multiport-Shopping/dp/B07R32GKN5/)
