@@ -42,7 +42,7 @@ Heat is detrimental to your devices.  It will at best lead to slower performance
 The following links describe a few methods that have been utilized to cool devices:
 
 * [Passive](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#passive-cooling)
-* [Stacking](https://github.com/madBeavis/PimpMyAtv/wiki/Stacking)
+* [Stacking](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#stacking)
 * [Heatsinks](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#heatsinks)
 * [Boards outside of case](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#board-outside-of-case)
 * [On case fans](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#fan-on-case)
