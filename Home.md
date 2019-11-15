@@ -37,11 +37,12 @@ The following links describe various ways to power you ATV:
 
 # Cooling devices
 
-Heat is detrimental to your devices.  It will at best lead to slower performance when the cpu throttles due to high temperatures.  Some unlucky folks have had them catch on fire.  Although the cases have holes in them, they are not suitable for proper cooling.  Approaches from passive to active have been utilized.
+Heat is detrimental to your devices.  It will at best lead to slower performance when the cpu throttles due to high temperatures.  Some unlucky folks have had them catch on fire.  Although the cases have holes in them, they are not suitable for proper cooling.  Approaches from passive to active  have been utilized.  One can test their MacGyver skills by combining methods.
 
 The following links describe a few methods that have been utilized to cool devices:
 
 * [Passive](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#passive-cooling)
+* [Stacking](https://github.com/madBeavis/PimpMyAtv/wiki/Stacking)
 * [Heatsinks](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#heatsinks)
 * [Boards outside of case](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#board-outside-of-case)
 * [On case fans](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#fan-on-case)
