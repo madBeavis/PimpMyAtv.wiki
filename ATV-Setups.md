@@ -1,6 +1,6 @@
 The following pictures are of some setups of users, running the gamut from simple desktop to industrial grade, in no particular order.  Peruse through them to get some ideas.
 
-The following links are all from the MAD discord.  If you would prefer your setup not included below, let me know and they will be removed.
+The following pictures are all from the MAD discord.  If you would prefer your setup not included below, let me know and they will be removed.
 
 Stuck7hrottle (stacked ATVs)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/Stuck7hrottle01.jpg
