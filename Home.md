@@ -49,4 +49,4 @@ The following links describe a few methods that have been utilized to cool devic
 
 # Example setups
 
-There is a page dedicated to setups, head on over to the [ATV setup](https://github.com/madBeavis/PimpMyAtv/wiki/ATV-Setups) page and have a look.
+There is a page dedicated to MAD user setups, head on over to the [ATV setup](https://github.com/madBeavis/PimpMyAtv/wiki/ATV-Setups) page and have a look.
