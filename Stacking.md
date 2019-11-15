@@ -5,3 +5,6 @@ A few examples are given below:
 * https://www.picocluster.com/blogs/picocluster-assembly-instructions/raspberry-pi-board-stack
 * https://www.amazon.com/Raspberry-Pi-Complete-Stackable-Enclosure/dp/B01LVUVVOQ
 * Search for "stack raspberry pi" and choose images, there are many
+
+Stuck7hrottle (stacked ATVs)
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/Stuck7hrottle01.jpg
