@@ -8,3 +8,4 @@ A few examples are given below:
 
 Stuck7hrottle (stacked ATVs)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/Stuck7hrottle01.jpg
+* https://www.amazon.com/dp/B07H3RKBV8/
