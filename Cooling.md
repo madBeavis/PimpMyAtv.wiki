@@ -16,9 +16,23 @@ Product links
 Picture:
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Heatsinks/mudpunk01.jpg
 
-# Board outside of case
+# Stacking
+There appears to be minimal write-ups on the regarding stacking ATVs, one could readily adapt it from Raspberry Pi methods.  This will require some basic googlefoo.  It will be left up to you as the end user to verify worthiness for your specific situation.
 
-If you don’t mind your devices being out of the cases, you can do a setup like the following few pictures.  If you need the Legos, try [eBricks](http://www.ebricksonline.com) website.
+A few examples for building your own are given below:
+* https://www.picocluster.com/blogs/picocluster-assembly-instructions/raspberry-pi-board-stack
+* https://www.amazon.com/Raspberry-Pi-Complete-Stackable-Enclosure/dp/B01LVUVVOQ
+* Search for "stack raspberry pi" and choose images, there are many
+
+Complete kits for Pi exist, could be adapted to ATV boards:
+* https://www.amazon.com/CLOUDLET-CASE-Raspberry-Single-Computers/dp/B07D5MRL2B/
+* https://www.amazon.com/GeauxRobot-Raspberry-Model-7-layer-Enclosure/dp/B01D916RNK/
+
+Stuck7hrottle (stacked ATVs)
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/Stuck7hrottle01.jpg
+* https://www.amazon.com/dp/B07H3RKBV8/
+
+Another option is using Legos.  If you need the Legos, try [eBricks](http://www.ebricksonline.com) website.
 
 Picture:
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Misc/JabLuszko01.png
