@@ -3,18 +3,18 @@
 ***
 
 # Foreword
-This is designed as a beginner’s guide to accessories and modifications for Android TV boxes (ATV).  If you have found this, you are likely using them for mapping in Pokémon GO.
+This is designed as a beginner’s guide to accessories and modifications for Android TV boxes (ATV).  If you have found this, you are likely using them for mapping in Pokémon GO.  Scrolling through past Discord posts is uncivilized and best, this document will provide an easy and central reference to some of the many possible modifications one can make related to ATVs.
 
-The goal of this guide is to provide beginners with ideas for creating a safe and efficient setup that works well.  I have wasted money getting to the setup that I use, i.e. 20+ USB A-A cables that I won’t ever use again.  I would have bought USB-barrel if I was aware of them  If you have an idea, feel free to submit it, so that others can benefit from your experience.  Your mileage may vary - it is up to you to research the products that will work best in your situation.
+The goal of this guide is to provide beginners with ideas for creating a safe and efficient setup that works well.  I started out figuring I would get by with a handful of phones, needless to say scanning progressed from casual to obsessed.  I have wasted money getting to the setup that I use, i.e. 20+ USB A-A cables that I won’t ever use again.  I would have bought USB-barrel if I was aware of them.  If you have an idea, feel free to submit it via DM (as I am told wiki is just me editing), so that others can benefit from your experience.  Your mileage may vary - it is up to you to research the products that will work best in your situation.
 
 Never forget the axiom of "happy wife, happy life".  Many tolerate our various levels of Pokémon engagement.  Don't piss them off with a half cocked setup that is a mess in your home.
 
 ***
 
 # Safety
-An unsafe setup is just wrong.  You will invest a substantial amount of time, energy and money into obtaining and running a setup.  Spend some time to buy quality equipment that won't go up in smoke and burn your place down.  Determine electrical requirements for your setup, don't just daisy chain multiple cheap power strips together and hope for the best.
+An unsafe setup is just wrong.  You will invest a substantial amount of time, energy and money into obtaining and maintaining a running setup.  Spend some time to buy quality equipment that won't go up in smoke and burn your place down.  Determine electrical requirements for your setup, don't just daisy chain multiple cheap power strips together and hope for the best.
 
-Your environment can also impact your setup.  Animals can do all sorts of silly things with electronics, i.e. get tangled in them, urinate on them and chew on cords.  Offspring can wreak all sorts of havoc.
+Your environment can also impact your setup.  Animals can do all sorts of silly things with electronics, i.e. get tangled in them, urinate on them and chewing on cords.  Offspring of the two legged variety can wreak all sorts of havoc.
 
 * [Do not do this!](https://discordapp.com/channels/465247740553592832/590787129458688000/638359898169802762)
 
