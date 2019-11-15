@@ -22,7 +22,7 @@ Your environment can also impact your setup.  Animals can do all sorts of silly 
 
 # Powering devices
 
-An ATV comes with a 5v power brick you put in the outlet and then hookup up to your device.  However, you are not limited to using the stock power option provided to you.  This may work for a few devices, but quickly becomes unwieldy when you increase your device count, big power strips could be unbecoming depending on your situation and goals.  The power port on the back of your ATV is likely 5.5mm x 2.1mm barrel connector, although they may also be listed as 5.5mm x 2.5mm.
+An ATV comes with a 5v power brick you put in the outlet and then hookup up to your device with a plug.  However, you are not limited to using the stock power option provided to you.  This may work for a few devices, but quickly becomes unwieldy when you increase your device count, big power strips could be unbecoming depending on your situation and goals.  The power port on the back of your ATV is likely 5.5mm x 2.1mm barrel connector, although they may also be listed as 5.5mm x 2.5mm.
 
 The following links describe various ways to power you ATV:
 
@@ -46,6 +46,8 @@ The following links describe a few methods that have been utilized to cool devic
 * [Heatsinks](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#heatsinks)
 * [Boards outside of case](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#board-outside-of-case)
 * [On case fans](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#fan-on-case)
+
+***
 
 # Example setups
 
