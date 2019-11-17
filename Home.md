@@ -3,7 +3,7 @@
 ***
 
 # Foreword
-This is designed as a beginner’s guide to accessories and modifications for Android TV boxes (ATV).  If you have found this, you are likely using them for mapping in Pokémon GO.  Scrolling through past Discord posts is uncivilized and best, this document will provide an easy and central reference to some of the many possible modifications one can make related to ATVs.
+This is designed as a beginner’s guide to accessories and modifications for Android TV boxes (ATV).  If you have found this, you are likely using them for mapping in Pokémon GO.  Scrolling through past Discord posts is uncivilized at best, this document will provide an easy and central reference to some of the many possible modifications one can make related to ATVs.  Reasonable measures have been taken to ensure that information is accurate, please do verify that the parts will fit and work in your specific situation.
 
 The goal of this guide is to provide beginners with ideas for creating a safe and efficient setup that works well.  I started out figuring I would get by with a handful of phones, needless to say scanning progressed from casual to obsessed.  I have wasted money getting to the setup that I use, i.e. 20+ USB A-A cables that I won’t ever use again.  I would have bought USB-barrel if I was aware of them.  If you have an idea, feel free to submit it via DM (as I am told wiki is just me editing), so that others can benefit from your experience.  Your mileage may vary - it is up to you to research the products that will work best in your situation.
 
@@ -22,7 +22,7 @@ Your environment can also impact your setup.  Animals can do all sorts of silly 
 
 # Powering devices
 
-An ATV comes with a 5v power brick you put in the outlet and then hookup up to your device with a plug.  However, you are not limited to using the stock power option provided to you.  This may work for a few devices, but quickly becomes unwieldy when you increase your device count, big power strips could be unbecoming depending on your situation and goals.  The power port on the back of your ATV is likely 5.5mm x 2.1mm barrel connector, although they may also be listed as 5.5mm x 2.5mm.
+An ATV comes with a 5v power brick you put in the outlet and then hookup up to your device with a plug.  However, you are not limited to using the stock power option provided to you.  This may work for a few devices, but quickly becomes unwieldy when you increase your device count, big power strips could be unbecoming depending on your situation and goals.  The power ports on devices can be different, please measure/research before ordering.
 
 The following links describe various ways to power you ATV:
 
