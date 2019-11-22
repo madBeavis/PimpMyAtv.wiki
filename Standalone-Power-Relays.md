@@ -10,8 +10,8 @@ DFRobot
 
 Random products
 * [Ethernet 16 relays](https://www.amazon.com/gp/product/B07QM546BC/)
-  * Looks promising, but there is caveats
-  * Apparently only one of these can be on a network at a time
+  * Looks promising, but there are caveats
+  * Apparently only one of these can be on a network at a time due to products having same mac address
   * Must use their app
   * None standard tcp/ip despite what the information says, although there is some data on how to send commands to it.
 
