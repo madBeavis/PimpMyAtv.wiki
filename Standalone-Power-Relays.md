@@ -9,5 +9,9 @@ DFRobot
 * [3rd party github for web interface](https://github.com/aattila/relay8)
 
 Random products
-* [Ethernet 16 relays](https://www.amazon.com/gp/product/B07QM546BC/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1)
+* [Ethernet 16 relays](https://www.amazon.com/gp/product/B07QM546BC/)
+  * Looks promising, but there is caveats
+  * Apparently only one of these can be on a network at a time
+  * Must use their app
+  * None standard tcp/ip despite what the information says, although there is some data on how to send commands to it.
 
