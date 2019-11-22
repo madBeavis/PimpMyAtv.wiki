@@ -2,7 +2,8 @@ There are options to utilize products designed for IOT applications.  There are 
 
 Namuto
 * [32 channel ethernet relay](https://numato.com/product/32-channel-ethernet-relay-module)
-  * Programming examples in several languages
+  * Programming examples in several languages.  Look through others as the python one seems lacking compared to others.
+  * Has its own web interface with basic controls
 
 DFRobot
 * [8 Channel Ethernet Relay Controller](https://www.dfrobot.com/product-1218.html)
@@ -11,7 +12,7 @@ DFRobot
 
 Random products
 * [Ethernet 16 relays](https://www.amazon.com/gp/product/B07QM546BC/)
-  * Looks promising, but there are caveats
-  * Apparently only one of these can be on a network at a time due to products having same mac address
+  * Looks promising, but there are caveats.  I bought before doing my homework...
+  * Apparently only one of these can be on a network at a time due to products having same mac address, which would limit you to 16 ATVs
   * Must use their app
-  * None standard tcp/ip despite what the information says, although there is some data on how to send commands to it programatically
+  * Non standard tcp/ip despite what the information led me to believe, although there is some data on how to send commands to it programatically
