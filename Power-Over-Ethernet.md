@@ -2,4 +2,4 @@ An esoteric method to power devices would be to use power over ethernet (POE), b
 
 Example items are listed below:
 * [POE switch](https://www.amazon.com/TP-Link-Compliant-Shielded-Optimization-TL-SG1005P/dp/B076HZFY3F/)
-* [POE adapter](https://www.amazon.com/ethernet-Splitter-Compliant-Surveillance-ipolex/dp/B078LYW6D7/)
+* [POE adapter 5v](https://www.amazon.com/DSLRKIT-Splitter-Ethernet-Compliant-IEEE802-3af/dp/B01DOSOCEE/)
