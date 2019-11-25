@@ -15,3 +15,4 @@ How-to links
 
 Software
 * [pigpio to control relay](https://metacpan.org/pod/RPi::PIGPIO#Seneric-switch-/-relay)
+* GhostTalker has written some software and was kind enough to share it at [CheckMadDevices](https://github.com/GhostTalker/RebootMadDevice/blob/master/CheckMadDevices.py)
