@@ -8,7 +8,8 @@ Passive cooling is the easiest.  Simply put your ATV on some cool tile or in the
 
 # Air flow
 
-The next easiest method would be to blow air across your ATV.  Probably cheap as you may have the fan already.
+The next easiest method would be to blow air across your ATV.  Probably cheap as you may have the fan already.  There should be plenty of options at your local stores, but the following have been posted to Discord:
+* [Router fan](https://www.amazon.com/GDSTIME-Router-Cooling-Cooler-Wireless/dp/B07R3B3H28/)
 
 # Heatsinks
 
