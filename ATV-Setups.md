@@ -25,3 +25,9 @@ Exus (ATV stored in styrofoam)
 
 GhostTalker
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/GhostTalker01.jpg
+
+kamieniarz
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/kamieniarz01.jpg
+
+montesuma
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/montesuma01.jpg
