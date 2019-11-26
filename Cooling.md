@@ -1,3 +1,7 @@
+# Overview
+
+Heat is detrimental to the performance of ATVs.  A rough number for throttling is ~80°C.  You can make use of the job function in MAD to determine temperature of your ATV.
+
 # Passive Cooling
 
 Passive cooling is the easiest.  Simply put your ATV on some cool tile or in the basement and let lower ambient temperatures help your situation.  Got a colder room, move them to there if that is an option.
