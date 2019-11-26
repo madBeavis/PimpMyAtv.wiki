@@ -10,6 +10,7 @@ dongusthehunter (straighforward desktop setup)
 
 isdor (setup using pi, relays and 5v power supply)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/isdor01.jpg
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/isdor02.jpg
 
 dkmur (well organized cabinet, Jay Pritchett would be proud)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/dkmur01.jpg
@@ -21,3 +22,6 @@ AcoVanConis (stacked ATV outside of cases)
 Exus (ATV stored in styrofoam)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/exus01.jpg
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/exus02.jpg
+
+GhostTalker
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/GhostTalker01.jpg
