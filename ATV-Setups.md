@@ -31,3 +31,6 @@ kamieniarz
 
 montesuma
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/montesuma01.jpg
+
+Viking
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/Viking01.jpg
