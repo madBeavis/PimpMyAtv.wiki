@@ -24,6 +24,10 @@ Your environment can also impact your setup.  Animals can do all sorts of silly 
 
 An ATV comes with a 5v power brick you put in the outlet and then hookup up to your device with a plug.  However, you are not limited to using the stock power option provided to you.  This may work for a few devices, but quickly becomes unwieldy when you increase your device count, big power strips could be unbecoming depending on your situation and goals.  The power ports on devices can be different, please measure/research before ordering.
 
+A quick test was run to determine amperage pull of A95fx1:
+
+* asdf
+
 The following links describe various ways to power you ATV:
 
 * [USB Power Devices](https://github.com/madBeavis/PimpMyAtv/wiki/USB-Power-Devices)
