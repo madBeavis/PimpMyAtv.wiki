@@ -26,7 +26,7 @@ An ATV comes with a 5v power brick you put in the outlet and then hookup up to y
 
 A quick test was run to determine amperage pull of A95fx1:
 
-* asdf
+* [Current Draw by Expl0dingBanana](https://github.com/madBeavis/PimpMyAtv/wiki/Current-Draw)
 
 The following links describe various ways to power you ATV:
 
