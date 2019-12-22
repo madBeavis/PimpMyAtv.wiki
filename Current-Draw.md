@@ -8,3 +8,7 @@ Expl0dingBanana was kind enough to post a quick test with wall meter to determin
     * PoGo: 0.84A
 
 Assuming that these cheap chinese power bricks are not 100% efficiency, it is safe to say that the devices themselves pull less than 1amp.
+
+***
+
+If anyone is kind enough to get some data for a x96mini, that would be great.  Some data from a country or two that is on higher wall voltage would be good.
