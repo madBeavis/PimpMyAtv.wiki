@@ -1,5 +1,5 @@
 Expl0dingBanana was kind enough to post a quick test with wall meter to determine current draw in this [post](https://discordapp.com/channels/465247740553592832/590787129458688000/658296513365147678).  A summary of it is below:
 
 * A95xf1 Power Draw @ 120v:
-** Startup: 4.8w, 0.96A
-** PoGo: 4.2w, 0.84A
+ * Startup: 4.8w, 0.96A
+ * PoGo: 4.2w, 0.84A
