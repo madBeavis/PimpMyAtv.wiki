@@ -3,8 +3,8 @@ Expl0dingBanana was kind enough to post a quick test with wall meter to determin
 * A95xf1 Power Draw @ 120v:
   * Startup: 4.8w, 0.96A
   * PoGo: 4.2w, 0.84A
-* converting to 5v
-  * Startup: 0.96A
-  * PoGo: 0.84A
+  * converting to 5v
+    * Startup: 0.96A
+    * PoGo: 0.84A
 
-Assuming that these cheep chinese power bricks are not 100% efficiency, it is safe to say that the devices themselves pull less than 1amp.
+Assuming that these cheap chinese power bricks are not 100% efficiency, it is safe to say that the devices themselves pull less than 1amp.
