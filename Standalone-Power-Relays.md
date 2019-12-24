@@ -7,9 +7,7 @@ Namuto
   * Programming examples in several languages.  Look through others as the python one seems lacking compared to others.
   * Has its own web interface with basic controls
 
-Hi-Link
-* [Amazon](https://www.amazon.com/HI-Link-HLK-SW16-Channel-Control-Network/dp/B07BDGC55Z)
-* [Manual](http://tinkersphere.com/documents/HLK-SW16-UART-ETH-P2P.pdf)
+
 * [Bash scripts](https://github.com/rambkk/HLK-SW16)
 
 DFRobot
@@ -17,8 +15,9 @@ DFRobot
 * [Wiki for relay](https://wiki.dfrobot.com/RLY-8-POE_Relay_Controller_DFR0289)
 * [3rd party github for web interface](https://github.com/aattila/relay8)
 
-Random products
-* [Ethernet 16 relays](https://www.amazon.com/HI-Link-HLK-SW16-Channel-Control-Network/dp/B07BDGC55Z/)
-  * PurseChicken is using this item, below are some code related to it
-    * [Repository](https://github.com/rambkk/HLK-SW16)
-    * [RebootMadDevice](https://github.com/GhostTalker/RebootMadDevice) by GhostTalker
+Hi-Link
+* [Manual](http://tinkersphere.com/documents/HLK-SW16-UART-ETH-P2P.pdf)
+* [Amazon - Ethernet 16 relays](https://www.amazon.com/HI-Link-HLK-SW16-Channel-Control-Network/dp/B07BDGC55Z/)
+* PurseChicken is using this item, below are some code related to it
+  * [Repository](https://github.com/rambkk/HLK-SW16)
+  * [RebootMadDevice](https://github.com/GhostTalker/RebootMadDevice) by GhostTalker
