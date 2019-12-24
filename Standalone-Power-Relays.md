@@ -18,8 +18,7 @@ DFRobot
 * [3rd party github for web interface](https://github.com/aattila/relay8)
 
 Random products
-* [Ethernet 16 relays](https://www.amazon.com/gp/product/B07QM546BC/)
-  * Looks promising, but there are caveats.  I bought before doing my homework...
-  * Apparently only one of these can be on a network at a time due to products having same mac address, which would limit you to 16 ATVs
-  * Must use their app
-  * Non standard tcp/ip despite what the information led me to believe, although there is some data on how to send commands to it programatically
+* [Ethernet 16 relays](https://www.amazon.com/HI-Link-HLK-SW16-Channel-Control-Network/dp/B07BDGC55Z/)
+  * PurseChicken is using this item, below are some code related to it
+    * [Repository](https://github.com/rambkk/HLK-SW16)
+    * [RebootMadDevice](https://github.com/GhostTalker/RebootMadDevice) by GhostTalker
