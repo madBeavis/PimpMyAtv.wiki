@@ -2,6 +2,9 @@ The following pictures are of some setups of users, running the gamut from simpl
 
 The following pictures are all from the MAD discord.  If you would prefer your setup not included below, let me know and they will be removed.
 
+krzthehunter - self titled 'the setup would make most wives MAD' (various ATVs making use of passive cooling via tiles floor)
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/krzthehunter01.jpg
+
 Stuck7hrottle (stacked ATVs)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/Stuck7hrottle01.jpg
 
