@@ -1,6 +1,8 @@
 The following pictures are of some setups of users, running the gamut from simple desktop to industrial grade, in no particular order.  Peruse through them to get some ideas.
 
-The following pictures are all from the MAD discord.  If you would prefer your setup not included below, let me know and they will be removed.
+The following pictures are all from the MAD discord or provided by the user themselves.  If you would prefer your setup not included below, let me know and they will be removed promptly.
+
+***
 
 krzthehunter - self titled 'the setup would make most wives MAD' (various ATVs and phones making use of passive cooling via tiles floor)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/krzthehunter01.jpg
