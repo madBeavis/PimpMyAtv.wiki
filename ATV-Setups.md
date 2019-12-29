@@ -39,3 +39,6 @@ montesuma
 
 Viking
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/Viking01.jpg
+
+mimik (straighforward desktop setup)
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/mimik01.jpg
