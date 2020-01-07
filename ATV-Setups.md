@@ -42,3 +42,7 @@ Viking
 
 mimik (straighforward desktop setup)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/mimik01.jpg
+
+G3neRaL (3d printed enclosure for x96mini with fan)
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/G3neRaL01.jpg
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/G3neRaL02.jpg
