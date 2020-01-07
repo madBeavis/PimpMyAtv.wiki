@@ -1,6 +1,6 @@
 When using a standard USB power device, beyond the stock power brick, you have two cabling options to get power to your device.
 
-The first is a USB A-A cable.  No need to worry about USB2 or USB3.  A basic one can suffice as long as it can handle 1A of current.  These cables are usually the more expensive option.
+The first is a USB A-A cable.  No need to worry about USB2 or USB3.  A basic one can suffice as long as it can handle 1A of current.  Compared to barrel cables are usually the more expensive option, but they do allow you to reuse them on different devices.
 
 * [USB A-A Cable](https://www.amazon.com/Besgoods-2-Pack-Braided-Transfer-Player/dp/B07FCWS5QC)
 
