@@ -17,7 +17,7 @@ DFRobot
 
 Hi-Link
 * [Manual](http://tinkersphere.com/documents/HLK-SW16-UART-ETH-P2P.pdf)
-* [Amazon - Ethernet 16 relays](https://www.amazon.com/HI-Link-HLK-SW16-Channel-Control-Network/dp/B07BDGC55Z/)
+* [Amazon - Hi-Link Ethernet 16 relays](https://www.amazon.com/HI-Link-HLK-SW16-Channel-Control-Network/dp/B07BDGC55Z/)
 * PurseChicken is using this item, below are some code related to it
   * [Repository](https://github.com/rambkk/HLK-SW16)
   * [RebootMadDevice](https://github.com/GhostTalker/RebootMadDevice) by GhostTalker
