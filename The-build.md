@@ -2,4 +2,6 @@
 Due to work/life constraints, I travel for work so I needed a setup that was portable.  I also have horrible internet at the house, i.e. 3mbit DSL, no I don't live in the sticks but in an area where the internet providers have deemed it reasonable to not give a damn.  So the typical VPS solution that works for most would not work, as my internet would not be able to support many devices.  So given the prior, I decided to move the ATVs from their disorganized homes in toolboxes into a more workable solution.
 
 # Housing the setup
-I needed a big case to house my setup.  I started looking for a (Cooler Master Storm Stryker)[http://us.coolermaster.com/product/Detail/case/storm-case/stryker.html][cm](http://us.coolermaster.com/product/Detail/case/storm-case/stryker.html)
+I needed a big case to house my setup.  I started looking for a [Cooler Master Storm Stryker](http://us.coolermaster.com/product/Detail/case/storm-case/stryker.html) as I have one for my home VR development machine.  It is a classy, large and well built case but is currently unavailable for new for reasonable sums of money.
+
+After some googling, I found the [Rosewill Thor V2-W](https://www.rosewill.com/product/rosewill-thor-v2-gaming-atx-full-tower-computer-case-supports-up-to-e-atx-xl-atx-4-preinstalled-fans/) for $59.99 during the holiday sales season on [Amazon](https://www.amazon.com/gp/product/B005XUAAP2/r).  The build quality is not the same as my CM Stryker, but is quality enough for an ATV setup.
