@@ -16,4 +16,4 @@ After some googling, I found the [Rosewill Thor V2-W](https://www.rosewill.com/p
 # Brains of it all
 I got tired of getting up and going to my office to power cycle devices, so I knew that a means to control the power for ATVs was going to be a central part of the build.  I started looking at Hi-Link devices and had some reservations.  Given enough googling, I found the [Numato 32 Channel Ethernet Relay Module](https://numato.com/product/32-channel-ethernet-relay-module), did some more searching for acceptable control code examples and purchased a 12v one.
 
-To begin with, I am using Numato's Rhea software on both Windows and Linux.
+To begin with, I used Numato's Rhea software on both Windows and Linux.  It is very basic home control type software with basic on/off functionality.  I am currently beginning the process of writing some proper management software in Python to manage the devices in a manner more in line with the my vision.
