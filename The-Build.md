@@ -84,6 +84,32 @@ I ended up using [right angle plugs from eBay](https://www.ebay.com/itm/10x-DC-5
 
 I ran the ground wire from the plug alongside the power wire from the ATV to a location to the upper right of the relay board.  The wires then split, with the ground bundled into groups of 6 and run to the negative portion of the fuse blocks.
 
+# Numato Relay Board - Wiring
+
+As broken out prior, I wired up the Numato board in stages.  I began by starting in the upper left and working my way around counter clockwisej.  This yeilded the below picture, consisting of all the power feed wires that are to be run on the top side of the board.
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-PowerHalf.jpg)
+
+The next set of wires hooked up were the power feed wires for the lower and lower right relays.  I had to get a little creative in routing of the lower left portion due to cable feed through slots on the case.  This picture is all the power feed wires hooked up.
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-PowerFull.jpg)
+
+The next step was to begin wiring up the ATV feeds to the NO hookup on the relays.  The following picture is of the first two sets of four hooked up.
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-AtvPartWired01.jpg)
+
+The following pic is 12 Atv power leads hooked up to the top row of relays and 8 on the bottom row.  It looks like wires all over the place but things are coming together.
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-AtvPartWired02.jpg)
+
+The following two pictures of all the power wires and ground in their near final positions and a close up view of the board.  I may trim a few of the wires a few mm or so, but that will be a later date.
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-FinishedAlmost.jpg)
+
+The completed picture of the wiring.
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Finished.jpg)
+
 # Tools List
 
 The following list is a few that come to mind that will help facilitate a successful completion of the project.  I work on my house and work on my vehicles often, so I have collected many tools over several decades.  The only top of the line tool from the list I would suggest is the Dremel, the rest could be lesser equivalents.
