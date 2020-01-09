@@ -5,6 +5,7 @@ Due to work/life constraints, I travel for work so I needed a setup that was por
 The first ATVs I bought were x96 minis.  I like them as I found a vendor that carries the correct version to be flashable, i.e. Q6X V2.3 18186.  So far I have had 100% (28/28 with 4 more boxed at the house to finish build) good devices from the vendor [Supvin on Amazon](https://www.amazon.com/gp/product/B07SQTNM3P/).  Before purchasing them from any source, don't be afraid to ask the seller for the board version.
 
 ![x96mini](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/x96mini-stock.jpg)
+[Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/x96mini-stock.jpg)
 
 I did purchase some a95xf1 devices as I found them on a great deal on Amazon.  They seem fine, but I don't like the anesthetics of them housed in their case and their larger board form factor would not work nicely in this build.
 
@@ -29,6 +30,7 @@ I opened up the case to determine where things would be placed.  It was clear th
 The Numato relay board found a home on the backside of where the motherboard would mount.  I basically just picked a convenient spot which allowed plenty of room for wire to be run on the outside of it.  Since mounting the board directly to the case would be a bad idea, I needed a solution to isolate the two from each other.  I had the epiphany of using one of those thin cutting boards while I was drug to Kohls during post black friday sales and killing time while wife was shopping.  So I cut it to the size of the board and began drilling holes through the Numato board and into the cutting board.  I used the cutting board as a template and began drilling holes into the case - if i messed it up I had spares from the 3 pack I bought.  Once I was happy how things lined up, I secured it all with 4in zip ties.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Plain.jpg)
+[Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-Plain.jpg)
 
 # Power supplies
 
@@ -47,6 +49,7 @@ I went with an [12-way automotive fuse block from Amazon](https://www.amazon.com
 This is a picture of a fuse block pulled out so that I could wire it up and snap a picture of it.  Why purple power wire?  I bought a [six pack of 18 gauge wire](https://www.amazon.com/gp/product/B07QK119BP/) to do the build and I didn't want to spend more money on over priced wire locally.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/PowerBlock01.jpg)
+[Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/PowerBlock01.jpg)
 
 # General wiring
 
@@ -61,12 +64,14 @@ For sanity's sake, I purchased some [wiring labels](https://www.amazon.com/3M-Sc
 The results of using these products can be seen in the below picture:
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Finished.jpg)
+[Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-Finished.jpg)
 
 # Power wiring - Power supplies to fuse blocks
 
 For routing power from the power supplies to the fuse blocks, I used some [8 gauge power wire from Amazon](https://www.amazon.com/gp/product/B01MG20RSS/), which would typically be used in car stereo installations.  The connectors I used are from a generic multiple gauge [connector set on Amazon](https://www.amazon.com/gp/product/B01E5V5GMG/), again typically used to automotive applications.  The conductor portion of the wire did fit in to be crimped properly, but I did have to trim the insulation portion to fit into the connectors properly.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/PowerBlock01.jpg)
+[Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/PowerBlock01.jpg)
 
 # Power wiring - Fuse block to Numato relay board
 
@@ -79,6 +84,7 @@ I had originally ordered these [connectors from Amazon](https://www.amazon.com/g
 I ended up using [right angle plugs from eBay](https://www.ebay.com/itm/10x-DC-5-5x2-1mm-Male-Plug-Right-Angle-22AWG-Power-Connector-Cord-Cable-1-5M-T2/153595284890).  I ran the wires together from the plug to just to the upper right of the relay board, where the power and ground wires were split to run in their respective direction.  They wires are then hooked into the "NO" (normally open) connection on the respective relay.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Finished.jpg)
+[Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-Finished.jpg)
 
 # Ground wiring
 
@@ -86,29 +92,35 @@ I ran the ground wire from the plug alongside the power wire from the ATV to a l
 
 # Numato Relay Board - Wiring
 
-As broken out prior, I wired up the Numato board in stages.  I began by starting in the upper left and working my way around counter clockwisej.  This yeilded the below picture, consisting of all the power feed wires that are to be run on the top side of the board.
+As broken out prior, I wired up the Numato board in stages.  I started out laying hooking up wires at the right middle relays and working my way counter clockwise.  This yielded the below picture, consisting of all the power feed wires that are to be run on the top side of the board.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-PowerHalf.jpg)
+[Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-PowerHalf.jpg)
 
 The next set of wires hooked up were the power feed wires for the lower and lower right relays.  I had to get a little creative in routing of the lower left portion due to cable feed through slots on the case.  This picture is all the power feed wires hooked up.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-PowerFull.jpg)
+[Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-PowerFull.jpg)
 
 The next step was to begin wiring up the ATV feeds to the NO hookup on the relays.  The following picture is of the first two sets of four hooked up.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-AtvPartWired01.jpg)
+[Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-AtvPartWired01.jpg)
 
 The following pic is 12 Atv power leads hooked up to the top row of relays and 8 on the bottom row.  It looks like wires all over the place but things are coming together.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-AtvPartWired02.jpg)
+[Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-AtvPartWired02.jpg)
 
 The following two pictures of all the power wires and ground in their near final positions and a close up view of the board.  I may trim a few of the wires a few mm or so, but that will be a later date.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-FinishedAlmost.jpg)
+[Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-FinishedAlmost.jpg)
 
 The completed picture of the wiring.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Finished.jpg)
+[Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-Finished.jpg)
 
 # Tools List
 
