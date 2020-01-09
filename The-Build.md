@@ -24,7 +24,7 @@ I opened up the case to determine where things would be placed.  It was clear th
 
 # Power supplies
 
-ATVs require 5v power (same as USB).  I could have went with the USB power supplies that I had leftover from my toolbox mess I had prior, but they would not provide fusing and subsequent protection for devices.  One nice feature of these power supplies is that they can be adjusted to provide more voltage to compensate for loss across cabling.
+ATVs require 5v power (same as USB).  I could have went with the USB power supplies that I had leftover from my toolbox mess I had prior, but they would not provide fusing and subsequent protection for devices.  One nice feature of these power supplies is that they can be adjusted to provide more voltage to compensate for voltage loss across cabling.
 
 Given that I was going to do initial setup for 32 x96 minis and they each require 1 amp each, I initially went with a [40 amp power supply from Amazon](https://www.amazon.com/gp/product/B07TSKK4FR/), going with one that had decent ratings.  I later decided to upgrade to a [60 amp power supply from Amazon](https://www.amazon.com/gp/product/B07TSKK4FR/) in order to give myself some extra headroom.
 
@@ -32,6 +32,6 @@ Both of these 5v power supplies have 3 positive and 3 negative outputs.  For the
 
 # Fusing
 
-I went with an (12-way automotive fuse block from Amazon)[https://www.amazon.com/gp/product/B07SQ13PD7/] for 5v and 12b power distribution.  12-way means that there is 12 hookups for positive and negative.  Each circuit is individually fused.  3x12 is 36 5v hookups, which worked out well for 32 ATVs.
+I went with an [12-way automotive fuse block from Amazon](https://www.amazon.com/gp/product/B07SQ13PD7/) for 5v and 12b power distribution.  12-way means that there is 12 hookups for positive and negative.  Each circuit is individually fused.  3x12 is 36 5v hookups, which worked out well for 32 ATVs.
 
 Each ATV and fan has its own fuse for protection.
