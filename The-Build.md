@@ -58,7 +58,7 @@ The results of using these products can be seen in the below picture:
 
 For routing power from the power supplies to the fuse blocks, I used some [8 gauge power wire from Amazon](https://www.amazon.com/gp/product/B01MG20RSS/), which would typically be used in car stereo installations.  The connectors I used are from a generic multiple gauge [connector set on Amazon](https://www.amazon.com/gp/product/B01E5V5GMG/), again typically used to automotive applications.  The conductor portion of the wire did fit in to be crimped properly, but I did have to trim the insulation portion to fit into the connectors properly.
 
-
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/PowerBlock01.jpg)
 
 
 # Tools List
