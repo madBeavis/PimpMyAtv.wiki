@@ -6,6 +6,8 @@ The first ATVs I bought were x96 minis.  I like them as I found a vendor that ca
 
 I did purchase some a95xf1 devices as I found them on a great deal on Amazon.  They seem fine, but I don't like the anesthetics of them housed in their case and their larger board form factor would not work nicely in this build.
 
+![x96mini](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/x96mini-stock.jpg)
+
 Don't be afraid to try the x96 mini.  Do your homework with the vendor and you will be fine.
 
 # Housing the setup
