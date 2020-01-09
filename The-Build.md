@@ -4,9 +4,9 @@ Due to work/life constraints, I travel for work so I needed a setup that was por
 # Android TV Devices
 The first ATVs I bought were x96 minis.  I like them as I found a vendor that carries the correct version to be flashable, i.e. Q6X V2.3 18186.  So far I am gotten 100% (28/28 with 4 more boxed at the house to finish build )good devices from the vendor [Supvin on Amazon](https://www.amazon.com/gp/product/B07SQTNM3P/).  Before purchasing them, don't be afraid to ask the seller for the board version.
 
-I did purchase some a95xf1 devices as I found them on a great deal on Amazon.  They seem fine, but I don't like the anesthetics of them housed in their case and their larger board form factor would not work nicely in this build.
-
 ![x96mini](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/x96mini-stock.jpg)
+
+I did purchase some a95xf1 devices as I found them on a great deal on Amazon.  They seem fine, but I don't like the anesthetics of them housed in their case and their larger board form factor would not work nicely in this build.
 
 Don't be afraid to try the x96 mini.  Do your homework with the vendor and you will be fine.
 
@@ -46,7 +46,13 @@ This is a picture of a fuse block pulled out so that I could wire it up and snap
 
 For routing power from the power supplies to the fuse blocks, I used some [8 gauge power wire from Amazon](https://www.amazon.com/gp/product/B01MG20RSS/), which would typically be used in car stereo installations.  The connectors I used are from a generic multiple gauge [connector set on Amazon](https://www.amazon.com/gp/product/B01E5V5GMG/), again typically used to automotive applications.  The conductor portion of the wire did fit in to be crimped properly, but I did have to trim the insulation portion to fit into the connectors properly.
 
+
+
+
 # Tools List
+
+The following list is a few that come to mind that will help facilitate a successful completion of the project.  I work on my house and work on my vehicles often, so I have collected many tools over several decades.  The only top of the line tool from the list I would suggest is the Dremel, the rest could be lesser equivalents.
+
 * [Klein crimper](https://www.amazon.com/gp/product/B01E5V5GMG/) - I have several of these and they work exquisitely
 * Craftsman wire strippers - a quality sharp tool is better than junk
 * Various screw drivers of multiple sizes
