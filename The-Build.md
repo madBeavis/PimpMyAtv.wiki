@@ -64,7 +64,19 @@ For routing power from the power supplies to the fuse blocks, I used some [8 gau
 
 # Power wiring - Fuse block to Numato relay board
 
-I ran 18 gauge wire from the output of the fuse block to the Numato board in the wire sleeve.  For most of the runs, I used 3 wires in each sleeve, with one run of two wires.
+I ran 18 gauge wire from the output of the fuse block to the Numato board in the wire sleeve.  For most of the runs, I used 3 wires in each sleeve, with one run of two wires.  These power wires are hooked into the center of the three connections on the relay, which is labeled "C".
+
+# Power wiring - Relays to ATV
+
+I had originally ordered these [connectors from Amazon](https://www.amazon.com/gp/product/B07LH2NZFY/).  This would allow me to run wire of my choice from into the ATV.  As the build came together, it became clear that the height of these coming out the top of the ATV would be problematic.  I considered some right angle connectors, but that would have caused different space problems and introduce another thing to go wrong.
+
+I ended up using [right angle plugs from eBay](https://www.ebay.com/itm/10x-DC-5-5x2-1mm-Male-Plug-Right-Angle-22AWG-Power-Connector-Cord-Cable-1-5M-T2/153595284890).  I ran the wires together from the plug to just to the upper right of the relay board, where the power and ground wires were split to run in their respective direction.  They wires are then hooked into the "NO" (normally open) connection on the respective relay.
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Finished.jpg)
+
+# Ground wiring
+
+I ran the ground wire from the plug alongside the power wire from the ATV to a location to the upper right of the relay board.  The wires then split, with the ground bundled into groups of 6 and run to the negative portion of the fuse blocks.
 
 # Tools List
 
