@@ -24,6 +24,12 @@ To begin with, I used Numato's Rhea software on both Windows and Linux.  It is v
 
 I opened up the case to determine where things would be placed.  It was clear that the ATVs would end up where the motherboard would be mounted.  Luckily there was plenty of room for the Numato board and associated wiring to be placed on the backside of where motherboard would be mounted.  I had decided to provide fusing for all the devices individually, so I procured fuse blocks and they just happened to fit in the 3.5 inch drive bays on the caddies.  The network switches fit nicely in the 5.25 inch drive bays.  The 5v 40amp power supply for the ATVs found a home at the bottom of the 5.25 inch drive bay.  In order to run standard computer fans, a 12v 20amp power supply found a home on the outside of the 3.5 inch drive bay.
 
+# Numato Relay Board - Mounting
+
+The Numato relay board found a home on the backside of where the motherboard would mount.  I basically just picked a convenient spot which allowed plenty of room for wire to be run on the outside of it.  Since mounting the board directly to the case would be a bad idea, I needed a solution to isolate the two from each other.  I had the epiphany of using one of those thin cutting boards while I was drug to Kohls during post black friday sales and killing time while wife was shopping.  So I cut it to the size of the board and began drilling holes through the Numato board and into the cutting board.  I used the cutting board as a template and began drilling holes into the case - if i messed it up I had spares from the 3 pack I bought.  Once I was happy how things lined up, I secured it all with 4in zip ties.
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Plain.jpg)
+
 # Power supplies
 
 ATVs require 5v power (same as USB).  I could have went with the USB power supplies that I had leftover from my toolbox mess I had prior, but they would not provide fusing and subsequent protection for devices.  One nice feature of these power supplies is that they can be adjusted to provide more voltage to compensate for voltage loss across cabling.
