@@ -50,6 +50,8 @@ To surround most wiring, I went with a [wire sleeve from Amazon](https://www.ama
 
 In order to secure wires into place, I tried a couple of mounts.  The ones I ended up using were [cable tie mounts from Amazon](https://www.amazon.com/gp/product/B07NYNVHZY/).  Do note that they require zip ties to attach the wire, I used the 4in ones again.  Compared to the other products, they had the best adhesive - I didn't reuse them.  When removed, the adhesive did not leave residue where mounted but did require it to be rolled up into a ball to remove as it could not be simply pulled off.
 
+For sanity's sake, I purchased some [wiring labels](https://www.amazon.com/3M-ScotchCode-Pre-Printed-Wire-Marker/dp/B00DDEID36/).  Some may think that it clutters the install, but knowing what hooks to where is priceless versus the crazy making process of repeatedly continuity checking the setup with a multi-meter.
+
 The results of using these products can be seen in the below picture:
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Finished.jpg)
@@ -60,6 +62,9 @@ For routing power from the power supplies to the fuse blocks, I used some [8 gau
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/PowerBlock01.jpg)
 
+# Power wiring - Fuse block to Numato relay board
+
+I ran 18 gauge wire from the output of the fuse block to the Numato board in the wire sleeve.  For most of the runs, I used 3 wires in each sleeve, with one run of two wires.
 
 # Tools List
 
@@ -67,6 +72,7 @@ The following list is a few that come to mind that will help facilitate a succes
 
 * [Klein crimper](https://www.amazon.com/gp/product/B01E5V5GMG/) - I have several of these and they work exquisitely
 * Craftsman wire strippers - a quality sharp tool is better than junk
+* [Klein multi-meter](https://www.amazon.com/Multimeter-Auto-Ranging-Klein-Tools-MM400/)
 * Various screw drivers of multiple sizes
 * [Dremel 8300](https://www.amazon.com/Dremel-4300-5-Performance-Attachments-Accessories/dp/B01M1SJNVU/)
   * [Dremel 9901 carbide cutter](https://www.amazon.com/Dremel-9901-Tungsten-Carbide-Cutter/dp/B00004UDJJ/)
