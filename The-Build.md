@@ -43,3 +43,15 @@ This is a picture of a fuse block pulled out so that I could wire it up and snap
 # Power wiring - Power supplies to fuse blocks
 
 For routing power from the power supplies to the fuse blocks, I used some [8 gauge power wire from Amazon](https://www.amazon.com/gp/product/B01MG20RSS/), which would typically be used in car stereo installations.  The connectors I used are from a generic multiple gauge [connector set on Amazon](https://www.amazon.com/gp/product/B01E5V5GMG/), again typically used to automotive applications.  The conductor portion of the wire did fit in to be crimped properly, but I did have to trim the insulation portion to fit into the connectors properly.
+
+# Tools List
+* [Klein crimper](https://www.amazon.com/gp/product/B01E5V5GMG/) - I have several of these and they work exquisitely
+* Craftsman wire strippers - a quality sharp tool is better than junk
+* Various screw drivers of multiple sizes
+* [Dremel 8300](https://www.amazon.com/Dremel-4300-5-Performance-Attachments-Accessories/dp/B01M1SJNVU/)
+  * [Dremel 9901 carbide cutter](https://www.amazon.com/Dremel-9901-Tungsten-Carbide-Cutter/dp/B00004UDJJ/)
+  * Some 20+ year old Dremel cutting wheel
+  * Other random Dremel crap
+* Cordless drill
+* New set of drill bits - computer cases metal is tougher than one would imagine
+* Small wire cutters for trimming zip ties
