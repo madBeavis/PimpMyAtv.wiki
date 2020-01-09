@@ -42,6 +42,18 @@ This is a picture of a fuse block pulled out so that I could wire it up and snap
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/PowerBlock01.jpg)
 
+# General wiring
+
+Having installed high-end stereos into multiple vehicles, I wanted something safe, organized and appealing to the eye.  
+
+To surround most wiring, I went with a [wire sleeve from Amazon](https://www.amazon.com/gp/product/B07C3HM2PH/).  It comes in various sizes, I went with the 1/4" size.  It expands nicely up to over 1/2".  Simply cut to length and use a barbecue lighter to bind the ends together with heat.  To further protect the ends, they were secured with [4in zip ties](https://www.amazon.com/gp/product/B01N6FU3IR/) to keep the ends from fraying and secure things into place.
+
+In order to secure wires into place, I tried a couple of mounts.  The ones I ended up using were [cable tie mounts from Amazon](https://www.amazon.com/gp/product/B07NYNVHZY/).  Do note that they require zip ties to attach the wire, I used the 4in ones again.  Compared to the other products, they had the best adhesive - I didn't reuse them.  When removed, the adhesive did not leave residue where mounted but did require it to be rolled up into a ball to remove as it could not be simply pulled off.
+
+The results of using these products can be seen in the below picture:
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Finished.jpg)
+
 # Power wiring - Power supplies to fuse blocks
 
 For routing power from the power supplies to the fuse blocks, I used some [8 gauge power wire from Amazon](https://www.amazon.com/gp/product/B01MG20RSS/), which would typically be used in car stereo installations.  The connectors I used are from a generic multiple gauge [connector set on Amazon](https://www.amazon.com/gp/product/B01E5V5GMG/), again typically used to automotive applications.  The conductor portion of the wire did fit in to be crimped properly, but I did have to trim the insulation portion to fit into the connectors properly.
