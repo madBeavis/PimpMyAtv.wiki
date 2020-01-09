@@ -32,6 +32,8 @@ Both of these 5v power supplies have 3 positive and 3 negative outputs.  For the
 
 # Fusing
 
-I went with an [12-way automotive fuse block from Amazon](https://www.amazon.com/gp/product/B07SQ13PD7/) for 5v and 12b power distribution.  12-way means that there is 12 hookups for positive and negative.  Each circuit is individually fused.  3x12 is 36 5v hookups, which worked out well for 32 ATVs.
+I went with an [12-way automotive fuse block from Amazon](https://www.amazon.com/gp/product/B07SQ13PD7/) for 5v and 12b power distribution.  12-way means that there is 12 hookups for positive and negative.  Each circuit is individually fused.  3x12 is 36 5v hookups, which worked out well for 32 ATVs.  These fuse blocks also have an LED indicator if there is an issue with the circuit.
 
-Each ATV and fan has its own fuse for protection.
+This is a picture of a fuse block pulled out so that I could wire it up and take a picture of it.
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/PowerBlock01.jpg)
