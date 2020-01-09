@@ -26,9 +26,11 @@ I opened up the case to determine where things would be placed.  It was clear th
 
 ATVs require 5v power (same as USB).  I could have went with the USB power supplies that I had leftover from my toolbox mess I had prior, but they would not provide fusing and subsequent protection for devices.  One nice feature of these power supplies is that they can be adjusted to provide more voltage to compensate for voltage loss across cabling.
 
-Given that I was going to do initial setup for 32 x96 minis and they each require 1 amp each, I initially went with a [40 amp power supply from Amazon](https://www.amazon.com/gp/product/B07TSKK4FR/), going with one that had decent ratings.  I later decided to upgrade to a [60 amp power supply from Amazon](https://www.amazon.com/gp/product/B07TSKK4FR/) in order to give myself some extra headroom.
+Given that I was going to do initial setup for 32 x96 minis and they each require 1 amp each, I initially went with a [40 amp power supply from Amazon](https://www.amazon.com/gp/product/B07TSKK4FR/), going with one that had decent ratings.  I later decided to upgrade to a [60 amp power supply from Amazon](https://www.amazon.com/gp/product/B07TSKK4FR/) in order to give the setup some extra headroom.
 
 Both of these 5v power supplies have 3 positive and 3 negative outputs.  For the 5v power supply, each one of them feeds to one of the three 5v fuse blocks used for power distribution.  Only one 12v hookup is used as there is one 12v fuse block for power distribution to fans.  Hooking up the hot, neutral and ground to the power supplies was disassembling an old computer power plug and googling how to hook things up properly.
+
+For powering the Numato board and standard computer fans, I needed a 12v power supply.  I again purchased as [12v power supply from Amazon](https://www.amazon.com/gp/product/B01E6RMASC/) that had good ratings.
 
 # Fusing
 
@@ -37,3 +39,7 @@ I went with an [12-way automotive fuse block from Amazon](https://www.amazon.com
 This is a picture of a fuse block pulled out so that I could wire it up and snap a picture of it.  Why purple power wire?  I bought a [six pack of 18 gauge wire](https://www.amazon.com/gp/product/B07QK119BP/) to do the build and I didn't want to spend more money on over priced wire locally.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/PowerBlock01.jpg)
+
+# Power wiring - Power supplies to fuse blocks
+
+For routing power from the power supplies to the fuse blocks, I used some [8 gauge power wire from Amazon](https://www.amazon.com/gp/product/B01MG20RSS/), which would typically be used in car stereo installations.  The connectors I used are from a generic multiple gauge [connector set on Amazon](https://www.amazon.com/gp/product/B01E5V5GMG/), again typically used to automotive applications.  The conductor portion of the wire did fit in to be crimped properly, but I did have to trim the insulation portion to fit into the connectors properly.
