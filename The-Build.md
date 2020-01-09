@@ -18,3 +18,20 @@ I got tired of getting up and going to my office to power cycle devices, so I kn
 
 To begin with, I used Numato's Rhea software on both Windows and Linux.  It is very basic home control type software with basic on/off functionality.  I am currently beginning the process of writing some proper management software in Python to manage the devices in a manner more in line with the my vision.
 
+# Fitting it all into the case
+
+I opened up the case to determine where things would be placed.  It was clear that the ATVs would end up where the motherboard would be mounted.  Luckily there was plenty of room for the Numato board and associated wiring to be placed on the backside of where motherboard would be mounted.  I had decided to provide fusing for all the devices individually, so I procured fuse blocks and they just happened to fit in the 3.5 inch drive bays on the caddies.  The network switches fit nicely in the 5.25 inch drive bays.  The 5v 40amp power supply for the ATVs found a home at the bottom of the 5.25 inch drive bay.  In order to run standard computer fans, a 12v 20amp power supply found a home on the outside of the 3.5 inch drive bay.
+
+# Power supplies
+
+ATVs require 5v power (same as USB).  I could have went with the USB power supplies that I had leftover from my toolbox mess I had prior, but they would not provide fusing and subsequent protection for devices.  One nice feature of these power supplies is that they can be adjusted to provide more voltage to compensate for loss across cabling.
+
+Given that I was going to do initial setup for 32 x96 minis and they each require 1 amp each, I initially went with a [40 amp power supply from Amazon](https://www.amazon.com/gp/product/B07TSKK4FR/), going with one that had decent ratings.  I later decided to upgrade to a [60 amp power supply from Amazon](https://www.amazon.com/gp/product/B07TSKK4FR/) in order to give myself some extra headroom.
+
+Both of these 5v power supplies have 3 positive and 3 negative outputs.  For the 5v power supply, each one of them feeds to one of the three 5v fuse blocks used for power distribution.  Only one 12v hookup is used as there is one 12v fuse block for power distribution to fans.  Hooking up the hot, neutral and ground to the power supplies was disassembling an old computer power plug and googling how to hook things up properly.
+
+# Fusing
+
+I went with an (12-way automotive fuse block from Amazon)[https://www.amazon.com/gp/product/B07SQ13PD7/] for 5v and 12b power distribution.  12-way means that there is 12 hookups for positive and negative.  Each circuit is individually fused.  3x12 is 36 5v hookups, which worked out well for 32 ATVs.
+
+Each ATV and fan has its own fuse for protection.
