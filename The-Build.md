@@ -1,6 +1,8 @@
 # Foreward
 Due to work/life constraints, I travel for work so I needed a setup that was portable.  I also have horrible internet at the house, i.e. 3mbit DSL, no I don't live in the sticks but in an area where the internet providers have deemed it reasonable to not give a damn.  So the typical VPS solution that works for most would not work, as my internet would not be able to support many devices.  So given the prior, I decided to move the ATVs from their disorganized homes in toolboxes into a more workable solution.
 
+***
+
 # Android TV Devices
 The first ATVs I bought were x96 minis.  I like them as I found a vendor that carries the correct version to be flashable, i.e. Q6X V2.3 18186.  So far I have had 100% (28/28 with 4 more boxed at the house to finish build) good devices from the vendor [Supvin on Amazon](https://www.amazon.com/gp/product/B07SQTNM3P/).  Before purchasing them from any source, don't be afraid to ask the seller for the board version.
 
@@ -11,19 +13,27 @@ I did purchase some a95xf1 devices as I found them on a great deal on Amazon.  T
 
 Don't be afraid to try the x96 mini.  Do your homework with the vendor and you will be fine.
 
+***
+
 # Housing the setup
 I needed a big case to house my setup.  I started looking for a [Cooler Master Storm Stryker](http://us.coolermaster.com/product/Detail/case/storm-case/stryker.html) as I have one for my home VR development machine.  It is a classy, large and well built case but is currently unavailable new for reasonable sums of money.  It also has a handle, which is convenient for a system that is meant to be transported and oddly not many are made.
 
 After some googling, I found the [Rosewill Thor V2-W](https://www.rosewill.com/product/rosewill-thor-v2-gaming-atx-full-tower-computer-case-supports-up-to-e-atx-xl-atx-4-preinstalled-fans/) for $59.99 during the holiday sales season on [Amazon](https://www.amazon.com/gp/product/B005XUAAP2/r).  The build quality is not the same as my CM Stryker, but it is spacious and the quality is enough for an ATV setup.
+
+***
 
 # Brains of it all
 I got tired of getting up and going to my office to power cycle devices, so I knew that a means to control the power for ATVs was going to be a central part of the build.  I started looking at Hi-Link devices and had some reservations.  Given enough googling, I found the [Numato 32 Channel Ethernet Relay Module](https://numato.com/product/32-channel-ethernet-relay-module), did some more searching for acceptable control code examples and purchased a 12v one.
 
 To begin with, I used Numato's Rhea software on both Windows and Linux.  It is very basic home control type software with basic on/off functionality.  I am currently beginning the process of writing some proper management software in Python to manage the devices in a manner more in line with the my vision.
 
+***
+
 # Fitting it all into the case
 
 I opened up the case to determine where things would be placed.  It was clear that the ATVs would end up where the motherboard would be mounted.  Luckily there was plenty of room for the Numato board and associated wiring to be placed on the backside of where motherboard would be mounted.  I had decided to provide fusing for all the devices individually, so I procured fuse blocks and they just happened to fit in the 3.5 inch drive bays on the caddies.  The network switches fit nicely in the 5.25 inch drive bays.  The 5v 40amp power supply for the ATVs found a home at the bottom of the 5.25 inch drive bay.  In order to run standard computer fans, a 12v 20amp power supply found a home on the outside of the 3.5 inch drive bay.
+
+***
 
 # Numato Relay Board - Mounting
 
@@ -31,6 +41,8 @@ The Numato relay board found a home on the backside of where the motherboard wou
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Plain.jpg)
 [Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-Plain.jpg)
+
+***
 
 # Power supplies
 
@@ -42,6 +54,8 @@ Both of these 5v power supplies have 3 positive and 3 negative outputs.  For the
 
 For powering the Numato board and standard computer fans, I needed a 12v power supply.  I again purchased as [12v power supply from Amazon](https://www.amazon.com/gp/product/B01E6RMASC/) that had good ratings.
 
+***
+
 # Fusing
 
 I went with an [12-way automotive fuse block from Amazon](https://www.amazon.com/gp/product/B07SQ13PD7/) for 5v and 12v power distribution.  12-way means that there is 12 hookups for positive and negative.  Each circuit is individually fused.  3x12 is 36 5v hookups, which worked out well for 32 ATVs.  These fuse blocks also have an LED indicator if there is an issue with the circuit.
@@ -50,6 +64,8 @@ This is a picture of a fuse block pulled out so that I could wire it up and snap
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/PowerBlock01.jpg)
 [Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/PowerBlock01.jpg)
+
+***
 
 # General wiring
 
@@ -66,12 +82,16 @@ The results of using these products can be seen in the below picture:
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Finished.jpg)
 [Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-Finished.jpg)
 
+***
+
 # Power wiring - Power supplies to fuse blocks
 
 For routing power from the power supplies to the fuse blocks, I used some [8 gauge power wire from Amazon](https://www.amazon.com/gp/product/B01MG20RSS/), which would typically be used in car stereo installations.  The connectors I used are from a generic multiple gauge [connector set on Amazon](https://www.amazon.com/gp/product/B01E5V5GMG/), again typically used to automotive applications.  The conductor portion of the wire did fit in to be crimped properly, but I did have to trim the insulation portion to fit into the connectors properly.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/PowerBlock01.jpg)
 [Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/PowerBlock01.jpg)
+
+***
 
 # Power wiring - Fuse block to Numato relay board
 
@@ -86,9 +106,13 @@ I ended up using [right angle plugs from eBay](https://www.ebay.com/itm/10x-DC-5
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Finished.jpg)
 [Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-Finished.jpg)
 
+***
+
 # Ground wiring
 
 I ran the ground wire from the plug alongside the power wire from the ATV to a location to the upper right of the relay board.  The wires then split, with the ground bundled into groups of 6 and run to the negative portion of the fuse blocks.
+
+***
 
 # Numato Relay Board - Wiring
 
@@ -121,6 +145,8 @@ The completed picture of the wiring.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Finished.jpg)
 [Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-Finished.jpg)
+
+***
 
 # Tools List
 
