@@ -180,7 +180,21 @@ Before I put in the ATVs, I needed to install the fans.  The container was not b
 
 With all the fabrication work out of the way, I got to assembling the ATVs into their new home.  M2 risers are the size needed to stack the x96, so I ordered a few sets as to get a [variety set from Amazon](https://www.amazon.com/gp/product/B07D78PFQL/).  Playing around with the M2 items, I didn't like the phillips screws provided, so I purchased some [M2 hex cap screws from Amazon](https://www.amazon.com/gp/product/B07197MQM4/).
 
-It took some trial and error to get all the parts to fit nicely, but a 20mm riser was used between the ATVs.  I started at one end and worked my way to the other end assembling pieces as I go.
+It took some trial and error to get all the parts to fit nicely, but a 20mm riser was used between the ATVs.  I started at one end and worked my way to the other end assembling pieces.  Once the ATVs were all installed in the middle, I secured it with the hex cap screws on the end.  For those of us with proper man sized hands (I wear XL gloves) extreme dexterity is required - might need someone else to help if hands too big or just to clumsy.
+
+The end product is shown from a few angles.
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/AtvStorage01.jpg)
+<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/AtvStorage01.jpg)
+<br>
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/AtvStorage02.jpg)
+<br>
+<br>
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/AtvStorage03.jpg)
+<br>
+<br>
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/AtvStorage04.jpg)
+<br>
 
 # Tools List
 
