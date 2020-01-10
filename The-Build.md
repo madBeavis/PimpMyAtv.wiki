@@ -148,18 +148,39 @@ The completed picture of the wiring.
 
 ***
 
-# ATV heatsink
+# ATV - heatsink
 
-I knew that the x96 were to be air cooled, so to be effective heatsinks needed to be used.  For the CPU, I started with [14mm heatsinks from Amazon](https://www.amazon.com/gp/product/B079FP1FWR/).  The heatsinks are just big enough to cover all of the CPU.  The main problem I had with them is that the adhesive tape wasn't very sticky, so with just a bit of shaking, the heatsink came off.
+I knew that the x96 were to be air cooled, so to be effective heatsinks needed to be used.  For the CPU, I started with a [14mm heatsink from Amazon](https://www.amazon.com/gp/product/B079FP1FWR/).  The heatsinks are just big enough to cover all of the CPU.  The main problem I had with them is that the adhesive tape wasn't very sticky, so with just a bit of shaking, the heatsink came off.
 
 Knowing this wasn't going to work and that there was room for a slightly larger heatsink I went with [20mm heatsink from Amazon](https://www.amazon.com/gp/product/B079FQ22LK/) and attached them to the CPU with [thermal adhesive from Amazon](https://www.amazon.com/gp/product/B0009IQ1BU/).  The thermal adhesive has a 5 minute working time and you mix it in equal portions.
 
-I had ordered some smaller [8.8mm heatsink from Amazon](https://www.amazon.com/gp/product/B079FQ22LK/) for the other chips.
+I had ordered some smaller [8.8mm heatsink from Amazon](https://www.amazon.com/gp/product/B079FQ22LK/) for the other chips.  Do they help?  I can't say, but heatsinks do look cooler on than the chip being naked.
 
 The result of heatsinks applied to the x96 mini is shown in the below picture:
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/x96mini-heatsinks.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/x96mini-heatsinks.jpg)
+
+# ATV - Storage
+
+I couldn't just stack the ATV with a solution that is suitable for static placement on a desk or in a cabinet.  I wanted something that would provide more security and durability while providing capacity for cooling them responsibly.  I don't own a 3D printer, so that option was also off the table.
+
+Knowing the general dimensions of the ATV and area I had to house them in the case, I started looking for storage organizers.  I did some casual browsing on websites, didn't find much.  I figured I would try local stores - Kohls, Bed Bath & Beyond, Walmart, Michaels and Hobby Lobby yielded nothing that was remotely useful.  I spent a few hours looking on Amazon searching until I found the [plastic organizer on Amazon](https://www.amazon.com/gp/product/B078K1CZZS/) that I ended up using.  The dimensions worked for four ATV per comparment and would house 16 total ATV per organizer.
+
+I ruined a couple of the organizers figuring out the final form.  I ordered an 1/8" by 12in long drill bit, but it was too cunty to get things lined up for a straight shot drilling through from end to end.  I got out the dremel and just started hacking up the middle dividers - it looked like crap and wouldn't secure the ATV except by the ends.
+
+In the end, I ended up putting some risers on the x96 mini and using it as a template.  Found a sharpie in my stash that I keep from the kids and started marking where the riser meets the plastic and putting a dot.  On the ends, I just drilled a hole with a drill bit just bigger than a M2 riser.  In the middle dividers, I used a small circular blade to cut horizontally.  For the outside holes I used a Dremel carbide bit to cut holes, coming from both sides of the divider.  To finish the center holes, I just used the same carbide bit to cut down.  A quick cleanup with a sharp knife was needed to clean up edges and knock off debris.
+
+**A word of caution**:  Cutting plastic is messy, it melts and flies all over.  I would suggest safety glasses.  Plastic builds up on the cutting tools, best to let them cool and break off pieces stuck to the tool as it will either fly or damage the plastic.  Be very patient drilling large holes in the plastic, go to fast it will crack and break.
+
+Before I put in the ATVs, I needed to install the fans.  The container was not big enough to hold 120mm computer fans, biggest ones that would fit were 100mm.  There aren't many options, so I settled on a [100mm fan from Amazon](https://www.amazon.com/gp/product/B0781Y87ZT) and also purchased [fan covers from Amazon](https://www.amazon.com/Silver-Metal-Cooling-Finger-Computer/dp/B00NQCNVU0/) to make it less likely other cables get bound up in the fan.  Install was use the fan as a template, sharpie to mark where cuts were needed and doing the cuts with the Dremel.  Fans were installed as seen below.
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/AtvStorage-Fans.jpg)
+<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/AtvStorage-Fans.jpg)
+
+With all the fabrication work out of the way, I got to assembling the ATVs into their new home.  M2 risers are the size needed to stack the x96, so I ordered a few sets as to get a [variety set from Amazon](https://www.amazon.com/gp/product/B07D78PFQL/).  Playing around with the M2 items, I didn't like the phillips screws provided, so I purchased some [M2 hex cap screws from Amazon](https://www.amazon.com/gp/product/B07197MQM4/).
+
+It took some trial and error to get all the parts to fit nicely, but a 20mm riser was used between the ATVs.  I started at one end and worked my way to the other end assembling pieces as I go.
 
 # Tools List
 
