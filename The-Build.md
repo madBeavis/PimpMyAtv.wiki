@@ -204,6 +204,13 @@ Networking
 
 My prior setup consisted of 2x [16 port switches from Amazon](https://www.amazon.com/gp/product/B003CFATTM/).  Since I was moving up to 32 devices plus the Numato board, I swapped out one the 16 ports for a [24 port switch from Amazaon](https://www.amazon.com/gp/product/B00GNUEBC4/).  I made sure everything was going to fit and then secured with some velcro strips on the bottom of the switches and zip tied them into place in the 5.25" drive bay.  One member was worried about heat, so I added a [120mm fan from Amazon](https://www.amazon.com/gp/product/B0026ZPFDE/) to blow across the switches and also help cool the 5v power supply.
 
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/525DriveBay.jpg)
+<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/525DriveBay.jpg)
+
+Cables from the switches to ATVs and the Numator board are simple [flat network cables from Amazon](https://www.amazon.com/gp/product/B071CPJ6XN/) in lengths of 6in, 12in and 18in.  The parts are currently on order, so no pictures.
+
+***
+
 # Tools List
 
 The following list is a few that come to mind that will help facilitate a successful completion of the project.  I work on my house and work on my vehicles often, so I have collected many tools over several decades.  The only top of the line tool from the list I would suggest is the Dremel, the rest could be lesser equivalents.
