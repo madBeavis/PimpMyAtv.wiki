@@ -1,5 +1,7 @@
 # Foreward
-Due to work/life constraints, I travel for work so I needed a setup that was portable.  I also have horrible internet at the house, i.e. 3mbit DSL, no I don't live in the sticks but in an area where the internet providers have deemed it reasonable to not give a damn.  So the typical VPS solution that works for most would not work, as my internet would not be able to support many devices.  So given the prior, I decided to move the ATVs from their disorganized homes in toolboxes into a more reliable and long term solution.
+
+Due to work/life constraints, I travel for work so I needed a setup that was portable.  As most had done, I started with phones but moved to ATVs.  My setup involved two tool boxes that the ATVs used as a rather disorganized home. 
+ Given the prior, I decided to move the ATVs from their disorganized homes in toolboxes into a more reliable and long term solution.
 
 ***
 
@@ -16,28 +18,37 @@ Don't be afraid to try the x96 mini.  Do your homework with the vendor and you w
 ***
 
 # Housing the setup
-I needed a big case to house my setup.  I started looking for a [Cooler Master Storm Stryker](http://us.coolermaster.com/product/Detail/case/storm-case/stryker.html) as I have one for my home VR development machine.  It is a classy, large and well built case but is currently unavailable new for reasonable sums of money.  It also has a handle, which is convenient for a system that is meant to be transported and oddly not many are made.
+I needed a big case to house my setup.  I started looking for a [Cooler Master Storm Stryker](http://us.coolermaster.com/product/Detail/case/storm-case/stryker.html) as I have one for my home VR development machine.  It is a classy, large and well built case but is currently unavailable new for reasonable sums of money.  It also has a handle, which is convenient for a system that is meant to be transported.  Considering the amount of gamers out there, it seems odd that there isn't more cases with handles for easy transport.
 
-After some googling, I found the [Rosewill Thor V2-W](https://www.rosewill.com/product/rosewill-thor-v2-gaming-atx-full-tower-computer-case-supports-up-to-e-atx-xl-atx-4-preinstalled-fans/) for $59.99 during the holiday sales season on [Amazon](https://www.amazon.com/gp/product/B005XUAAP2/r).  The build quality is not the same as my CM Stryker, but it is spacious and the quality is enough for an ATV setup.
+After some googling and browsing Newegg's website, I found the [Rosewill Thor V2-W](https://www.rosewill.com/product/rosewill-thor-v2-gaming-atx-full-tower-computer-case-supports-up-to-e-atx-xl-atx-4-preinstalled-fans/) for $59.99 during the holiday sales season on [Amazon](https://www.amazon.com/gp/product/B005XUAAP2/r).  The build quality is not the same as my CM Stryker and it has no handle, but it is spacious and the quality is enough for an ATV setup.
 
 ***
 
 # Brains of it all
-I got tired of getting up and going to my office to power cycle devices, so I knew that a means to control the power for ATVs was going to be a central part of the build.  I started looking at Hi-Link devices and had some reservations.  Given enough googling, I found the [Numato 32 Channel Ethernet Relay Module](https://numato.com/product/32-channel-ethernet-relay-module), did some more searching for acceptable control code examples and purchased a 12v one.
 
-To begin with, I used Numato's Rhea software on both Windows and Linux.  It is very basic home control type software with basic on/off functionality.  I am currently beginning the process of writing some proper management software in Python to manage the devices in a manner more in line with the my vision.
+I got tired of getting up and going to my office to power cycle devices, so I knew that a means to control the power for ATVs was going to be a central part of the build.  A reboot through scrcpy or adb often works, but a power cycle is a more effective solution.
+
+I started looking at Hi-Link devices and had some reservations.  There were some internet discussions about the boards regarding them having duplicate mac addresses, but another MAD user has confirmed this to not be accurate.  I also had more than 18 x96 minis, so I would require two of these to do the build.
+
+Given enough googling, I found the [Numato 32 Channel Ethernet Relay Module](https://numato.com/product/32-channel-ethernet-relay-module).  I did some more searching for acceptable control code examples and found them, although it uses telnet over tcpip to interact with the board.  It comes in two options for voltage, 24v and 12v.  I purchased the 12v version as I could not find a reason to go 24v and it would require one less power supply or power adapter to run it.
+
+The relay setup is standard.  Power is fed into the "C" connection.  There is a connection for "NC" (normally closed) which allows power to flow from "C" to "NC" when no voltage is applied to the relay.  The "NO" (normally open) provides power when the relay is energized.  I used the normally open option for the build.
+
+To begin with, I used Numato's Rhea software on both Windows and Linux.  It is very basic home control type software with basic on/off functionality, but I can power cycle devices without getting off the couch and going to my office.  I am currently beginning the process of writing some proper management software in Python to manage the devices in a manner more in line with the my vision.
 
 ***
 
 # Fitting it all into the case
 
-I opened up the case to determine where things would be placed.  It was clear that the ATVs would end up where the motherboard would be mounted.  Luckily there was plenty of room for the Numato board and associated wiring to be placed on the backside of where motherboard would be mounted.  I had decided to provide fusing for all the devices individually, so I procured fuse blocks and they just happened to fit in the 3.5 inch drive bays on the caddies.  The network switches fit nicely in the 5.25 inch drive bays.  The 5v 40amp power supply for the ATVs found a home at the bottom of the 5.25 inch drive bay.  In order to run standard computer fans, a 12v 20amp power supply found a home on the outside of the 3.5 inch drive bay.
+I opened up the case to determine where things would be placed.  It was clear that the ATVs would end up where the motherboard would be mounted.  Luckily there was plenty of room for the Numato board and associated wiring to be placed on the backside of where motherboard would be mounted.  I had decided to provide fusing for all the devices individually, so I procured fuse blocks and they just happened to fit in the 3.5 inch drive bays on the caddies.  The network switches fit nicely in the 5.25 inch drive bays.  The 5v 40amp (replaced with 60amp) power supply for the ATVs found a home at the bottom of the 5.25 inch drive bay.  In order to run standard computer fans, a 12v 10amp power supply found a home on the outside of the 3.5 inch drive bay.
 
 ***
 
 # Numato Relay Board - Mounting
 
-The Numato relay board found a home on the backside of where the motherboard would mount.  I basically just picked a convenient spot which allowed plenty of room for wire to be run on the outside of it.  Since mounting the board directly to the case would be a bad idea, I needed a solution to isolate the two from each other.  I had the epiphany of using one of those thin cutting boards while I was drug to Kohls during post black friday sales and killing time while wife was shopping.  So I cut it to the size of the board and began drilling holes through the Numato board and into the cutting board.  I used the cutting board as a template and began drilling holes into the case - if i messed it up I had spares from the 3 pack I bought.  Once I was happy how things lined up, I secured it all with 4in zip ties.
+The Numato relay board found a home on the backside of where the motherboard would mount.  I basically just picked a convenient spot which allowed plenty of room for wire to be run on the outside of it.  Since mounting the board directly to the case would be a bad idea, I needed a solution to isolate the two from each other.  I could have done risers, but that sounded like too much effort.
+
+I had the epiphany of using one of those thin cutting boards while I was drug to Kohls during post black friday sales and killing time while wife was shopping.  So I cut it to the size of the board and began drilling holes through the Numato board and into the cutting board.  I used the cutting board as a template and began drilling holes into the case - if i messed it up I had spares from the 3 pack I bought.  Once I was happy how things lined up, I secured it all with 4in zip ties.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Plain.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-Plain.jpg)
@@ -50,9 +61,11 @@ ATVs require 5v power (same as USB).  I could have went with the USB power suppl
 
 Given that I was going to do initial setup for 32 x96 minis and they each require 1 amp each, I initially went with a [40 amp power supply from Amazon](https://www.amazon.com/gp/product/B07TSKK4FR/), going with one that had decent ratings.  I later decided to upgrade to a [60 amp power supply from Amazon](https://www.amazon.com/gp/product/B07TSKK4FR/) in order to give the setup some extra headroom.
 
-Both of these 5v power supplies have 3 positive and 3 negative outputs.  For the 5v power supply, each one of them feeds to one of the three 5v fuse blocks used for power distribution.  Only one 12v hookup is used as there is one 12v fuse block for power distribution to fans.  Hooking up the hot, neutral and ground to the power supplies was disassembling an old computer power plug and googling how to hook things up properly.
+Both of these 5v power supplies have 3 positive and 3 negative outputs.  For the 5v power supply, each one of them feeds to one of the three 5v fuse blocks used for power distribution.  Only one 12v hookup is used as there is one 12v fuse block for power distribution to fans.  Providing 120v power to the power supplies involved hooking up the hot, neutral and ground to the power supplies.  I used a couple of old computer power plugs and googled how to hook things up properly.
 
 For powering the Numato board and standard computer fans, I needed a 12v power supply.  I again purchased as [12v power supply from Amazon](https://www.amazon.com/gp/product/B01E6RMASC/) that had good ratings.
+
+Both power supplies are secured to the case by heavy duty velcro.
 
 ***
 
@@ -65,7 +78,7 @@ This is a picture of a fuse block pulled out so that I could wire it up and snap
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/PowerBlock01.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/PowerBlock01.jpg)
 
-The fuse blocks are secured to the 3.5" drive caddies.  I left extra wire so that they could be removed and worked on.
+The fuse blocks are secured to the 3.5" drive caddies with velcro.  I left extra wire so that they could be removed and worked on.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/PowerBlock-In35Bays.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/PowerBlock-In35Bays.jpg)
@@ -76,9 +89,9 @@ The fuse blocks are secured to the 3.5" drive caddies.  I left extra wire so tha
 
 Having installed high-end stereos into multiple vehicles, I wanted something safe, organized and appealing to the eye.  
 
-To surround most wiring, I went with a [wire sleeve from Amazon](https://www.amazon.com/gp/product/B07C3HM2PH/).  It comes in various sizes, I went with the 1/4" size.  It expands nicely up to over 1/2".  Simply cut to length and use a barbecue lighter to bind the ends together with heat.  To further protect the ends, they were secured with [4in zip ties](https://www.amazon.com/gp/product/B01N6FU3IR/) to keep the ends from fraying and secure things into place.
+To surround most wiring, I went with a [wire sleeve from Amazon](https://www.amazon.com/gp/product/B07C3HM2PH/).  It comes in various sizes, I went with the 1/4" size.  It expands nicely up to over 1/2".  Simply cut to length and use a barbecue lighter to bind the ends together with heat.  Snaking wire through it does take some practice.  To further protect the ends, they were secured with [4in zip ties](https://www.amazon.com/gp/product/B01N6FU3IR/) to keep the ends from fraying and secure things into place.
 
-In order to secure wires into place, I tried a couple of mounts.  The ones I ended up using were [cable tie mounts from Amazon](https://www.amazon.com/gp/product/B07NYNVHZY/).  Do note that they require zip ties to attach the wire, I used the 4in ones again.  Compared to the other products, they had the best adhesive - I didn't reuse them.  When removed, the adhesive did not leave residue where mounted but did require it to be rolled up into a ball to remove as it could not be simply pulled off.
+In order to secure wires into place, I tried a couple of mounts.  The ones I ended up using were [cable tie mounts from Amazon](https://www.amazon.com/gp/product/B07NYNVHZY/).  Do note that they require zip ties to attach the wire, I used the 4in ones again.  Compared to the other products I bought, they had the best adhesive.  When removed, the adhesive did not leave residue but did require it to be rolled up into a ball to remove as it could not be simply pulled off.
 
 For sanity's sake, I purchased some [wiring labels](https://www.amazon.com/3M-ScotchCode-Pre-Printed-Wire-Marker/dp/B00DDEID36/).  Some may think that it clutters the install, but knowing what hooks to where is priceless versus the crazy making process of repeatedly continuity checking the setup with a multi-meter.
 
@@ -98,15 +111,15 @@ For routing power from the power supplies to the fuse blocks, I used some [8 gau
 
 ***
 
-# Power wiring - Fuse block to Numato relay board
+# Power wiring - Fuse block to Numato relays
 
 I ran 18 gauge wire from the output of the fuse block to the Numato board in the wire sleeve.  For most of the runs, I used 3 wires in each sleeve, with one run of two wires.  These power wires are hooked into the center of the three connections on the relay, which is labeled "C".
 
 # Power wiring - Relays to ATV
 
-I had originally ordered these [connectors from Amazon](https://www.amazon.com/gp/product/B07LH2NZFY/).  This would allow me to run wire of my choice from into the ATV.  As the build came together, it became clear that the height of these coming out the top of the ATV would be problematic.  I considered some right angle connectors, but that would have caused different space problems and introduce another thing to go wrong.
+I had originally ordered these [connectors from Amazon](https://www.amazon.com/gp/product/B07LH2NZFY/).  This would allow me to run wire of my choice from into the ATV.  As the build came together, it became clear that the height of these coming out the top of the ATV would be problematic.  I considered some right angle connectors, but that would have caused different space problems and introduce another connection to go wrong.
 
-I ended up using [right angle plugs from eBay](https://www.ebay.com/itm/10x-DC-5-5x2-1mm-Male-Plug-Right-Angle-22AWG-Power-Connector-Cord-Cable-1-5M-T2/153595284890).  I ran the wires together from the plug to just to the upper right of the relay board, where the power and ground wires were split to run in their respective direction.  They wires are then hooked into the "NO" (normally open) connection on the respective relay.
+I ended up using [right angle plugs from eBay](https://www.ebay.com/itm/10x-DC-5-5x2-1mm-Male-Plug-Right-Angle-22AWG-Power-Connector-Cord-Cable-1-5M-T2/153595284890).  I ran the wires together from the plug to just to the upper right of the relay board, where the power and ground wires were split to run in their respective direction.  They wires are then hooked into the "NO" connection on the respective relay.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Finished.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-Finished.jpg)
