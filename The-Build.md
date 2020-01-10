@@ -65,6 +65,11 @@ This is a picture of a fuse block pulled out so that I could wire it up and snap
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/PowerBlock01.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/PowerBlock01.jpg)
 
+The fuse blocks are secured to the 3.5" drive caddies.  I left extra wire so that they could be removed and worked on.
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/PowerBlock-In35Bays.jpg)
+<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/PowerBlock-In35Bays.jpg)
+
 ***
 
 # General wiring
