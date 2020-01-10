@@ -216,6 +216,23 @@ Cables from the switches to ATVs and the Numator board are simple [flat network 
 
 ***
 
+# Cooling
+
+The case comes stock with a generous amount of fans: 230mm in front, 230mm on side, 230mm on top and 140mm on the top back.  All the stock fans are unidentifiable models, so I have no clue on air flow ratings.  For effective cooling, air flow is king, so a few upgrades were made.
+
+I added a [120mm fan from Amazon](https://www.amazon.com/gp/product/B0026ZPFDE/) to help cool the network switches.
+
+Given the air flow path for the front fan, I didn't feel like spending extra money on a flow constricted fan that is in a tight space.
+
+For the top, I decided to replace the top 230mm fan with 2x [140mm fans from Amazon](https://www.amazon.com/gp/product/B00VYEHUPE/) in order to increase air flow.  The same fan was used to replace the stock 140mm on the top back.
+
+For the side, I decided to replace the 230mm fan with 4x [120mm fans from Amazon[() in order to increase air flow.
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/CaseSide.jpg)
+<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/CaseSide.jpg)
+
+***
+
 # Tools List
 
 The following list is a few that come to mind that will help facilitate a successful completion of the project.  I work on my house and work on my vehicles often, so I have collected many tools over several decades.  The only top of the line tool from the list I would suggest is the Dremel, the rest could be lesser equivalents.
