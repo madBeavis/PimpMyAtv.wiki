@@ -161,6 +161,8 @@ The result of heatsinks applied to the x96 mini is shown in the below picture:
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/x96mini-heatsinks.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/x96mini-heatsinks.jpg)
 
+***
+
 # ATV - Storage
 
 I couldn't just stack the ATV with a solution that is suitable for static placement on a desk or in a cabinet.  I wanted something that would provide more security and durability while providing capacity for cooling them responsibly.  I don't own a 3D printer, so that option was also off the table.
@@ -195,6 +197,8 @@ The end product is shown from a few angles.
 <br><br>
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/AtvStorage04.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/AtvStorage04.jpg)
+
+***
 
 # Tools List
 
