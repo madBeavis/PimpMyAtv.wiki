@@ -165,7 +165,7 @@ The result of heatsinks applied to the x96 mini is shown in the below picture:
 
 # ATV - Storage
 
-I couldn't just stack the ATV with a solution that is suitable for static placement on a desk or in a cabinet.  I wanted something that would provide more security and durability while providing capacity for cooling them responsibly.  I don't own a 3D printer, so that option was also off the table.
+I couldn't just stack the ATVs in a solution that is suitable for static placement on a desk or in a cabinet.  I wanted something that would provide more security and durability while providing capacity for cooling them responsibly.  I don't own a 3D printer, so that option was also off the table.
 
 Knowing the general dimensions of the ATV and area I had to house them in the case, I started looking for storage organizers.  I did some casual browsing on websites, didn't find much.  I figured I would try local stores - Kohls, Bed Bath & Beyond, Walmart, Michaels and Hobby Lobby yielded nothing that was remotely useful.  I spent a few hours looking on Amazon searching until I found the [plastic organizer on Amazon](https://www.amazon.com/gp/product/B078K1CZZS/) that I ended up using.  The dimensions worked for four ATV per comparment and would house 16 total ATV per organizer.
 
@@ -184,7 +184,7 @@ With all the fabrication work out of the way, I got to assembling the ATVs into 
 
 It took some trial and error to get all the parts to fit nicely, but a 20mm riser was used between the ATVs.  I started at one end and worked my way to the other end assembling pieces.  Once the ATVs were all installed in the middle, I secured it with the hex cap screws on the end.  For those of us with proper man sized hands (I wear XL gloves) extreme dexterity is required - might need someone else to help if hands too big or just to clumsy.
 
-The end product is shown from a few angles.
+As I was going to run 32 ATVs, I repeated the process for a second container.  The end product is shown from a few angles.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/AtvStorage01.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/AtvStorage01.jpg)
@@ -199,6 +199,10 @@ The end product is shown from a few angles.
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/AtvStorage04.jpg)
 
 ***
+
+Networking
+
+My prior setup consisted of 2x [16 port switches from Amazon](https://www.amazon.com/gp/product/B003CFATTM/).  Since I was moving up to 32 devices plus the Numato board, I swapped out one the 16 ports for a [24 port switch from Amazaon](https://www.amazon.com/gp/product/B00GNUEBC4/).  I made sure everything was going to fit and then secured with some velcro strips on the bottom of the switches and zip tied them into place in the 5.25" drive bay.  One member was worried about heat, so I added a [120mm fan from Amazon](https://www.amazon.com/gp/product/B0026ZPFDE/) to blow across the switches and also help cool the 5v power supply.
 
 # Tools List
 
