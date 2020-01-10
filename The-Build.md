@@ -121,7 +121,7 @@ I ran the ground wire from the plug alongside the power wire from the ATV to a l
 
 # Numato Relay Board - Wiring
 
-As broken out prior, I wired up the Numato board in stages.  I started out laying hooking up wires at the right middle relays and working my way counter clockwise.  This yielded the below picture, consisting of all the power feed wires that are to be run on the top side of the board.
+As broken out prior, I wired up the Numato board in stages.  I started out hooking up wires at the right middle relays and working my way counter clockwise.  This yielded the below picture, consisting of all the power feed wires that are to be run on the top side of the board.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-PowerHalf.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-PowerHalf.jpg)
