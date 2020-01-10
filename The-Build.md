@@ -139,7 +139,7 @@ The following pic is 12 Atv power leads hooked up to the top row of relays and 8
 The following two pictures of all the power wires and ground in their near final positions and a close up view of the board.  I may trim a few of the wires a few mm or so, but that will be a later date.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-FinishedAlmost.jpg)
-<br>[Fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-FinishedAlmost.jpg)
+<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-FinishedAlmost.jpg)
 
 The completed picture of the wiring.
 
@@ -147,6 +147,19 @@ The completed picture of the wiring.
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-Finished.jpg)
 
 ***
+
+# ATV heatsink
+
+I knew that the x96 were to be air cooled, so to be effective heatsinks needed to be used.  For the CPU, I started with [14mm heatsinks from Amazon](https://www.amazon.com/gp/product/B079FP1FWR/).  The heatsinks are just big enough to cover all of the CPU.  The main problem I had with them is that the adhesive tape wasn't very sticky, so with just a bit of shaking, the heatsink came off.
+
+Knowing this wasn't going to work and that there was room for a slightly larger heatsink I went with [20mm heatsink from Amazon](https://www.amazon.com/gp/product/B079FQ22LK/) and attached them to the CPU with [thermal adhesive from Amazon](https://www.amazon.com/gp/product/B0009IQ1BU/).  The thermal adhesive has a 5 minute working time and you mix it in equal portions.
+
+I had ordered some smaller [8.8mm heatsink from Amazon](https://www.amazon.com/gp/product/B079FQ22LK/) for the other chips.
+
+The result of heatsinks applied to the x96 mini is shown in the below picture:
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/x96mini-heatsinks.jpg)
+<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/x96mini-heatsinks.jpg)
 
 # Tools List
 
