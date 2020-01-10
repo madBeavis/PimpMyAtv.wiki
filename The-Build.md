@@ -226,7 +226,7 @@ Given the air flow path for the front fan, I didn't feel like spending extra mon
 
 For the top, I decided to replace the top 230mm fan with 2x [140mm fans from Amazon](https://www.amazon.com/gp/product/B00VYEHUPE/) in order to increase air flow.  The same fan was used to replace the stock 140mm on the top back.
 
-For the side, I decided to replace the 230mm fan with 4x [120mm fans from Amazon[() in order to increase air flow.
+For the side, I decided to replace the 230mm fan with 4x [120mm fans from Amazon](https://www.amazon.com/gp/product/B0026ZPFDE/) in order to increase air flow.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/CaseSide.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/CaseSide.jpg)
