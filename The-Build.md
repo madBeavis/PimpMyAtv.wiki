@@ -28,11 +28,11 @@ After some googling and browsing Newegg's website, I found the [Rosewill Thor V2
 
 I got tired of getting up and going to my office to power cycle devices, so I knew that a means to control the power for ATVs was going to be a central part of the build.  A reboot through scrcpy or adb often works, but a power cycle is a more effective solution.
 
-I started looking at Hi-Link devices and had some reservations.  There were some internet discussions about the boards regarding them having duplicate mac addresses, but another MAD user has confirmed this to not be accurate.  I also had more than 18 x96 minis, so I would require two of these to do the build.
+I started looking at Hi-Link devices and had some reservations.  There were some internet discussions about the boards regarding them having duplicate mac addresses, but another MAD user has confirmed this to not be accurate.  I also had more than 16 x96 minis, so I would require two of these to do the build.
 
 Given enough googling, I found the [Numato 32 Channel Ethernet Relay Module](https://numato.com/product/32-channel-ethernet-relay-module).  I did some more searching for acceptable control code examples and found them, although it uses telnet over tcpip to interact with the board.  It comes in two options for voltage, 24v and 12v.  I purchased the 12v version as I could not find a reason to go 24v and it would require one less power supply or power adapter to run it.
 
-The relay setup is standard.  Power is fed into the "C" connection.  There is a connection for "NC" (normally closed) which allows power to flow from "C" to "NC" when no voltage is applied to the relay.  The "NO" (normally open) provides power when the relay is energized.  I used the normally open option for the build.
+The relay setup is standard.  Power is fed into the "C" connection.  There is a connection for "NC" (normally closed) which allows power to flow from "C" to "NC" when no voltage is applied to the relay.  The "NO" (normally open) provides power when the relay is energized.  I used the NO option for the build as I wanted the devices to default to the power off state.
 
 To begin with, I used Numato's Rhea software on both Windows and Linux.  It is very basic home control type software with basic on/off functionality, but I can power cycle devices without getting off the couch and going to my office.  I am currently beginning the process of writing some proper management software in Python to manage the devices in a manner more in line with the my vision.
 
@@ -40,15 +40,15 @@ To begin with, I used Numato's Rhea software on both Windows and Linux.  It is v
 
 # Fitting it all into the case
 
-I opened up the case to determine where things would be placed.  It was clear that the ATVs would end up where the motherboard would be mounted.  Luckily there was plenty of room for the Numato board and associated wiring to be placed on the backside of where motherboard would be mounted.  I had decided to provide fusing for all the devices individually, so I procured fuse blocks and they just happened to fit in the 3.5 inch drive bays on the caddies.  The network switches fit nicely in the 5.25 inch drive bays.  The 5v 40amp (replaced with 60amp) power supply for the ATVs found a home at the bottom of the 5.25 inch drive bay.  In order to run standard computer fans and the Numato board, a 12v 10amp power supply found a home on the outside of the 3.5 inch drive bay.
+I opened up the case to determine where things would be placed.  It was clear that the ATVs would end up where the motherboard would be mounted.  Luckily there was plenty of room for the Numato board and associated wiring to be placed on the backside of where motherboard would be mounted.  I had decided to provide fusing for all the devices individually, so I procured fuse blocks and they just happened to fit in the 3.5 inch drive bays on the caddies when alternating ones were removed.  The network switches fit nicely in the 5.25 inch drive bays.  The 5v 40amp (replaced with 60amp) power supply for the ATVs found a home at the bottom of the 5.25 inch drive bay.  In order to run standard computer fans and the Numato board, a 12v 10amp power supply found a home on the outside of the 3.5 inch drive bay.
 
 ***
 
 # Numato Relay Board - Mounting
 
-The Numato relay board found a home on the backside of where the motherboard would mount.  I basically just picked a convenient spot which allowed plenty of room for wire to be run on the outside of it.  Since mounting the board directly to the case would be a bad idea, I needed a solution to isolate the two from each other.  I could have done risers, but that sounded like too much effort.
+The Numato relay board found a home on the backside of where the motherboard would mount.  I basically just picked a convenient spot which allowed plenty of room for wire to be run on the outside of it.  Since mounting the board directly to the case would be a bad idea, I needed a solution to isolate the two from each other.  I could have done risers, but that sounded like little return on investment.
 
-I had the epiphany of using one of those thin cutting boards while I was drug to Kohls during post black friday sales and killing time while wife was shopping.  So I cut it to the size of the board and began drilling holes through the Numato board and into the cutting board.  I used the cutting board as a template and began drilling holes into the case - if i messed it up I had spares from the 3 pack I bought.  Once I was happy how things lined up, I secured it all with 4in zip ties.
+I had the epiphany of using one of those thin cutting boards while wandering around the kitchen section when I was drug to Kohls during post black friday sales and killing time while wife was shopping.  So I cut it to the size of the board and began drilling holes through the Numato board and into the cutting board.  I used the cutting board as a template and began drilling holes into the case - if i messed it up I had spares from the 3 pack I bought.  Once I was happy how things lined up, I secured it all with 4in zip ties.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Plain.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-Plain.jpg)
@@ -59,13 +59,13 @@ I had the epiphany of using one of those thin cutting boards while I was drug to
 
 ATVs require 5v power.  I could have went with the USB power supplies that I had leftover from my toolbox mess I had prior, but they would not provide fusing and subsequent protection for devices.  One nice feature of these power supplies is that they can be adjusted to provide more voltage to compensate for voltage loss across cabling.
 
-Given that I was going to do initial setup for 32 x96 minis and they each require 1 amp each, I initially went with a [40 amp power supply from Amazon](https://www.amazon.com/gp/product/B07TSKK4FR/), going with one that had decent ratings.  I later decided to upgrade to a [60 amp power supply from Amazon](https://www.amazon.com/gp/product/B07TSKK4FR/) in order to give the setup some extra headroom.
-
-Both of these 5v power supplies have 3 positive and 3 negative outputs.  For the 5v power supply, each one of them feeds to one of the three 5v fuse blocks used for power distribution.  Only one 12v hookup is used as there is one 12v fuse block for power distribution to fans and Numato board.
-
-Providing 120v power to the power supplies involved hooking up the hot, neutral and ground to the power supplies.  I used a couple of old computer power plugs and googled how to hook things up properly.
+Given that I was going to do initial setup for 32 x96 minis and they each requires approximately 1 amp each, I initially went with a [40 amp power supply from Amazon](https://www.amazon.com/gp/product/B07TSKK4FR/), choosing one that had higher ratings.  I later decided to upgrade to a [60 amp power supply from Amazon](https://www.amazon.com/gp/product/B07TSKK4FR/) in order to give the setup some extra operational headroom instead of running at 80% of capacity.
 
 For powering the Numato board and standard computer fans, I needed a 12v power supply.  I again purchased as [12v power supply from Amazon](https://www.amazon.com/gp/product/B01E6RMASC/) that had good ratings.
+
+The 5v power supply has 3 positive and 3 negative outputs.  For the 5v power supply, each one of them feeds to one of the three 5v fuse blocks used for power distribution.  Only one 12v hookup is used as there is one 12v fuse block for power distribution to fans and Numato board.
+
+Providing 120v power to the power supplies involved hooking up wires to the hot, neutral and ground to the power supplies.  I used a couple of old computer power plugs and googled how to hook things up properly.
 
 Both power supplies are secured to the case by heavy duty velcro.
 
@@ -73,7 +73,7 @@ Both power supplies are secured to the case by heavy duty velcro.
 
 # Fusing
 
-I went with an [12-way automotive fuse block from Amazon](https://www.amazon.com/gp/product/B07SQ13PD7/) for 5v and 12v power distribution.  12-way means that there is 12 hookups for positive and negative.  Each circuit is individually fused.  3x12 is 36 5v hookups, which worked out well for 32 ATVs.  These fuse blocks also have an LED indicator if there is an issue with the circuit.
+I went with an [12-way automotive fuse block from Amazon](https://www.amazon.com/gp/product/B07SQ13PD7/) for 5v and 12v power distribution.  12-way means that there is 12 hookups for positive and negative.  Each positive circuit is individually fused.  3x12 is 36 5v hookups, which worked out well for 32 ATVs.  These fuse blocks also have an LED indicator if there is an issue with the circuit.
 
 This is a picture of a fuse block pulled out so that I could wire it up and snap a picture of it.  Why purple power wire?  I bought a [six pack of 18 gauge wire](https://www.amazon.com/gp/product/B07QK119BP/) to do the build and I didn't want to spend more money on over priced wire locally.
 
@@ -91,7 +91,7 @@ The fuse blocks are secured to the 3.5" drive caddies with velcro.  I left extra
 
 Having installed high-end stereos into multiple vehicles, I wanted something safe, organized and appealing to the eye.  
 
-To surround most wiring, I went with a [wire sleeve from Amazon](https://www.amazon.com/gp/product/B07C3HM2PH/).  It comes in various sizes, I went with the 1/4" size.  It expands nicely up to over 1/2".  Simply cut to length and use a barbecue lighter to bind the ends together with heat.  Snaking wire through it does take some practice.  To further protect the ends, they were secured with [4in zip ties](https://www.amazon.com/gp/product/B01N6FU3IR/) to keep the ends from fraying and secure things into place.
+To surround most wiring, I went with a [wire sleeve from Amazon](https://www.amazon.com/gp/product/B07C3HM2PH/).  It comes in various sizes, I went with the 1/4" size.  It expands nicely up to over 1/2".  Simply cut to length and use a barbecue lighter to bind the ends together with heat.  Snaking wire through it does take some practice.  To further protect the ends, they were secured with [4in zip ties](https://www.amazon.com/gp/product/B01N6FU3IR/) to keep the ends from fraying and secure things into position.
 
 In order to secure wires into place, I tried a couple of mounts.  The ones I ended up using were [cable tie mounts from Amazon](https://www.amazon.com/gp/product/B07NYNVHZY/).  Do note that they require zip ties to attach the wire, I used the 4in ones again.  Compared to the other products I bought, they had the best adhesive.  When removed, the adhesive did not leave residue but did require it to be rolled up into a ball to remove as it could not be simply pulled off.
 
@@ -106,7 +106,7 @@ The results of using these products can be seen in the below picture:
 
 # Power wiring - Power supplies to fuse blocks
 
-For routing power from the power supplies to the fuse blocks, I used some [8 gauge power wire from Amazon](https://www.amazon.com/gp/product/B01MG20RSS/), which would typically be used in car stereo installations.  The connectors I used are from a generic multiple gauge [connector set on Amazon](https://www.amazon.com/gp/product/B01E5V5GMG/), again typically used to automotive applications.  The conductor portion of the wire did fit in to be crimped properly, but I did have to trim the insulation portion to fit into the connectors properly.
+For routing power from the power supplies to the fuse blocks, I used some [8 gauge power wire from Amazon](https://www.amazon.com/gp/product/B01MG20RSS/), which would typically be used in car stereo installations.  The connectors I used are from a generic multiple gauge [connector set on Amazon](https://www.amazon.com/gp/product/B01E5V5GMG/), again typically used to automotive applications.  The conductor portion of the wire did fit in to be crimped properly, but I did have to trim the insulation portion to fit into the connectors.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/PowerBlock01.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/PowerBlock01.jpg)
@@ -130,11 +130,11 @@ I ended up using [right angle plugs from eBay](https://www.ebay.com/itm/10x-DC-5
 
 # Ground wiring
 
-I ran the ground wire from the plug alongside the power wire from the ATV to a location to the upper right of the relay board.  The wires then split, with the ground bundled into groups of 6 and run to the negative portion of the fuse blocks.
+I ran the ground wire from the plug alongside the power wire from the ATV to a location to the upper right of the relay board.  The wires then split, with the ground bundled into groups of 6 and run to the negative portion of the fuse blocks.  Refer to the picture prior, the grounds are the top two sets of wire bundles.
 
 ***
 
-# Numato Relay Board - Wiring
+# Numato Relay Board - Order of Wiring
 
 As broken out prior, I wired up the Numato board in stages.  I started out hooking up power feed wires at the right middle relays and working my way counter clockwise.  This yielded the below picture, consisting of all the power feed wires that are to be run on the top side of the board.
 
@@ -170,11 +170,13 @@ The completed picture of the wiring.
 
 # ATV - heatsink
 
-I knew that the x96 were to be air cooled, so to be effective heatsinks needed to be used.  For the CPU, I started with a [14mm heatsink from Amazon](https://www.amazon.com/gp/product/B079FP1FWR/).  The heatsinks are just big enough to cover all of the CPU.  The main problem I had with them is that the adhesive tape wasn't very sticky, so with just a bit of shaking, the heatsink came off.
+I knew that the x96 were to be air cooled, so to be effective heatsinks needed to be used.  The stock box / cooling solution is garbage in addition to not being reusable.
 
-Knowing this wasn't going to work and that there was room for a slightly larger heatsink I went with [20mm heatsink from Amazon](https://www.amazon.com/gp/product/B079FQ22LK/) and attached them to the CPU with [thermal adhesive from Amazon](https://www.amazon.com/gp/product/B0009IQ1BU/).  The thermal adhesive has a 5 minute working time and you mix it in equal portions.  I found that I could responsibly do 4 heatsinks with each small batch of adhesive.
+For the CPU, I started with a [14mm heatsink from Amazon](https://www.amazon.com/gp/product/B079FP1FWR/).  The heatsinks are just big enough to cover all of the CPU.  The main problem I had with them is that the adhesive tape wasn't very sticky, so with just a bit of shaking, the heatsink came off.  I never did get to the point of doing any temperature testing with these heatsinks.
 
-I had ordered some smaller [8.8mm heatsink from Amazon](https://www.amazon.com/gp/product/B079FQ22LK/) for the other chips.  Do they help?  I can't say, but more heatsinks do look cooler than the chip being naked.
+Knowing this wasn't going to work and that there was room for a slightly larger heatsink I went with [20mm heatsink from Amazon](https://www.amazon.com/gp/product/B079FQ22LK/) and attached them to the CPU with [thermal adhesive from Amazon](https://www.amazon.com/gp/product/B0009IQ1BU/).  The thermal adhesive has a 5 minute working time and you mix it in equal portions.  I got a clean piece of paper and mixed portions the size of a small pea.  I found that I could responsibly do 4 heatsinks with each small batch of adhesive.
+
+I had ordered some smaller [8.8mm heatsink from Amazon](https://www.amazon.com/gp/product/B079FQ22LK/) for the other chips.  Do they help?  I can't say, but more heatsinks do look cooler than the chips being naked.
 
 The result of heatsinks applied to the x96 mini is shown in the below picture:
 
@@ -185,24 +187,26 @@ The result of heatsinks applied to the x96 mini is shown in the below picture:
 
 # ATV - Storage
 
-I couldn't just stack the ATVs in a solution that is suitable for static placement on a desk or in a cabinet.  I wanted something that would provide more security and durability while providing capacity for cooling them responsibly.  I don't own a 3D printer, so that option was also off the table.
+I couldn't just stack the ATVs in a solution that is suitable for static placement on a desk, closet or in a cabinet.  I wanted something that would provide more security and durability while providing capacity for cooling them responsibly.  I don't own a 3D printer, so that option was also off the table.
 
-Knowing the general dimensions of the ATV and area I had to house them in the case, I started looking for storage organizers.  I did some casual browsing on websites, didn't find much.  I figured I would try local stores - Kohls, Bed Bath & Beyond, Walmart, Michaels and Hobby Lobby yielded nothing that was remotely useful.  I spent a few hours looking on various websites and Amazon searching until I found the [plastic organizer on Amazon](https://www.amazon.com/gp/product/B078K1CZZS/) that I ended up using.  The dimensions worked for four ATV per comparment and would house 16 total ATV per organizer.
+Knowing the general dimensions of the ATV and area I had to house them in the case, I started looking for storage organizers.  I did some casual browsing on websites, didn't find much.  I figured I would try local stores - Kohls, Bed Bath & Beyond, Walmart, Michaels, Hobby Lobby, etc yielded nothing that was remotely useful.  I spent a few hours looking on various websites and Amazon searching until I found the [plastic organizer on Amazon](https://www.amazon.com/gp/product/B078K1CZZS/) that I ended up using.  The dimensions worked for four ATV per comparment and would house 16 total ATV per organizer.
 
 I ruined a couple of the organizers figuring out the final form.  I ordered an 1/8" by 12in long drill bit, but it was too cunty to get things lined up for a straight shot drilling through from end to end.  I got out the dremel and just started hacking up the middle dividers - it looked like crap and wouldn't secure the ATV except by the ends.
 
-In the end, I ended up putting some risers on the x96 mini and using it as a template.  Found a sharpie in my stash that I keep from the kids and started marking where the riser meets the plastic and putting a dot.  On the ends, I just drilled a hole with a drill bit just bigger than a M2 riser.  In the middle dividers, I used a small circular blade on the Dremel to cut horizontally.  For the outside holes I used a Dremel carbide bit to cut holes, coming from both sides of the divider.  To finish the center holes, I just used the same carbide bit to cut down.  A quick cleanup with a sharp knife was needed to clean up edges and knock off debris.
+In the end, I ended up putting some risers on the x96 mini and using it as a template.  Found a sharpie in my stash that I keep from the kids and started marking where the riser meets the plastic and putting a dot.  On the ends, I just drilled a hole with a drill bit just bigger than a M2 riser.  In the middle dividers, for the center cut I used a small circular blade on the Dremel to cut horizontally.  For the outside holes I used a Dremel carbide bit to cut holes, coming from both sides of the divider.  To finish the center holes, I just used the same carbide bit to cut down.  A quick cleanup with a sharp knife was needed to clean up edges and knock off debris.
 
-**A word of caution**:  Cutting plastic is messy, it melts and flies all over.  I would strongly suggest safety glasses.  Plastic builds up on the cutting tools, best to let them cool and break off pieces stuck to the tool as it will either fly or damage the plastic when it comes loose on its own.  Be very patient drilling large holes in the plastic, go to fast it will crack and break.
+**A word of caution**:  Cutting plastic is messy, it melts and flies all over.  I would strongly suggest safety glasses.  Plastic pieces flying off at 30k+ rpms hurt.  Plastic builds up on the cutting tools, best to let them cool and break off pieces stuck to the tool as it will either fly or damage the plastic when it comes loose on its own.  Be very patient drilling large holes in the plastic, go too fast it will crack and/or break.
 
-Before I put in the ATVs, I needed to install the fans.  The container was not big enough to hold 120mm computer fans, biggest ones that would fit were 100mm.  There aren't many options, so I settled on a [100mm fan from Amazon](https://www.amazon.com/gp/product/B0781Y87ZT) and also purchased [fan covers from Amazon](https://www.amazon.com/Silver-Metal-Cooling-Finger-Computer/dp/B00NQCNVU0/) to make it less likely other cables get bound up in the fan.  Install was use the fan as a template, sharpie to mark where cuts were needed and doing the cuts with the Dremel.  Fans were installed as seen below.
+Before I put in the ATVs, I needed to install the fans.  The container was not big enough to hold standard sized 120mm computer fans, biggest ones that would fit were 100mm.  There aren't many options, so I settled on a [100mm fan from Amazon](https://www.amazon.com/gp/product/B0781Y87ZT) and also purchased [fan covers from Amazon](https://www.amazon.com/Silver-Metal-Cooling-Finger-Computer/dp/B00NQCNVU0/) to make it less likely other cables to get bound up in the fan.  Install was use the fan as a template, sharpie to mark where cuts were needed and doing the cuts with the Dremel.  I suppose one could try a hole saw, but hard to say how well one would work on plastic.  Fans were installed as seen below.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/AtvStorage-Fans.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/AtvStorage-Fans.jpg)
 
-With all the fabrication work out of the way, I got to assembling the ATVs into their new home.  M2 risers are the size needed to stack the x96, so I ordered a few sets as to get a [variety set from Amazon](https://www.amazon.com/gp/product/B07D78PFQL/).  Playing around with the M2 items, I didn't like the phillips screws provided, so I purchased some [M2 hex cap screws from Amazon](https://www.amazon.com/gp/product/B07197MQM4/).
+With all the fabrication work out of the way, I got to assembling the ATVs into their new home.  M2 risers are the size needed to stack the x96, so I ordered a [variety set from Amazon](https://www.amazon.com/gp/product/B07D78PFQL/).  Playing around with the M2 items, I didn't like the phillips screws provided, as they always felt like they were going to strip, so I purchased some [M2 hex cap screws from Amazon](https://www.amazon.com/gp/product/B07197MQM4/).
 
-It took some trial and error to get all the parts to fit nicely, but a 20mm riser was used between the ATVs with others sized to keep the ATV and heatsinks from contacting the container.  I started at one end and worked my way to the other end assembling pieces.  Once the ATVs were all installed in the middle, I secured it with the hex cap screws on the end.  For those of us with proper man sized hands (I wear XL gloves) extreme dexterity is required - might need someone else to help if hands too big or just to clumsy.
+It took some trial and error to get all the parts to fit nicely, but a 20mm riser was used between the ATVs.  Other risers came down to trial and error, sized to keep the ATV and heatsinks from contacting the container and providing room for air flow.  I started at one end and worked my way to the other end assembling pieces.  Once the ATVs were all installed in the middle, I secured it with the hex cap screws on the end.  For those of us with proper man sized hands (I wear XL gloves) extreme dexterity is required - might need someone else to help if hands too big or just to not nimble.
+
+Do note that I only used the top two holes on the board.  I don't think I could have gotten the lower ones together in the same manner.  The bottom holes for each pair of x96 were connected with a 20mm M2 riser and used M2 screws to secure - not super tight but tight enough to stay together
 
 As I was going to run 32 ATVs, I repeated the process for a second container.  The end product is shown from a few angles.
 
@@ -222,18 +226,18 @@ As I was going to run 32 ATVs, I repeated the process for a second container.  T
 
 Networking
 
-My prior setup consisted of 2x [16 port switches from Amazon](https://www.amazon.com/gp/product/B003CFATTM/).  Since I was moving up to 32 devices plus the Numato board, I swapped out one the 16 ports for a [24 port switch from Amazaon](https://www.amazon.com/gp/product/B00GNUEBC4/).  I made sure everything was going to fit and then secured with some velcro strips on the bottom of the switches and zip tied them into place in the 5.25" drive bay.  One member was worried about heat, so I added a [120mm fan from Amazon](https://www.amazon.com/gp/product/B0026ZPFDE/) to blow across the switches and also help cool the 5v power supply.
+My prior setup consisted of 2x [16 port switches from Amazon](https://www.amazon.com/gp/product/B003CFATTM/).  Since I was moving up to 32 devices plus the Numato board, I swapped out one the of 16 ports for a [24 port switch from Amazon](https://www.amazon.com/gp/product/B00GNUEBC4/).  I made sure everything was going to fit and then secured with some velcro strips on the bottom of the switches and zip tied them into place in the 5.25" drive bay.  One member was worried about heat, so I added a [120mm fan from Amazon](https://www.amazon.com/gp/product/B0026ZPFDE/) to blow across the switches and also help cool the 5v power supply.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/525DriveBay.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/525DriveBay.jpg)
 
-Cables from the switches to ATVs and the Numato board are simple [flat network cables from Amazon](https://www.amazon.com/gp/product/B071CPJ6XN/) in lengths of 6in, 12in and 18in.  The parts are currently on order, so no pictures.
+Cables from the switches to ATVs and the Numato board are simple [flat network cables from Amazon](https://www.amazon.com/gp/product/B071CPJ6XN/) in lengths of 6in, 12in and 18in.  The parts are currently on order, so no pictures - 3ft cables I have don't look nice.
 
 ***
 
 # Fan Cooling
 
-The case comes stock with a generous amount of fans: 230mm in front, 230mm on side, 230mm on top and 140mm on the top back.  All the stock fans are unidentifiable models, so I have no clue on air flow ratings.  For effective cooling, air flow is king, so upgrades were made.
+The case comes stock with a generous amount of fans: 230mm bottom front, 230mm side, 230mm top and 140mm top back.  All the stock fans are unidentifiable models, so I have no clue on air flow ratings.  For effective cooling, air flow is king, so upgrades were made.
 
 I added a [120mm fan from Amazon](https://www.amazon.com/gp/product/B0026ZPFDE/) to help cool the network switches.
 
@@ -250,13 +254,13 @@ For the side, I decided to replace the 230mm fan with 4x [120mm fans from Amazon
 
 # Fan wiring
 
-I went with non-PWM fans as I wasn't going to make use of that feature.  All the fans had three wires, one positive, one one negative and one that reports the speed back to the computer.  None of the wires were marked, so strip off the ends and determine which wire does what by using a 9v battery or a power supply.
+I went with non-PWM fans as I wasn't going to make use of that feature and they cost more.  All the fans have three wires: one positive, one one negative and one that reports the speed back to the computer.  None of the wires were marked, so I stripped off the ends and determine which wire does what by using a 9v battery and marking appropriately.
 
 ***
 
 # Tools List
 
-The following list is a few that come to mind that will help facilitate a successful completion of the project.  I work on my house and work on my vehicles often, so I have collected many tools over several decades.  The only top of the line tool from the list I would suggest is the Dremel, the rest could be lesser equivalents.
+The following list is a few that come to mind that will help facilitate a successful completion of the project.  I work on my house and work on my vehicles often, so I have collected many tools over several decades (wife would say too many, but she is wrong).  The only top of the line tool from the list I would suggest is the Dremel, the rest could be lesser equivalents.
 
 * [Klein crimper](https://www.amazon.com/gp/product/B01E5V5GMG/) - I have several of these and they work exquisitely
 * Craftsman wire strippers - a quality sharp tool is better than junk
