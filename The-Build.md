@@ -295,7 +295,7 @@ The following picture shows what things look like once installed on the top bank
 The following picture shows a portion of the network cables hooked into switches.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Switches01.jpg)
-<br>[https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Switches01.jpg)
+<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Switches01.jpg)
 
 ***
 
