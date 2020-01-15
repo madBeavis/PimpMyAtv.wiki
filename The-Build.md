@@ -299,6 +299,24 @@ The following picture shows a portion of the network cables hooked into switches
 
 ***
 
+# Firing things up
+
+As one can ascertain from the pictures, all the devices were flashed prior to installation.  This is required as I like to run NFS Injector, which requires a mouse to install via twrp.  Word of caution, only use the version provided by the MAD ROM.  Later versions will lock your system down as read only!
+
+In addition to the two switches, I run Netgear's [Nighthawk x6](https://www.amazon.com/R8000-100NAS-Nighthawk-Tri-Band-Ethernet-Compatible/dp/B00KWHMR6G/) as my router.  For the router software, I use [Tomato](https://advancedtomato.com).
+
+Setting up the fixed IPs is a breeze with the relay board.  Turn on an ATV, let DHCP pick it up, assign a fixed IP to it and power down the ATV.  Rinse and repeat for all devices.  Give the router a reboot after all devices have been added to flush DHCP so that the ATVs get their correct IP address.
+
+Random thoughts:
+1. One can fix IPs on the ATVs, but having them in a central location just makes sense.
+1. To access the ATVs for modification of PogoDroid and Remote GPS Controller, I use scrcpy.
+1. Naming convention of ATVs is as follows:
+  * The first ATV is called Atv001, second Atv002 and so on
+  * I fixed the IP for Atv001 as 192.168.8.101, Atv002 as 192.168.8.102 and so on
+  * Origins are the same as DHCP name
+
+***
+
 # Tools List
 
 The following list is a few that come to mind that will help facilitate a successful completion of the project.  I work on my house and work on my vehicles often, so I have collected many tools over several decades (wife would say too many, but she is wrong).  The only top of the line tool from the list I would suggest is the Dremel, the rest could be lesser equivalents.
