@@ -256,9 +256,9 @@ I added a [120mm fan from Amazon](https://www.amazon.com/gp/product/B0026ZPFDE/)
 
 Given the air flow path for the front fan, I didn't feel like spending extra money on a flow constricted fan that is in a tight space.
 
-For the top, I decided to replace the top 230mm fan with 2x [140mm fans from Amazon](https://www.amazon.com/gp/product/B00VYEHUPE/) in order to increase air flow.  The same fan was used to replace the stock 140mm on the top back.
+For the top, I decided to replace the top 230mm fan with 2x [140mm fans from Amazon](https://www.amazon.com/gp/product/B00VYEHUPE/) in order to increase air flow.  The same fan was used to replace the stock 140mm on the top back.  I added [covers from Amazon](https://www.amazon.com/gp/product/B0799SPTCF/) for safety.
 
-For the side, I decided to replace the 230mm fan with 4x [120mm fans from Amazon](https://www.amazon.com/gp/product/B0026ZPFDE/) in order to increase air flow.
+For the side, I decided to replace the 230mm fan with 4x [120mm fans from Amazon](https://www.amazon.com/gp/product/B0026ZPFDE/) in order to increase air flow.  I later added [covers from Amazon](https://www.amazon.com/gp/product/B0043SIX4A/) for safety.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/CaseSide.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/CaseSide.jpg)
@@ -267,7 +267,30 @@ For the side, I decided to replace the 230mm fan with 4x [120mm fans from Amazon
 
 # Fan wiring
 
-I went with non-PWM fans as I wasn't going to make use of that feature and they cost more.  All the fans have three wires: one positive, one one negative and one that reports the speed back to the computer.  None of the wires were marked, so I stripped off the ends and determine which wire does what by using a 9v battery and marking appropriately.
+I went with non-PWM fans as I wasn't going to make use of that feature and they cost more.  All the fans have three wires: one positive, one one negative and one that reports the speed back to the computer.  None of the wires are marked, so I stripped off the ends and determine which wire does what by using a 9v battery and marking appropriately so that they can be connected properly in regards to polarity.
+
+***
+
+ATV wiring
+
+Once I secured the ATV enclosures into the case, I began wiring them up.  The power wires were fed through from the back of the case.  Network cables were run from the ATVs to the switches.
+
+Network cables were all [flat cables from Amazon](https://www.amazon.com/gp/product/B06ZZ6F4Y8/), as they will yield a tighter install.  I used two lengths, 1ft and 1.5ft, both are obtainable from the prior link. 
+
+Before installing the network cables, I tied them together 4in zip ties, as it was easier to do before installation than doing when hooked up.
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/NetworkCables01.jpg)
+<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/NetworkCables01.jpg)
+
+The following picture shows what things look like once installed on the top bank of ATVs.  The 3x 140mm fans used as exhaust fans at the top and top back of the case can be observed.
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/AtvWiring.jpg)
+<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/AtvWiring01.jpg)
+
+The following picture shows a portion of the network cables hooked into switches.
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/NetworkCables01.jpg)
+<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Switches01.jpg)
 
 ***
 
