@@ -26,7 +26,12 @@ After some googling and browsing Newegg's website, I found the [Rosewill Thor V2
 
 # Brains of it all
 
-I got tired of getting up and going to my office to power cycle devices, so I knew that a means to control the power for ATVs was going to be a central part of the build.  A reboot through scrcpy or adb often works, but a power cycle is a more effective solution.
+I got tired of getting up and going to my office to power cycle devices, so I knew that a means to control the power for ATVs was going to be a central part of the build.  A reboot through scrcpy or adb often works, but a power cycle is a more effective solution and that solution is using relays to control power devices.
+
+If one is not familiar with relays, here is a few links that explain relays:
+1. [Circuits Today](http://www.circuitstoday.com/working-of-relays)
+1. [Explain That Stuff](https://www.explainthatstuff.com/howrelayswork.html)
+1. [How Stuff Works](https://electronics.howstuffworks.com/relay.htm)
 
 I started looking at Hi-Link devices and had some reservations.  There were some internet discussions about the boards regarding them having duplicate mac addresses, but another MAD user has confirmed this to not be accurate.  I also had more than 16 x96 minis, so I would require two of these to do the build.
 
