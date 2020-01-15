@@ -33,7 +33,7 @@ If one is not familiar with relays, here is a few links that explain relays:
 1. [Explain That Stuff](https://www.explainthatstuff.com/howrelayswork.html)
 1. [How Stuff Works](https://electronics.howstuffworks.com/relay.htm)
 
-I started looking at Hi-Link devices and had some reservations.  There were some internet discussions about the boards regarding them having duplicate mac addresses, but another MAD user has confirmed this to not be accurate.  I also had more than 16 x96 minis, so I would require two of these to do the build.
+I started looking at Hi-Link devices and had some reservations.  There were some internet discussions about the boards regarding them having duplicate mac addresses, but another MAD user has confirmed this to not be accurate.  I also had more than 16 x96 minis, so I would require two of these to do the build.  Given that space was at a premier, I had to explore further.
 
 Given enough googling, I found the [Numato 32 Channel Ethernet Relay Module](https://numato.com/product/32-channel-ethernet-relay-module).  I did some more searching for acceptable control code examples and found them, although it uses telnet over tcpip to interact with the board.  It comes in two options for voltage, 24v and 12v.  I purchased the 12v version as I could not find a reason to go 24v and it would require one less power supply or power adapter to run it.
 
