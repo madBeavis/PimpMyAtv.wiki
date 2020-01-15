@@ -69,6 +69,17 @@ Providing 120v power to the power supplies involved hooking up wires to the hot,
 
 Both power supplies are secured to the case by heavy duty velcro.
 
+The following pictures show the power supplies in their location and power/ground wiring.  Since it is necessary, there is length to spare for all portions of wire that relate to fuse blocks, in case I need to access the fuse blocks.
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Power01.jpg)
+<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Power01.jpg)<br>
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Power02.jpg)
+<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Power02.jpg)<br>
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Power03.jpg)
+<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Power03.jpg)<br>
+
 ***
 
 # Fusing
