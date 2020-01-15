@@ -249,8 +249,6 @@ My prior setup consisted of 2x [16 port switches from Amazon](https://www.amazon
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/525DriveBay.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/525DriveBay.jpg)
 
-Cables from the switches to ATVs and the Numato board are simple [flat network cables from Amazon](https://www.amazon.com/gp/product/B071CPJ6XN/) in lengths of 6in, 12in and 18in.  The parts are currently on order, so no pictures - 3ft cables I have don't look nice.
-
 ***
 
 # Fan Cooling
