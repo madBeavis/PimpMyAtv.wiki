@@ -18,6 +18,7 @@ Don't be afraid to try the x96 mini.  Do your homework with the vendor and you w
 ***
 
 # Housing the setup
+
 I needed a big case to house my setup.  I started looking for a [Cooler Master Storm Stryker](http://us.coolermaster.com/product/Detail/case/storm-case/stryker.html) as I have one for my home VR development machine.  It is a classy, large and well built case but is currently unavailable new for reasonable sums of money.  It also has a handle, which is convenient for a system that is meant to be transported.  Considering the amount of gamers out there, it seems odd that there isn't more cases with handles for easy transport.
 
 After some googling and browsing Newegg's website, I found the [Rosewill Thor V2-W](https://www.rosewill.com/product/rosewill-thor-v2-gaming-atx-full-tower-computer-case-supports-up-to-e-atx-xl-atx-4-preinstalled-fans/) for $59.99 during the holiday sales season on [Amazon](https://www.amazon.com/gp/product/B005XUAAP2/r).  The build quality is not the same as my CM Stryker and it has no handle, but it is spacious and the quality is enough for an ATV setup.
@@ -77,6 +78,13 @@ Providing 120v power to the power supplies involved hooking up wires to the hot,
 Both power supplies are secured to the case by heavy duty velcro.
 
 The following pictures show the power supplies in their location and power/ground wiring.  Since it is necessary, there is length to spare for all portions of wire that relate to fuse blocks, in case I need to access the fuse blocks.  I just cut the zip ties, do my work and then secure them again once work has been completed.
+
+A few notes on the pictures are as follows:
+* 12v fuse block is on the bottom
+* 5v fuse blocks are the top ones
+* The small connectors at the bottom are disconnects for the ATV enclosure fans
+* The black braided wire running through the picture is used to connect the 4x side fans via the same blue connectors
+* Picture 2 and 3 show the spot where the second bank of ATVs ended up.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Power01.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Power01.jpg)<br>
@@ -239,6 +247,12 @@ As I was going to run 32 ATVs, I repeated the process for a second container.  T
 <br><br>
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/AtvStorage04.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/AtvStorage04.jpg)
+
+***
+
+ATV Enclosure Mounting
+
+The enclosures were mounted to where the motherboard would be mounted in a normal computer build.  I utilized more heavy duty velcro on the back of the enclosures and secured them further using 6in zip ties.
 
 ***
 
