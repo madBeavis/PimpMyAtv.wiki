@@ -57,6 +57,8 @@ I had the epiphany of using one of those thin cutting boards while wandering aro
 
 # Power supplies
 
+Power comes in from the wall via a [power strip from Amazon](https://www.amazon.com/gp/product/B07VVKSYCZ/).  The power supplies and the power plugs from the two switches plug in to it.
+
 ATVs require 5v power.  I could have went with the USB power supplies that I had leftover from my toolbox mess I had prior, but they would not provide fusing and subsequent protection for devices.  One nice feature of these power supplies is that they can be adjusted to provide more voltage to compensate for voltage loss across cabling.
 
 Given that I was going to do initial setup for 32 x96 minis and they each requires approximately 1 amp each, I initially went with a [40 amp power supply from Amazon](https://www.amazon.com/gp/product/B07TSKK4FR/), choosing one that had higher ratings.  I later decided to upgrade to a [60 amp power supply from Amazon](https://www.amazon.com/gp/product/B07TSKK4FR/) in order to give the setup some extra operational headroom instead of running at 80% of capacity.
