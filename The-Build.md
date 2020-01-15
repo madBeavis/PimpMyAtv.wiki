@@ -276,7 +276,7 @@ I went with non-PWM fans as I wasn't going to make use of that feature and they 
 
 ***
 
-ATV wiring
+# ATV wiring
 
 Once I secured the ATV enclosures into the case, I began wiring them up.  The power wires were fed through from the back of the case.  Network cables were run from the ATVs to the switches.
 
