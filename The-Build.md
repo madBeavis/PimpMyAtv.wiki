@@ -329,6 +329,12 @@ Random thoughts:
 
 ***
 
+# Temperature test
+
+One hope of this build is that thermals would be improved over stock ATV configuration in their stock enclosure.  Based of the [test results](https://github.com/madBeavis/PimpMyAtv/tree/master/TestResults), I think it has.  Based off the data, I can almost tell where the ATVs sit and the orientation of the board based off temperatures.  
+
+***
+
 # Tools List
 
 The following list is a few that come to mind that will help facilitate a successful completion of the project.  I work on my house and work on my vehicles often, so I have collected many tools over several decades (wife would say too many, but she is wrong).  The only top of the line tool from the list I would suggest is the Dremel, the rest could be lesser equivalents.
