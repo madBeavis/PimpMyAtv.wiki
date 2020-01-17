@@ -331,7 +331,7 @@ Random thoughts:
 
 # Temperature test
 
-One hope of this build is that thermals would be improved over stock ATV configuration in their stock enclosure.  Based of the [test results](https://github.com/madBeavis/PimpMyAtv/tree/master/TestResults), I think it has.  Based off the data, I can almost tell where the ATVs sit and the orientation of the board based off temperatures.  
+One hope of this build is that thermals would be improved over stock ATV configuration in their stock enclosure.  Based of the [test results](https://github.com/madBeavis/PimpMyAtv/tree/master/TestResults), I think it has.  One can also see where the ATVs sit in the enclosure and the orientation of the board based off temperatures.  
 
 The following is a picture to show the numbering of ATVs in the enclosure.  The top bank is 1-16 and the lower bank is 17-32.
 
