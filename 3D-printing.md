@@ -1,3 +1,3 @@
 Using a 3D printer, you can make apparatuses for storing/holding your ATVs.  The following is what has been posted regarding models that have been shared:
 
-* [25x a95xf1 holder stl file](https://discordapp.com/channels/465247740553592832/590787129458688000/662291866636779551)
+* [25x a95xf1 holder - picture + stl file](https://discordapp.com/channels/465247740553592832/590787129458688000/662291866636779551)
