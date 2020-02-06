@@ -1,6 +1,10 @@
 When using a standard USB power device, beyond the stock power brick, you have two cabling options to get power to your device.
 
-The first is a USB A-A cable.  No need to worry about USB2 or USB3.  A basic one can suffice as long as it can handle 1A of current.  Compared to barrel cables are usually the more expensive option, but they do allow you to reuse them on different devices.
+For flashing an ATV, you want a good quality short cable.  The following one has proven to work consistantly:
+
+* [USB A-A Cable - Short](https://www.amazon.com/gp/product/B00P0E3954/)
+
+For powering an ATV, the first option is a USB A-A cable.  No need to worry about USB2 or USB3.  A basic one can suffice as long as it can handle 1A of current.  Compared to barrel cables are usually the more expensive option, but they do allow you to reuse them on different devices.
 
 * [USB A-A Cable](https://www.amazon.com/Besgoods-2-Pack-Braided-Transfer-Player/dp/B07FCWS5QC)
 
