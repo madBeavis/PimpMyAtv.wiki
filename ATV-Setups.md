@@ -17,9 +17,13 @@ Stuck7hrottle (stacked ATVs)
 dongusthehunter (straighforward desktop setup)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/dongusthehunter01.jpg
 
-isdor (setup using pi, relays and 5v power supply)
+isdor (prior setup - using pi, relays and 5v power supply)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/isdor01.jpg
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/isdor02.jpg
+
+isdor (current setup housed in computer case - using pi, relays and 5v power supply)
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/isdor03.jpg
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/isdor04.jpg
 
 dkmur (well organized cabinet, Jay Pritchett would be proud)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/dkmur01.jpg
