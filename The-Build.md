@@ -200,7 +200,7 @@ I knew that the x96 were to be air cooled, so to be effective heatsinks needed t
 
 For the CPU, I started with a [14mm heatsink from Amazon](https://www.amazon.com/gp/product/B079FP1FWR/).  The heatsinks are just big enough to cover all of the CPU.  The main problem I had with them is that the adhesive tape wasn't very sticky, so with just a bit of shaking, the heatsink came off.  I never did get to the point of doing any temperature testing with these heatsinks.
 
-Knowing this wasn't going to work and that there was room for a slightly larger heatsink I went with [20mm heatsink from Amazon](https://www.amazon.com/gp/product/B079FQ22LK/) and attached them to the CPU with [thermal adhesive from Amazon](https://www.amazon.com/gp/product/B0009IQ1BU/).  The thermal adhesive has a 5 minute working time and you mix it in equal portions.  I got a clean piece of paper and mixed portions the size of a small pea.  I found that I could responsibly do 4 heatsinks with each small batch of adhesive.
+Knowing this wasn't going to work and that there was room for a slightly larger heatsink I went with [20mm heatsink from Amazon](https://www.amazon.com/gp/product/B07PDPL371/) and attached them to the CPU with [thermal adhesive from Amazon](https://www.amazon.com/gp/product/B0009IQ1BU/).  The thermal adhesive has a 5 minute working time and mixed in equal portions.  I got a clean piece of paper and mixed portions the size of a small pea.  I found that I could responsibly do 4 heatsinks with each small batch of adhesive.
 
 I had ordered some smaller [8.8mm heatsink from Amazon](https://www.amazon.com/gp/product/B079FQ22LK/) for the other chips.  Do they help?  I can't say, but more heatsinks do look cooler than the chips being naked.
 
