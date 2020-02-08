@@ -1,5 +1,7 @@
 I like the x96 mini, others don't as it has gotten a bad name for itself due to flashing issues.  Multiple versions are floating around, some can be flashed and some can't - reference the data at the end of this page.  The a95x f1 does not seem to suffer this issue, so has become the preferred device for some.
 
+My first ATV purchased was a x96.  I currently have 32 in my build.  I have 4 x95x f1 as backup devices that I utilized for scanning while doing the build.
+
 Why I prefer the x96 versus a95x:
 1. Aestetics - it just looks better
 2. Cooling - air can actually get into the case
