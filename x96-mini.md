@@ -1,8 +1,20 @@
+I like the x96 mini, others don't as it has gotten a bad name for itself due to flashing issues.  Multiple versions are floating around, some can be flashed and some can't - reference the data at the end of this page.  The a95x f1 does not seem to suffer this issue, so has become the preferred device for some.
+
+Why I prefer the x96 versus a95x:
+1. Aestetics - it just looks better
+2. Cooling - air can actually get into the case
+3. RJ45 - easy to remove, a95x is a pain in the arse
+4. Doesn't have mac address problems of the a95x
+5. Size - it is more compact than a95x
+6. Connections - can lead to a cleaner install with RJ45 and power plug right next to each other
+
+***
+
 Known working version(s):
 1. Q6X V2.3 18186
 
 Suspect/avoid:
-1. Q6X V.2.2 17355
+1. Q6X V2.2 17355
 
 Versions not working:
 1. Q9M V1.8 2D 18 11 2
