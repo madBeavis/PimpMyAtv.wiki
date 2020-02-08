@@ -35,7 +35,7 @@ Do note that quickest area to finish init will re-calc the route to one that fin
 
 For initialization, I put all the areas into one walker and put the walker on 15 devices.  Each walker area had a max walker value of 3 (15/5=3).  I let them run over night, some had finished init, some had not.  Assuming there had been sufficient passes, I killed MAD and put it into configmode.  I took init off all the 5 areas and removed the max walker limit. I truncated trs_spawn table and started up MAD again.
 
-From here, the principles are outlined as above for narrowing down end times.  Once the first area is done, the workers just spill over and start working on the next.  Just keep re-calcing until you are done.
+From here, the principles are outlined as above for narrowing down end times.  Once the first area is done, the workers just spill over and start working on the next.  Just keep re-calcing routes when end times are found until you are done.
 
 
 
