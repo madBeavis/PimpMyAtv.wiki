@@ -1,0 +1,42 @@
+# Foreward
+
+Finding spawnpoints is a critical part of having a useful setup utilizing PrioQ monster scanning method.  This is written as a quick guide to help newer folks get up and running efficiently.  The guide assumes you know the basics of geofences, areas, devices and walkers.
+
+Spawnpoints on the Madmin map are colored as follows:
+1. Green - active spawnspoint with known end time
+2. Blue - inactive spawnspoint with known end time
+3. Red - spawnspoint without known end time
+
+# Initialization
+
+Given that spawns last 30 and 60 minutes, a perfect initialization of an area would to have a worker at a spot at the top of the hour, 20 minutes of the hour and 40 minutes of the hour.  Since this is not possible, workable solutions need to be explored.
+
+A separate instance might be too extreme, but efficient initializing can be done on you main instance if done with care.  What can mess up your initialization?  Anything that reloads settings, whether it be another init finishing, pressing the "Apply Settings" button or restarting MAD.  Workers having issues will also have an impact.
+
+You begin with a geofence.  For smaller ones, say 1/4 square mile, I use one worker.  For larger ones, I use two workers to ensure good coverage.  The idea is to have it make 9 passes over spot in hopes that it gets a good sampling of times in regards to the minutes of the hour.  You don't want to have any gaps greater than 30 minutes.  I usually set 9 rounds and let it run over night.  When I wake up, it is done and working on narrowing down spawnpoint end times.
+
+# Determining endtimes
+
+In order for PrioQ to work efficiently, MAD needs to find know when the spawnpoint becomes active.  In order to do this, it needs to know how long the spawnpoint is active and when it ends.  The endtime data is only available in the last 90 seconds of the spawn.
+
+After you have initialized an area and having "coords_spawns_known" set to false, MAD will make a route to determine end times.  This is where having multiple accounts to throw at things help.  As the account(s) move through the route, they get the pokemon protos.
+
+Think of it like a roulette wheel.  You pick a number and hope the ball lands on it.  Throw more accounts on it, you get more chances to get a ball on your number.
+
+As the account(s) move through the area, they will eventually get the end times.  Monitor with the Madmin map.  When all the spawnpoints in a circle are blue or green, recalculate the route.  This will cut down on the points in the route, since you already have known data and don't need to waste time checking there.  Rinse and repeat until you get them all.
+
+# Intializing and finding end points multiple areas with multiple workers
+
+You can do multiple areas at once, one just has to be aware of the caveats.  I have initialized more than a handful at once.  Some would disagree it is a good idea, but it works for me.
+
+I made the decision to dump and redo all the spawnspoints in town during early Februrary 2020.  Lets just say I did 5 areas at a time.  I used up to 16 workers, but will use 15 as an example.
+
+Do note that quickest area to finish init will re-calc the route to one that finds end times, causing the longer ones to restart initialization.  Is it a big deal?  I am lazy and just do them over night.
+
+For initialization, I put all the areas into one walker and put the walker on 15 devices.  Each walker area had a max walker value of 3 (15/5=3).  I let them run over night, some had finished init, some had not.  Assuming there had been sufficient passes, I killed MAD and put it into configmode.  I took init off all the 5 areas and removed the max walker limit. I truncated trs_spawn table and started up MAD again.
+
+From here, the principles are outlined as above for narrowing down end times.  Once the first area is done, the workers just spill over and start working on the next.  Just keep re-calcing until you are done.
+
+
+
+
