@@ -22,9 +22,9 @@ Your environment can also impact your setup.  Animals can do all sorts of silly 
 
 # Devices
 
-The information within covers the two most common ATVs used with MAD, the x96 mini and the a95x f1.  Some parts may interchange, some may not, please verify fitness for duty prior to purchasing parts.
+The information within covers the two most common ATVs used with MAD, the [x96 mini](https://github.com/madBeavis/PimpMyAtv/wiki/x96-mini) and the a95x f1.  Some parts may interchange, some may not, please verify fitness for duty prior to purchasing parts.
 
-If you have others, concepts and parts apply, but one should expect to do much of their own research when procuring parts on less common devices.
+If you have other ATVs, concepts and parts apply, but one should expect to do much of their own research when procuring parts on less common devices.
 
 ***
 
