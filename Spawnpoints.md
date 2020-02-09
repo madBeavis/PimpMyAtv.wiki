@@ -13,7 +13,7 @@ Given that spawns last 30 and 60 minutes, a perfect initialization of an area wo
 
 A separate instance might be too extreme, but efficient initializing can be done on you main instance if done with care.  What can mess up your initialization?  Anything that reloads settings, whether it be another init finishing, pressing the "Apply Settings" button or restarting MAD.  Workers having issues will also cause an impact.
 
-You begin with a geofence.  For smaller ones, say 1/4 square mile, I use one worker.  For larger ones, I use two workers to ensure good coverage.  The idea is to have it make several passes over spot in hopes that it gets a good sampling of times in regards to the minutes of the hour.  You don't want to have any gaps greater than 30 minutes.  I usually set 20 rounds and let it run over night.  When I wake up, it is done.  I then setup the areas to narrow down spawnpoints.
+You begin with a geofence assigned to an area.  For smaller ones, say 1/4 square mile, I use one worker.  For larger ones, I use two workers to ensure good coverage.  If your init area seems awfully blank at the end, another worker may help.  The idea is to have it make several passes over spot in hopes that it gets a good sampling of times in regards to the minutes of the hour.  Basically, you don't want to have any gaps greater than 30 minutes.  I usually set 20 rounds and let it run over night.  When I wake up, it is done or completed well enough to move onto the next step.  I then setup the areas to narrow down spawnpoints.
 
 # Determining endtimes
 
