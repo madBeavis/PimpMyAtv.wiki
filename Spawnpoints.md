@@ -31,9 +31,9 @@ You can do multiple areas at once, one just has to be aware of the caveats.  I h
 
 I made the decision to dump and redo all the spawnspoints in town during early Februrary 2020.  Lets just say I did 5 areas at a time.  I used up to 16 workers, but will use 15 as an example.
 
-Do note that quickest area to finish init will re-calc the route to one that finds end times, causing the longer ones to restart initialization.  Is it a big deal?  I am lazy and just do them over night.
+Do note that quickest area to finish init will re-calc the route to one that finds end times, causing the longer ones to restart initialization.  Is it a big deal?  I am lazy and just let them run over night.
 
-For initialization, I put all the areas into one walker and put the walker on 15 devices.  Each walker area had a max walker value of 3 (15/5=3).  I let them run over night, some had finished init, some had not.  Assuming there had been sufficient passes, I killed MAD and put it into configmode.  I took init off all the 5 areas and removed the max walker limit. I truncated trs_spawn table and started up MAD again.
+For initialization, I put all the areas into one walker and put the walker on 15 devices.  Each walker area had a max walker value of 3 (15/5=3).  I let them run over night, some had finished init, some had not.  Assuming there had been sufficient passes, I killed MAD and put it into configmode.  I took init off all the 5 areas and removed the max walker limit. I truncated trs_spawn table to clear their status and started up MAD again.  It appears that there is allowed to be half as many workers on an area as there is route points.
 
 From here, the principles are outlined as above for narrowing down end times.  Once the first area is done, the workers just spill over and start working on the next.  Just keep re-calcing routes when end times are found until you are done.
 
