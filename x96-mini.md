@@ -14,6 +14,7 @@ Why I prefer the x96 versus a95x:
 
 Known working version(s):
 1. Q6X V2.3 18186
+2. Q6X V4.0 17392
 
 Suspect/avoid:
 1. Q6X V2.2 17355
