@@ -20,5 +20,5 @@ Suspect/avoid:
 1. Q6X V2.2 17355
 
 Versions not working:
-1. Q9M V1.8 2D 18112
+1. Q9M V1.8 18112
 
