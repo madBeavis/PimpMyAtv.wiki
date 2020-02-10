@@ -11,19 +11,19 @@ Spawnpoints on the Madmin map are colored as follows:
 
 Given that spawns last 30 and 60 minutes, a perfect initialization of an area would to have a worker at a spot at the top of the hour, 20 minutes of the hour and 40 minutes of the hour.  Since this is not possible, workable solutions need to be explored.
 
-A separate instance might be too extreme, but efficient initializing can be done on you main instance if done with care.  What can mess up your initialization?  Anything that reloads settings, whether it be another init finishing, pressing the "Apply Settings" button or restarting MAD.  Workers having issues will also cause an impact.
+A separate instance might be too extreme, but efficient initializing can be done on you main instance if done with care.  What can mess up your initialization?  Anything that reloads settings, whether it be another init finishing, re-calculating a route, pressing the "Apply Settings" button or restarting MAD.
 
-You begin with a geofence assigned to an area.  For smaller ones, say 1/4 square mile, I use one worker.  For larger ones, I use two workers to ensure good coverage.  If your init area seems awfully blank at the end, another worker may help.  The idea is to have it make several passes over spot in hopes that it gets a good sampling of times in regards to the minutes of the hour.  Basically, you don't want to have any gaps greater than 30 minutes.  I usually set 20 rounds and let it run over night.  When I wake up, it is done or completed well enough to move onto the next step.  I then setup the areas to narrow down spawnpoints.
+You begin with a geofence assigned to an area.  For smaller ones, say 1/4 square mile, I use one worker.  For larger ones, I use two workers to ensure good coverage.  If your init area seems surprisingly blank at the end, particularly if you know spawns should be there from real life visits, another worker may help.  The idea is to have it make several passes over spot in hopes that it gets a good sampling of times in regards to the minutes of the hour.  Basically, you don't want to have any gaps greater than 30 minutes.  I usually set 20 rounds and let it run over night.  When I wake up, it is done or completed well enough to move onto the next step.  I then setup the areas to narrow down spawnpoints.
 
 # Determining endtimes
 
-In order for PrioQ to work efficiently, MAD needs to find know when the spawnpoint becomes active.  In order to do this, it needs to know how long the spawnpoint is active and when it ends.  The endtime data is only available in the last 90 seconds of the spawn, often refered to as TTH (time till hidden).
+ In lap mode, you will need end times to know how much is left when a worker happens upon spawns.  In order for PrioQ to work efficiently, MAD needs to find know when the spawnpoint becomes active.  In order to do this, it needs to know how long the spawnpoint is active and when it ends.  The endtime data is only available in the last 90 seconds of the spawn, often referred to as TTH (time till hidden).
 
-After you have initialized an area and having "coords_spawns_known" set to false, MAD will make a route to determine end times.  This is where having multiple accounts to throw at things help.  As the account(s) move through the route, they get the pokemon protos.
+After you have initialized an area and having "coords_spawns_known" set to false, MAD will make a route to determine end times.  As the account(s) move through the route, they get the pokemon proto data and hopefully get the end times as they travel through the route.
 
-Think of it like a roulette wheel.  You pick a number and hope the ball lands on it.  Throw more accounts on it, you get more chances to get a ball on your number.
+This is where having multiple accounts to throw at things help.  Think of it like a roulette wheel.  You pick a number and hope the ball lands on it.  Throw more accounts on it, you get more chances to get a ball on your number.
 
-As the account(s) move through the area, they will eventually get the end times.  Monitor with the Madmin map.  When all the spawnpoints in a circle (your call on how many you let it get complete) are blue or green, recalculate the route.  This will cut down on the points in the route, since you already have known data and don't need to waste time checking there.  Rinse and repeat until you get them all.
+As the account(s) move through the area, they will eventually get the end times.  Monitor with the Madmin map.  When all the spawnpoints in a circle are blue or green, recalculate the route (your call on how many you let it get complete).  This will cut down on the points in the route, since you already have known data and don't need to waste time checking there.  Rinse and repeat until you get them all.
 
 # Intializing and finding end points multiple areas with multiple workers
 
@@ -39,7 +39,7 @@ From here, the principles are outlined as above for narrowing down end times.  O
 
 # Random spawnpoints
 
-Sometimes spawnpoints will show up, may have missed them on initialization or spawnpoints are added to the game.  Instead of redoing initialization, simply have a spare worker find the end time.  I will do this process before I go to bed, as I don't care about missing spawns when I am asleep.
+Sometimes spawnpoints will show up, they may have missed them on initialization or spawnpoints are added to the game.  Instead of redoing initialization, simply have a spare worker find the end times.  I will do this process whenever I can pull a worker off its normal route, such as going to bed.
 
 On the madmin map, there is a little icon at the bottom right, click on it.  With the crosshairs, click on the spawnpoint that is red or center it on multiple ones.  A dialog will show, select a worker and set the time to 3600 seconds (1 hour).  This will move a worker there and sit it on the spot for an hour, which will find the end time for the spawnpoints.
 
