@@ -45,4 +45,10 @@ On the madmin map, there is a little icon at the bottom right, click on it.  Wit
 
 Let things set for the hour.  Don't apply settings, as this seems to reset the worker and put it back to its original task.  If the spawnpoint in question turns blue or green, move it to the next.
 
+# Scan modes
 
+There are two modes for doing mon_mitm scanning.  Both involve having the area setting of "coords_spawns_known" set to true and "init" to false.  The following is a rudimentary explanation for beginners.
+
+The first mode is what I would call laps or rounds. MAD generates a route to scan all the spawn points in an area and just follows it.  This is set by having "delay_after_prio_event" set to empty.   Assuming you have indeed found all the spawnpoints, I don't really see a point to this mode.  You will only get spawns as it passes, which yields less than optimal amounts of time to reach the spawn before they expire.  This mode will work if you don't have end times for all the spawns, it doesn't care, it will just make laps around the route.
+
+The second is called PrioQ.  This MAD analyzes the spawn times in the area and makes a route to hit them just after the spawn starts.  You engage the PrioQ mode by setting "delay_after_prio_event" to say 30 seconds and "starve_route" to true.  In order for it to work properly, you should know a vast majority or all of the end times for spawns in the area.
