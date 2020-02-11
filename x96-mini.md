@@ -13,7 +13,7 @@ Why I prefer the x96 versus a95x:
 ***
 
 Known working version(s):
-1. Q6X V2.3 18186
+1. Q6X V2.3 18186 [link](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Atv/x96%20mini/Q6X%20V2.3%2018186.jpg)
 2. Q6X V4.0 17392
 
 Suspect/avoid:
