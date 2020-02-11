@@ -8,13 +8,13 @@ Why I prefer the x96 versus a95x:
 3. RJ45 - easy to remove, a95x is a pain in the arse
 4. Doesn't have mac address problems of the a95x
 5. Size - it is more compact than a95x
-6. Connections - can lead to a cleaner install with RJ45 and power plug right next to each other
+6. Connections - can lead to a cleaner install with RJ-45 and power plug right next to each other
 
 ***
 
 Known working version(s):
 1. [Q6X V2.3 18186k](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Atv/x96%20mini/Q6X%20V2.3%2018186.jpg)
-2. Q6X V4.0 17392[link](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Atv/x96%20mini/Q6X%20V4.0%2017392.jpg)
+2. [Q6X V4.0 17392](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Atv/x96%20mini/Q6X%20V4.0%2017392.jpg)
 
 Suspect/avoid:
 1. Q6X V2.2 17355
