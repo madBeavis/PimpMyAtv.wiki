@@ -37,13 +37,14 @@ For initialization, I put all the areas into one walker and put the walker on 15
 
 From here, the principles are outlined as above for narrowing down end times.  Once the first area is done, the workers just spill over and start working on the next.  Just keep re-calcing routes when end times are found until you are done.
 
-# Random spawnpoints
+# Directing workers
 
 Sometimes spawnpoints will show up, they may have missed them on initialization or spawnpoints are added to the game.  Instead of redoing initialization, simply have a spare worker find the end times.  I will do this process whenever I can pull a worker off its normal route, such as going to bed.
 
 On the madmin map, there is a little icon at the bottom right, click on it.  With the crosshairs, click on the spawnpoint that is red or center it on multiple ones.  A dialog will show, select a worker and set the time to 3600 seconds (1 hour).  This will move a worker there and sit it on the spot for an hour, which will find the end time for the spawnpoints.
 
-Let things set for the hour.  Don't apply settings, as this seems to reset the worker and put it back to its original task.  If the spawnpoint in question turns blue or green, move it to the next.
+Let things set for the hour.  Don't apply settings, as this seems to reset the worker and put it back to its original task.  If the spawnpoint in question turns blue or green, move it to the next red one.
+This technique can also be used to speed up finding spawnpoints over multiple areas.  Say area A has 5 positions in the route trying to find end times.  If you have workers that have spilled over to other area V, you can take them and place on the positions, allowing you to find the spawn end times in just one hour versus who knows how long if left to their own devices.
 
 # Scan modes
 
