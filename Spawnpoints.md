@@ -44,7 +44,9 @@ Sometimes spawnpoints will show up, they may have missed them on initialization 
 On the madmin map, there is a little icon at the bottom right, click on it.  With the crosshairs, click on the spawnpoint that is red or center it on multiple ones.  A dialog will show, select a worker and set the time to 3600 seconds (1 hour).  This will move a worker there and sit it on the spot for an hour, which will find the end time for the spawnpoints.
 
 Let things set for the hour.  Don't apply settings, as this seems to reset the worker and put it back to its original task.  If the spawnpoint in question turns blue or green, move it to the next red one.
-This technique can also be used to speed up finding spawnpoints over multiple areas.  Say area A has 5 positions in the route trying to find end times.  If you have workers that have spilled over to other area V, you can take them and place on the positions, allowing you to find the spawn end times in just one hour versus who knows how long if left to their own devices.
+This technique can also be used to speed up finding spawnpoints over multiple areas.  Say area A has 5 positions in the route trying to find end times.  If you have workers that have spilled over to other area B & C, you can take them and place on the positions, allowing you to find the spawn end times in just one hour versus who knows how long if left to their own devices.
+
+How does one know that workers have been assigned properly?  Mad does not update location of the worker when they have assigned.  They are left at the spot along their original route and will not move.  You can also feel free to scrcpy into the device if you know what the location looks like.
 
 # Scan modes
 
