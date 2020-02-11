@@ -5,7 +5,7 @@ My first ATV purchased was a x96 mini.  I currently have 32 in my [build](https:
 Why I prefer the x96 versus a95x:
 1. Aestetics - it just looks better
 2. Cooling - air can actually get into the case
-3. RJ45 - easy to remove, a95x is a pain in the arse
+3. RJ-45 - easy to remove, a95x is a pain in the arse
 4. Doesn't have mac address problems of the a95x
 5. Size - it is more compact than a95x
 6. Connections - can lead to a cleaner install with RJ-45 and power plug right next to each other
