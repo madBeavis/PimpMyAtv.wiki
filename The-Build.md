@@ -258,9 +258,11 @@ The enclosures were mounted to where the motherboard would be mounted in a norma
 
 Networking
 
-My prior setup consisted of 2x [16 port switches from Amazon](https://www.amazon.com/gp/product/B003CFATTM/).  Since I was moving up to 32 devices plus the Numato board, I swapped out one the of 16 ports for a [24 port switch from Amazon](https://www.amazon.com/gp/product/B00GNUEBC4/).  I made sure everything was going to fit and then secured with some velcro strips on the bottom of the switches and zip tied them into place in the 5.25" drive bay.  One member was worried about heat, so I added a [120mm fan from Amazon](https://www.amazon.com/gp/product/B0026ZPFDE/) to blow across the switches and also help cool the 5v power supply.
+My prior setup consisted of 2x [16 port switches from Amazon](https://www.amazon.com/gp/product/B003CFATTM/).  Since I was moving up to 32 devices plus the Numato board, I swapped out one the of 16 ports for a [24 port switch from Amazon](https://www.amazon.com/gp/product/B00GNUEBC4/).  A network cable was run from each of my switches port #1 to my router in order to keep from congesting the switches, as they are just 10/100.
 
-For a router, I had a Nighthawk X6 laying around the house so I used it.  It was already flashed with Tomato.  As I brought more devices online, I began to have network issues.  I upgraded to an Asus GT-AC5300[Asus GT-AC3200](https://www.amazon.com/gp/product/B071DPCKQ6/)
+I made sure everything was going to fit and then secured with some velcro strips on the bottom of the switches and zip tied them into place in the 5.25" drive bay.  One member was worried about heat, so I added a [120mm fan from Amazon](https://www.amazon.com/gp/product/B0026ZPFDE/) to blow across the switches and also help cool the 5v power supply.
+
+For a router, I had a Nighthawk X6 laying around the house so I used it.  It was already flashed with Tomato.  As I brought more devices online, I began to have network issues.  I upgraded to an [Asus GT-AC3200](https://www.amazon.com/gp/product/B071DPCKQ6/) and most of the problems went away.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/525DriveBay.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/525DriveBay.jpg)
