@@ -260,6 +260,8 @@ Networking
 
 My prior setup consisted of 2x [16 port switches from Amazon](https://www.amazon.com/gp/product/B003CFATTM/).  Since I was moving up to 32 devices plus the Numato board, I swapped out one the of 16 ports for a [24 port switch from Amazon](https://www.amazon.com/gp/product/B00GNUEBC4/).  I made sure everything was going to fit and then secured with some velcro strips on the bottom of the switches and zip tied them into place in the 5.25" drive bay.  One member was worried about heat, so I added a [120mm fan from Amazon](https://www.amazon.com/gp/product/B0026ZPFDE/) to blow across the switches and also help cool the 5v power supply.
 
+For a router, I had a Nighthawk X6 laying around the house so I used it.  It was already flashed with Tomato.  As I brought more devices online, I began to have network issues.  I upgraded to an Asus GT-AC5300[Asus GT-AC3200](https://www.amazon.com/gp/product/B071DPCKQ6/)
+
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/525DriveBay.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/525DriveBay.jpg)
 
@@ -313,9 +315,7 @@ The following picture shows a portion of the network cables hooked into switches
 
 # Firing things up
 
-As one can ascertain from the pictures, all the devices were flashed prior to installation.  This is required as I like to run NFS Injector, which requires a mouse to install via twrp.  Word of caution, only use the version provided by the MAD ROM.  Later versions will lock your system down as read only!
-
-In addition to the two switches, I run Netgear's [Nighthawk x6](https://www.amazon.com/R8000-100NAS-Nighthawk-Tri-Band-Ethernet-Compatible/dp/B00KWHMR6G/) as my router.  For the router software, I use [Tomato](https://advancedtomato.com).
+As one can ascertain from the pictures, all the devices were flashed prior to installation.  When the build was done, it was required to use TWRP to flash NFS (not required anymore, can do NFS with job), so that was done prior also.  Word of caution, only use the version provided by the MAD ROM.  Later versions will lock your system down as read only!
 
 Setting up the fixed IPs is a breeze with the relay board.  Turn on an ATV, let DHCP pick it up, assign a fixed IP to it and power down the ATV.  Rinse and repeat for all devices.  Give the router a reboot after all devices have been added to flush DHCP so that the ATVs get their correct IP address.
 
