@@ -2,12 +2,18 @@
 
 Finding spawnpoints is a critical part of having a useful setup utilizing PrioQ monster scanning method.  This is written as a quick guide to help newer folks get up and running efficiently.  The guide assumes you know the basics of geofences, areas, devices and walkers.
 
+# General Information
+
+For normal day to day outside of events, spawnpoints are fixed.  Monsters will spawn at the place and at the same time all day and night.  If you find a monster at the corner down the street spawning at 15 minutes after the hour and lasting for 30 minutes, it will repeat that process each hour.
+
+Spawnpoints are fairly static.  New pokestops will add spawnpoints, but it may take a while.  Community day will add new spawnpoints.  Certain events, like the feature hour, will add spawnpoints.  There was also the great spawn change that happened in late 2019.  Handling event spawns is up to your discretion, whether you delete event ones through sql , restore standard spawnpoints or retain/backup for later use.  Either way, it is recommended to make regular backups of normal spawnpoints.
+
 Spawnpoints on the Madmin map are colored as follows:
 1. Green - active spawnspoint with known end time
 2. Blue - inactive spawnspoint with known end time
 3. Red - spawnspoint without known end time
 
-# Initialization
+# Initialization Theory
 
 Given that spawns last 30 and 60 minutes, a perfect initialization of an area would to have a worker at a spot at the top of the hour, 20 minutes of the hour and 40 minutes of the hour.  Since this is not possible, workable solutions need to be explored.
 
