@@ -21,3 +21,6 @@ Hi-Link
 * PurseChicken is using this item, below are some code related to it
   * [Repository](https://github.com/rambkk/HLK-SW16)
   * [RebootMadDevice](https://github.com/GhostTalker/RebootMadDevice) by GhostTalker
+
+Arduino
+* [Complete build info](https://github.com/rgeyer/MapADroid/) by rjgeyer
