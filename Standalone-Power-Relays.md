@@ -23,4 +23,4 @@ Hi-Link
   * [RebootMadDevice](https://github.com/GhostTalker/RebootMadDevice) by GhostTalker
 
 Arduino
-* [Complete build info](https://github.com/rgeyer/MapADroid/) by rjgeyer
+* [Build info](https://github.com/rgeyer/MapADroid/) by rjgeyer
