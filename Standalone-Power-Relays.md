@@ -6,9 +6,8 @@ Namuto
 * [32 channel ethernet relay](https://numato.com/product/32-channel-ethernet-relay-module)
   * Programming examples in several languages.  Look through others as the python one seems lacking compared to others.
   * Has its own web interface with basic controls
-
-
 * [Bash scripts](https://github.com/rambkk/HLK-SW16)
+* [Python scripts](https://github.com/madBeavis/PimpMyAtv/blob/master/numato/)  v1 is functional for what I need.  v2 is being developed to handle NO vs NC wiring and adjust accordingly, i.e. when you turn off an ATV, it handles it for you without you remembering whether the relay is set as NC or NO.
 
 DFRobot
 * [8 Channel Ethernet Relay Controller](https://www.dfrobot.com/product-1218.html)
