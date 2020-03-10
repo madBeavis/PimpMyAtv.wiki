@@ -7,7 +7,7 @@ Namuto
   * Programming examples in several languages.  Look through others as the python one seems lacking compared to others.
   * Has its own web interface with basic controls
 * [Bash scripts](https://github.com/rambkk/HLK-SW16)
-* [Python scripts](https://github.com/madBeavis/PimpMyAtv/blob/master/numato/)  v1 is functional for what I need.  v2 is being developed to handle NO vs NC wiring and adjust accordingly, i.e. when you turn off an ATV, it handles it for you without you remembering whether the relay is set as NC or NO.
+* [Python scripts](https://github.com/madBeavis/PimpMyAtv/blob/master/numato/)  v1 is functional for what I need, i.e. controlling from command line, checking status of relay and cron jobs.  v2 is being developed to handle NO vs NC wiring and adjust accordingly, i.e. when you turn off an ATV, it handles it for you without you remembering whether the relay is set as NC or NO presuming you set the options properly in the file.  Be kind, python hates me as much as I hate it lol.
 
 DFRobot
 * [8 Channel Ethernet Relay Controller](https://www.dfrobot.com/product-1218.html)
