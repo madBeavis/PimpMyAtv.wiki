@@ -30,7 +30,7 @@ The general entries and rational are as follows:
 5.  03:00-23:59  Once quests have all finished for inner areas, the walker will go to scan monsters until midnite.
 
 Specific walkers:
-1. Walker #1
+* Walker #1
   * 00:00-01:00  Area S1 dummy staging
   * 01:00-02:00  Area S1 doing quests
   * 02:00-18:00  Area I1 doing quests
@@ -38,4 +38,67 @@ Specific walkers:
   * 02:00-18:00  Area I3 doing quests
   * 02:00-18:00  Area I4 doing quests
   * 02:00-18:00  Area I5 doing quests
+  * 03:00-23:59  Scanning mons
+* Walker #2
+  * 00:00-01:00  Area S1 dummy staging
+  * 01:00-02:00  Area S1 doing quests
+  * 02:00-18:00  Area I1 doing quests
+  * 02:00-18:00  Area I2 doing quests
+  * 02:00-18:00  Area I3 doing quests
+  * 02:00-18:00  Area I4 doing quests
+  * 02:00-18:00  Area I5 doing quests
+  * 03:00-23:59  Scanning mons
+* Walker #3
+  * 00:00-01:00  Area S2 dummy staging
+  * 01:00-02:00  Area S2 doing quests
+  * 02:00-18:00  Area I2 doing quests
+  * 02:00-18:00  Area I3 doing quests
+  * 02:00-18:00  Area I4 doing quests
+  * 02:00-18:00  Area I5 doing quests
+  * 02:00-18:00  Area I1 doing quests
+  * 03:00-23:59  Scanning mons
+* Walker #4
+  * 00:00-01:00  Area S2 dummy staging
+  * 01:00-02:00  Area S2 doing quests
+  * 02:00-18:00  Area I2 doing quests
+  * 02:00-18:00  Area I3 doing quests
+  * 02:00-18:00  Area I4 doing quests
+  * 02:00-18:00  Area I5 doing quests
+  * 02:00-18:00  Area I1 doing quests
+  * 03:00-23:59  Scanning mons
+* Walker #5
+  * 00:00-01:00  Area S3 dummy staging
+  * 01:00-02:00  Area S3 doing quests
+  * 02:00-18:00  Area I3 doing quests
+  * 02:00-18:00  Area I4 doing quests
+  * 02:00-18:00  Area I5 doing quests
+  * 02:00-18:00  Area I1 doing quests
+  * 02:00-18:00  Area I2 doing quests
+  * 03:00-23:59  Scanning mons
+* Walker #6
+  * 00:00-01:00  Area S3 dummy staging
+  * 01:00-02:00  Area S3 doing quests
+  * 02:00-18:00  Area I3 doing quests
+  * 02:00-18:00  Area I4 doing quests
+  * 02:00-18:00  Area I5 doing quests
+  * 02:00-18:00  Area I1 doing quests
+  * 02:00-18:00  Area I2 doing quests
+  * 03:00-23:59  Scanning mons
+* Walker #7
+  * 00:00-01:00  Area S4 dummy staging
+  * 01:00-02:00  Area S4 doing quests
+  * 02:00-18:00  Area I4 doing quests
+  * 02:00-18:00  Area I5 doing quests
+  * 02:00-18:00  Area I1 doing quests
+  * 02:00-18:00  Area I2 doing quests
+  * 02:00-18:00  Area I3 doing quests
+  * 03:00-23:59  Scanning mons
+* Walker #8
+  * 00:00-01:00  Area S4 dummy staging
+  * 01:00-02:00  Area S4 doing quests
+  * 02:00-18:00  Area I5 doing quests
+  * 02:00-18:00  Area I1 doing quests
+  * 02:00-18:00  Area I2 doing quests
+  * 02:00-18:00  Area I3 doing quests
+  * 02:00-18:00  Area I4 doing quests
   * 03:00-23:59  Scanning mons
