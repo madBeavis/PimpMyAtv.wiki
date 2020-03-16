@@ -38,7 +38,15 @@ Exus (ATV stored in styrofoam)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/exus02.jpg
 
 GhostTalker
-* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/GhostTalker01.jpg
+* Prior Setup
+  * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/GhostTalker00.jpg
+* Current Setup
+  * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/GhostTalker01.jpg
+  * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/GhostTalker02.jpg
+  * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/GhostTalker03.jpg
+  * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/GhostTalker04.jpg
+  * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/GhostTalker05.jpg
+  * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/GhostTalker06.jpg
 
 kamieniarz
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/kamieniarz01.jpg
