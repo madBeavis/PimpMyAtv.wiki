@@ -65,4 +65,4 @@ G3neRaL (3d printed enclosure for x96mini with fan)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/G3neRaL02.jpg
 
 Cherry314159
-* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/Cherry314159_01.jpg
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/cherry314159_01.jpg
