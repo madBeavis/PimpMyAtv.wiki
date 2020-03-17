@@ -1,6 +1,10 @@
+# Flashing devices
+
 For flashing an ATV, you want a good quality short cable.  The following one has proven to work consistantly:
 
 * [USB A-A Cable - Short](https://www.amazon.com/gp/product/B00P0E3954/)
+
+# Powering devices
 
 When using a standard USB power device, beyond the stock power brick, you have two cabling options to get power to your device.
 
@@ -14,3 +18,7 @@ The second and likely cheaper option is using a USB A to barrel connector.  The 
 * [a95x f1 - 4mm x 1.7mm](https://www.amazon.com/dp/B07PN2B861)
 
 Note: since these cables are cheap crap from China, it would be advised to at least continuity test them prior to use.  In addition, if they go bad, it has been demonstrated that they can at least stop power to other devices and possibly kill your whole power adapter.  How do you mitigate?  It may be extreme for some, but use a power supply and individually fuse the devices as shown in my [build](https://github.com/madBeavis/PimpMyAtv/wiki/The-Build).
+
+# Voltage drop
+
+One thing to consider when entering the realm of doing custom wires is to consider voltage drop.  Here is a handy [calculator](https://www.calculator.net/voltage-drop-calculator.html) to determine values for voltage drop.
