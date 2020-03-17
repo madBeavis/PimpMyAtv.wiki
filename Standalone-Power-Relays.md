@@ -26,4 +26,4 @@ Homework will need to be prior to purchasing...
 
 # Voltage drop
 
-One thing to consider when entering the realm of doing custom wires is to consider voltage drop.  Here is a handy [calculator](https://www.calculator.net/voltage-drop-calculator.html) to determine values for voltage drop.
+One thing to consider when entering the realm of doing custom power options is to consider voltage drop.  Here is a handy [calculator](https://www.calculator.net/voltage-drop-calculator.html) to determine values for voltage drop.
