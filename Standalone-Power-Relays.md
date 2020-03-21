@@ -1,6 +1,6 @@
 Several example relay setups are outlined below.  Don't be afraid to ask questions.
 
-Do your homework prior to purchasing as these are entering the realm of advanced setups and some of the hardware is not documented well at all.
+Do your homework prior to purchasing as these are entering the realm of advanced setups and some of the hardware is not documented well, if at all.
 
 # Namuto
 * [32 channel ethernet relay](https://numato.com/product/32-channel-ethernet-relay-module)
@@ -22,3 +22,4 @@ Do your homework prior to purchasing as these are entering the realm of advanced
 
 # Arduino based
 * [Build info](https://github.com/rgeyer/MapADroid/) by rjgeyer
+* Relay board [video](https://www.youtube.com/watch?v=Q9aBI4ELKC4)
