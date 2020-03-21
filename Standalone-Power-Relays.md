@@ -22,4 +22,3 @@ Do your homework prior to purchasing as these are entering the realm of advanced
 
 # Arduino based
 * [Build info](https://github.com/rgeyer/MapADroid/) by rjgeyer
-* Relay board [video](https://www.youtube.com/watch?v=Q9aBI4ELKC4)
