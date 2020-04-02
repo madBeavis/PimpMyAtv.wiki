@@ -3,3 +3,4 @@ Using a 3D printer, you can make apparatuses for storing/holding your ATVs.  The
 * [25x a95xf1 holder - picture + stl file](https://discordapp.com/channels/465247740553592832/590787129458688000/662291866636779551) by schnub 
 * [x96 mini designs x2](https://discordapp.com/channels/465247740553592832/590787129458688000/680120433131126828) by G3neral
 * [16x a95xf1](https://github.com/rgeyer/MapADroid/) by rjgeyer + build information
+* [Power cable protection for the Meanwell Power Supply LRS-350](Power cable protection for the Meanwell Power Supply LRS-350)
