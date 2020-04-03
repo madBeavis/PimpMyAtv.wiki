@@ -21,6 +21,8 @@ A separate instance might be too extreme, but efficient initializing can be done
 
 You begin with a geofence assigned to an area.  For smaller ones, say 1/4 square mile, I use one worker.  For larger ones, I use two workers to ensure good coverage.  If your init area seems surprisingly blank at the end, particularly if you know spawns should be there from real life visits, another worker may help.  The idea is to have it make several passes over spot in hopes that it gets a good sampling of times in regards to the minutes of the hour.  Basically, you don't want to have any gaps greater than 30 minutes.  I usually set 20 rounds and let it run over night.  When I wake up, it is done or completed well enough to move onto the next step.  I then setup the areas to narrow down spawnpoints.
 
+Basically, there is no definative answer to how many rounds you need.  It will likely take more than you want or like.  Different areas require different amounts, such as an area with clustered spawns may get by with less than an area with well distributed spawns.  The former could work better as when you start the process to determine end times, the missed spawn points will be found as they are near ones MAD is already examining.  Well distributed spawns can't rely on nearby spawns that are known prior, so more rounds.
+
 # Determining endtimes
 
  In lap mode, you will need end times to know how much is left when a worker happens upon spawns.  In order for PrioQ to work efficiently, MAD needs to find know when the spawnpoint becomes active.  In order to do this, it needs to know how long the spawnpoint is active and when it ends.  The endtime data is only available in the last 90 seconds of the spawn, often referred to as TTH (time till hidden).
