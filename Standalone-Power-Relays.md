@@ -6,7 +6,7 @@ Do your homework prior to purchasing as these are entering the realm of advanced
 * [32 channel ethernet relay](https://numato.com/product/32-channel-ethernet-relay-module)
   * The one I used operates through telnet over TCP/IP.
   * Programming examples in several languages.  Look through others as the python one seems lacking compared to others.
-  * Numato has its own program that is a basic home control type one, called Rhea.  Basic on/off with an apparent lack of ability to query relay status.
+  * Numato has its own program that is a basic home control type one, called Rhea, basic on/off functionality.
 * [Python scripts](https://github.com/madBeavis/PimpMyAtv/blob/master/numato/)
   * v1 is functional for what I need, i.e. controlling from command line, checking status of relay and cron jobs.
   * v2 is being designed to handle NO vs NC wiring and adjust accordingly, i.e. when you turn off an ATV, it handles it for you without you remembering whether the relay is set as NC or NO presuming you set the options properly in the file.
