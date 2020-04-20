@@ -1,10 +1,3 @@
-# Why use power relays?
-To some, the whole idea of this seems complicated.  You don't need to know the inner workings or be super competent with electrical projects.
-
-The reason to do use power relays is to provide unmatched reliability in your system - no more having ATVs that aren't doing something between jack and shit, just consuming electricity.  MAD will handle restarts when its criteria is satisfied, but we all know that doesn't resolve all issues with ATVs.  However, a power cycle will resolve the issue near 100% of the time, but it is time to work smarter not harder.
-
-Get the setup done right and run GhostTalker's scripts, the system will handle the prior for you.  Ghosttalker's script gets the status from MAD and if it hasn't gotten data in the set time frame, it power cycles the device.  No more waking up to have ATVs that haven't done any work since 12:18 in the morning.  No more having to go home to power cycle devices.  No more getting off the couch to power cycle a device.  No more using phone control to force a reboot and hope it fixes the problem.
-
 # Builds
 
 Several example relay setups are outlined below.  Don't be afraid to ask questions.
@@ -37,3 +30,19 @@ Do your homework prior to purchasing as these are entering the realm of advanced
   * Could do the build with a pi also, since it uses GPIO
   * Economical, the [relay](https://www.amazon.com/Organizer-16-Channel-Interface-Optocoupler-Arduino/dp/B07Y2X4F77) costs $12us for 16.
 * Could replicate with a similar setup using Raspberry Pi
+
+***
+
+# Why use power relays?
+To some, the whole idea of this seems complicated.  You don't need to know the inner workings of relays or be super competent with electrical projects.  There is no step by step instructions or videos to watch, but there is people around to guide you through the process from design to implementation, you just have to do the work.
+
+The reason to do use power relays is to provide unmatched reliability in your system - no more having ATVs that aren't doing something between jack and shit, just consuming electricity.  MAD will handle restarts when its criteria is satisfied, but we all know that doesn't resolve all issues with ATVs.  However, a power cycle will resolve the issue near 100% of the time, but it is time to work smarter not harder.
+
+Get the setup done right and run GhostTalker's scripts, the system will handle the prior for you.  The script gets the device's status from MAD and if it hasn't sent data to MAD in the set time frame, it power cycles the device.  No more waking up to have ATVs that haven't done any work since 12:18 in the morning.  No more having to go home to power cycle devices.  No more getting off the couch to power cycle a device.  No more using phone control to force a reboot and hope it fixes the problem.  It is as close to fire up and forget as you can get with MAD and ATVs.
+
+# Which on is right for you?
+I don't know all the details of your setups or your desires.  All I can do is explain why I chose the Numato board for my setup.  What puts the Numato in the plus column for me could put it in the negative column for you.
+
+I run my system locally with a laptop running MAD.  I tried the VPS based solution, but my internet is too crappy for it to work right.  Therefore, I am able to run the Numato or Hi-Link boards without the requirement of other hardware.  If I wanted to run the Pi based, that would be another piece of equipment to purchase and rely upon.  Had I used a VPS based solution, I would have probably ran a Pi to control the Numato.  I knew that I wanted more ATVs that a stock Pi based system offered and I hate soldering, a Pi based relay was not an option.
+
+Time is money.  I wanted the simplest solution, so that is worth paying a higher dollar amount for a straightforward solution.  One board, one answer, simple as that.  The Numato baord is $180 for 32 relays.  The Hi-Link is $60 for 16 relays, so $120 for 32.  Given the space constraints for my build and time is money, it was an easy choice.
