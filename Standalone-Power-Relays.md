@@ -1,9 +1,9 @@
 # Why use power relays?
-To some, the whole idea of this seems complicated. You don't need to know the inner workings or be super competent with electrical projects.
+To some, the whole idea of this seems complicated.  You don't need to know the inner workings or be super competent with electrical projects.
 
-The reason to do use power relays is to provide unmatched reliability in your system - no more waking up or coming home to dead in the water ATVs that aren't doing shit other than consuming electricity.  MAD will handle restarts when its criteria is satisfied, but we all know that doesn't resolve all issues with ATVs.  However, a power cycle will resolve the issue near 100% of the time, but it is time to work smarter not harder.
+The reason to do use power relays is to provide unmatched reliability in your system - no more having ATVs that aren't doing something between jack and shit, just consuming electricity.  MAD will handle restarts when its criteria is satisfied, but we all know that doesn't resolve all issues with ATVs.  However, a power cycle will resolve the issue near 100% of the time, but it is time to work smarter not harder.
 
-Get them rigged up right and run GhostTalker's scripts, the system will handle the prior for you.  No more waking up to have ATVs that haven't done any work since 12:18 in the morning.  No more having to go home to power cycle devices.  No more using phone control to force a reboot.  Ghosttalker's script gets the status from MAD and if it hasn't gotten data in the set timeframe, it power cycles the device.
+Get the setup done right and run GhostTalker's scripts, the system will handle the prior for you.  Ghosttalker's script gets the status from MAD and if it hasn't gotten data in the set time frame, it power cycles the device.  No more waking up to have ATVs that haven't done any work since 12:18 in the morning.  No more having to go home to power cycle devices.  No more getting off the couch to power cycle a device.  No more using phone control to force a reboot and hope it fixes the problem.
 
 # Builds
 
