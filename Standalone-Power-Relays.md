@@ -40,9 +40,11 @@ The reason to do use power relays is to provide unmatched reliability in your sy
 
 Get the setup done right and run GhostTalker's scripts, the system will handle the prior for you.  The script gets the device's status from MAD and if it hasn't sent data to MAD in the set time frame, it power cycles the device.  No more waking up to have ATVs that haven't done any work since 12:18 in the morning.  No more having to go home to power cycle devices.  No more getting off the couch to power cycle a device.  No more using phone control to force a reboot and hope it fixes the problem.  It is as close to fire up and forget as you can get with MAD and ATVs.
 
-# Which on is right for you?
+# Which one is right for you?
 I don't know all the details of your setups or your desires.  All I can do is explain why I chose the Numato board for my setup.  What puts the Numato in the plus column for me could put it in the negative column for you.
 
 I run my system locally with a laptop running MAD.  I tried the VPS based solution, but my internet is too crappy for it to work right.  Therefore, I am able to run the Numato or Hi-Link boards without the requirement of other hardware.  If I wanted to run the Pi based, that would be another piece of equipment to purchase and rely upon.  Had I used a VPS based solution, I would have probably ran a Pi to control the Numato.  I knew that I wanted more ATVs that a stock Pi based system offered and I hate soldering, a Pi based relay was not an option.
 
 Time is money.  I wanted the simplest solution, so that is worth paying a higher dollar amount for a straightforward solution.  One board, one answer, simple as that.  The Numato baord is $180 for 32 relays.  The Hi-Link is $60 for 16 relays, so $120 for 32.  Given the space constraints for my build and time is money, it was an easy choice.
+
+For those of you that run a VPS solution and house ATVs at other locations, the Pi based solution could make sense.  If I was to do such a thing, I would have 8-16 ATVs setup in a computer case, so the recipient just has to plug in power and hook a RJ-45 into their home network.  Inside the case I would have a cheap router and a switch, too hookup and fix ip addresses.  There would be a Raspberry Pi to run GhostTalker's scripts and relays.  A couple of power supplies (12v and 5v) plus power blocks to distribute and protect devices with fuses.
