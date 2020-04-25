@@ -3,9 +3,6 @@ Expl0dingBanana was kind enough to post a quick test with wall meter to determin
 * A95xf1 Power Draw @ 120v:
   * Startup: 4.8w, 0.96A
   * PoGo: 4.2w, 0.84A
-  * converting to 5v
-    * Startup: 0.96A
-    * PoGo: 0.84A
 
 Isdor did some testing on 2x a95x f1, with one running raids and one mon_mitm, in the [post](https://discordapp.com/channels/465247740553592832/590787129458688000/699361261367853086).  The pair pulled 1.4 amps at a voltage of 5.1v.
 
