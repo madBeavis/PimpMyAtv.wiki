@@ -11,8 +11,8 @@ Geofences define an area, with the corner points being setup by you.  I prefer t
 1. You can edit the geofence by clicking on the checkbox just to the right of the geofence name.
 1. Once ready to get it into MAD, click on the exp button for the area.  Copy the lat long list from the dialog.
 1. Go into MADmin settings
-  1. Click on geofence
-  1. Create a new one, name it "test1" or whatever you want
-  1. Paste in lat long values from the dialog
-  1. Move the coords down one line
-  1. Name the fence for display in MADmin maps by having the first line in the format of "[test1]"
+   1. Click on geofence
+   1. Create a new one, name it "test1" or whatever you want
+   1. Paste in lat long values from the dialog
+   1. Move the coords down one line
+   1. Name the fence for display in MADmin maps by having the first line in the format of "[test1]"
