@@ -4,5 +4,8 @@ Using a 3D printer, you can make apparatuses for storing/holding your ATVs.  The
 * 16x a95xf1 by rjgeyer (build information & stl) - Links: [Github](https://github.com/rgeyer/MapADroid/)
 * 25x a95xf1 holder by HydroBooster - Links: [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/662291866636779551) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/ATV_A95X_F1_25.STL)
 * 12x a95xf1 holder by Harambe1387 - Links: [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/700891251935019058) / [Wiki ](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/ATV_A95X_F1_25.STL)
+* Fan mounts by Harambe1387
+  * Single - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/704655839042076743) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/120mm_Fan_Mount-Single%20--%20Harambe1387.stl)
+  * Dual - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/704655825108598835) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/120mm_Fan_Mount-Dual%20--%20Harambe1387.stl)
 * 8x a95xf1 holder by ColdShadow - Links: [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/701093776873095200) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/A95x_F1-stand_8_boards_v2%20--%20ColdShadow.stl)
 * Power cable protection for the Meanwell Power Supply LRS-350 by ColdShadow - Links: [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/701093776873095200) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/Meanwell_PSU.stl)
