@@ -6,12 +6,12 @@ Initial setup for how to get things running in MAD can be a bit overwhelming for
 
 # Geofences
 
-Geofences define an area, with the corner points being setup by you.  I prefer to create and edit geofences by using the tools at [geo.jasparke.net](http://geo.jasparke.net/) site.  Some may bemoan the centering of it over the Vancouver area of Canada, but it's benefits far outway that insignificant detraction.  With the site, you can import, create, edit and save geofences - I keep on for my area.
+Geofences define an area, with the corner points being setup by you.  I prefer to create and edit geofences by using the tools at [geo.jasparke.net](http://geo.jasparke.net/) site.  Some may vociferously bemoan the startup centering of it over the Vancouver area of Canada, but it's benefits far out way that insignificant detraction.  With the site you can import, create, edit and save geofences setups.
 
-1. Navigate the map to your area of interest.
+1. Navigate the map to your area of interest
 1. Click on the create button, a dialog pops up.  Put a name in it.  This is where you can also import existing fence coords.
 1. Start clicking where you want the corner points.  Close the area by clicking on your start point.  For your first area, I would keep things simple, say use an area of less than one square mile.  A park, downtown, your house - it is up to you.
-1. You can edit the geofence by clicking on the checkbox just to the right of the geofence name.
+1. You can edit the geofence by clicking on the checkbox just to the right of the geofence name
 1. Once you have the area set to your liking and ready to get it into MAD, click on the 'exp' button for the area.  Copy the lat long list from the dialog.
 1. Go into MADmin settings
    1. Click on geofence
@@ -30,7 +30,7 @@ Areas in MAD define the geographic area for a worker to work in and what mode th
 1. Get into MADmin settings, click on 'area' at the top.
 1. Create a new area by clicking on the 'plus' button, choosing raids_mitm from the dropdown.
 1. Name the area, you will find you own convention over time, but for now "test1-raids"
-   1. I have chosen the conventionn of Area-Mode to name my areas.
+   1. I have chosen the convention of Area-Mode to name my areas.
    1. But to each their own, you can always change it later.
 1. Pick the geofence to use in the 'geofence-included' field, i.e. the one you just made
 1. Since you have no data, you need to set init=true with just one round.  More rounds are only necessary for mon-mitm, not pokestop or raid modes.
