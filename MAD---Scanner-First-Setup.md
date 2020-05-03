@@ -4,6 +4,12 @@ WORK-IN-PROGRESS
 
 Initial setup for how to get things running in MAD can be a bit overwhelming for those that are not experienced.  This quick write up is meant to be an easy to follow and implement way to get things running.  There are a multitude of options, but as this is designed to get you running fast and simple, nothing beyond the bare essential settings will be covered, so all options/settings will not be discussed.  It assumes that you have ports/address/origin setup properly on one device with sane startup times for pd & rgc greater than 60 seconds.
 
+# Where to run MAD
+
+There are several options on where to run MAD.  Most choose to run MAD on a VPS (Virtual Private Server).  Some run locally on a pi, an old device, vm or wsl.
+
+I run MAD locally for a variety of reasons, mostly due to having a 3mbit DSL for internet.  The machine is [MSI GL63 8SC-059](https://www.amazon.com/gp/product/B07R6B94C7) laptop with an i7-8750h 6 core processor that I got during Fourth of July sales for $699.  I upgraded the ram to 16gb and install a 500gb WD black NVME ssd that I had collecting dust on the shelf.  I currently run Mint 19 on it.  I did my first install on a silly little Celeron mini-pc, which was slow, so I upgraded to a $400 laptop.  For a hands on person, there is something nice about having a monitor, keyboard and mouse right there in front of you to do the tasks necessary for running a whole setup.
+
 # Geofences
 
 Geofences define an area, with the corner points being setup by you.  I prefer to create and edit geofences by using the tools at [geo.jasparke.net](http://geo.jasparke.net/) site.  Some may vociferously bemoan the startup centering of it over the Vancouver area of Canada, but it's benefits far out way that insignificant detraction.  With the site you can import, create, edit and save geofences setups.
