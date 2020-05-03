@@ -2,7 +2,7 @@ WORK-IN-PROGRESS
 
 # Foreward
 
-Initial setup for how to get things running in MAD can be a bit overwhelming for those that are not experienced.  This quick write up is meant to be an easy to follow and implement way to get things running.  There are a multitude of options, but as this is designed to get you running fast and simple, not all options/settings will be discussed.  It assumes that you have ports/address/origin setup properly on one device with sane startup times for pd & rgc greater than 60 seconds.
+Initial setup for how to get things running in MAD can be a bit overwhelming for those that are not experienced.  This quick write up is meant to be an easy to follow and implement way to get things running.  There are a multitude of options, but as this is designed to get you running fast and simple, nothing beyond the bare essential settings will be covered, so all options/settings will not be discussed.  It assumes that you have ports/address/origin setup properly on one device with sane startup times for pd & rgc greater than 60 seconds.
 
 # Geofences
 
@@ -74,12 +74,13 @@ Devices are self explanatory, whether they be ATVs or phones.  It is necessary t
 
 Assuming you setup your device up and followed the directions, you should have a setup that will run.  This will guide you though what to expect and some common errors.
 
+1. If you are on a VPS or even local machine, check that your firewall allows the pd & rgc ports to pass
 1. Start MAD with the device powered off
    1.  MAD will run through its startup sequence
-   1.  You should see something about your area and it being initialized
+   1.  You should see something about your new area and it being initialized
 1. Turn on the device
-1. Say you set 60 second delays for pd & rgc, you should see a line that denotes a connection and waiting for injection
-   1. If things are silent so far, check your origin, i.e. does it match MAD
+1. Say you set 60 second delays for pd & rgc, you should see a line that denotes a connection and waiting for injection approximately the boot time plus 60 seconds
+   1. If you see something about unknown origin, you fat fingered the origin on the device and/or MAD
    1. Does the websocket uri seem correct and not subject to fat fingers, i.e. ws://ip_address:port
 1. A countup for waiting for injection will start, assuming you have pd setup right, you should start getting GMO messages. 
  This means your device is getting data to MAD successfully
