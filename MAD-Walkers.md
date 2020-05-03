@@ -6,7 +6,7 @@ Walkers are the orders you give a device on how to operate.  They can do many th
 
 There are a few things that trip up people repeatedly and generally should be avoided, although some have had no issues.
 
-1. Do not cross midnite, such as have a period of 23:00-01:00
+1. Do not cross midnite, such as have a period of 23:00-01:00.  This is one things that many people having issues with walkers insist on doing.  Just like chubby chasers, you have a friend that chooses to do it, even though it flies in the face of reason and common sense.  They only make good wingmen, don't be that guy.
 2. Start your walker at 00:00
 3. End you walker at 23:59
 
