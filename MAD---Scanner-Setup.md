@@ -6,51 +6,67 @@ Initial setup for how to get things running in MAD can be a bit overwhelming for
 
 # Geofences
 
-Geofences define an area, with the corner points being setup by you.  I prefer to create and edit geofences by using the tools at [geo.jasparke.net](http://geo.jasparke.net/) site.  Some may bemoan the centering of it over the Vancouver area of Canada, but it's benefits far outway that insignificant detraction.
+Geofences define an area, with the corner points being setup by you.  I prefer to create and edit geofences by using the tools at [geo.jasparke.net](http://geo.jasparke.net/) site.  Some may bemoan the centering of it over the Vancouver area of Canada, but it's benefits far outway that insignificant detraction.  With the site, you can import, create, edit and save geofences - I keep on for my area.
+
 1. Navigate the map to your area of interest.
-1. Click on the create button, a dialog pops up.  Put a name in it.
-1. Start clicking where you want the corner points.  Close the area by clicking on your start point.  I would keep things simple, say use an area of less than one square mile.  A park, downtown, your house - it is up to you.
+1. Click on the create button, a dialog pops up.  Put a name in it.  This is where you can also import existing fence coords.
+1. Start clicking where you want the corner points.  Close the area by clicking on your start point.  For your first area, I would keep things simple, say use an area of less than one square mile.  A park, downtown, your house - it is up to you.
 1. You can edit the geofence by clicking on the checkbox just to the right of the geofence name.
-1. Once ready to get it into MAD, click on the exp button for the area.  Copy the lat long list from the dialog.
+1. Once you have the area set to your liking and ready to get it into MAD, click on the 'exp' button for the area.  Copy the lat long list from the dialog.
 1. Go into MADmin settings
    1. Click on geofence
-   1. Create a new one, name it "test1" or whatever you want
+   1. Create a new one by clicking on the 'plus' button
+   1. Set the 'Geofence Name to something along the lines of "test1", "MyGrandePark" or whatever you want
+   1. In the first line of the 'fence_data' field, you need to name it for MADmin map.  Enter something like '[MyGrandePark]'
    1. Paste in lat long values from the dialog
-   1. Move the coords down one line
-   1. Name the fence for display in MADmin maps by having the first line in the format of "[test1]"
+   1. Save it
 1. You now have a geofence that is ready to use in an area
+1. Click on the 'Apply Settings' button at the top right
 
 # Areas
 
-Areas in MAD define the area for a worker to work in and what mode they will be in for that area.  For the first one ever, I would go with just plain raid scanning.
+Areas in MAD define the geographic area for a worker to work in and what mode they will be in for that area.  For the first one ever, I would go with just plain raid scanning.  Get things running here, you can easily expand your modes.
 
-1. Get into MADmin settings, click on area at the top.
-1. Create a new area, choosing raids_mitm as mode.
+1. Get into MADmin settings, click on 'area' at the top.
+1. Create a new area by clicking on the 'plus' button, choosing raids_mitm from the dropdown.
 1. Name the area, you will find you own convention over time, but for now "test1-raids"
-1. Pick the geofence to use, i.e. the one you just made
+   1. I have chosen the conventionn of Area-Mode to name my areas.
+   1. But to each their own, you can always change it later.
+1. Pick the geofence to use in the 'geofence-included' field, i.e. the one you just made
 1. Since you have no data, you need to set init=true with just one round.  More rounds are only necessary for mon-mitm, not pokestop or raid modes.
+1. Accept default values for the remainder of the fields.  As I did early on, I screwed shit up royally, going back to defaults just worked.
+1. Click on the 'Apply Settings' button at the top right
 
 # Walker
 
 Walker's define how a worker operates.  Best to treat them like your semi-retarded cousin that has difficulty following directions.
 
 1. In MADmin settings, click on walker at the top
-1. Create a new walker, calling it "walkertest1"
+1. Create a new walker by clicking on the 'plus' button at the upper right, set the 'walkername' variable to "walkertest1"
+1. Save it
+1. Find the walker from your long list of one, click on the name to edit the details of it
 1. Although not particularly realistic, but merely used as an illustration, we want this walker to just do raid scanning 24/7
-   1. Add a new walker area to the walker
+   1. Add a new walker area to the walker by clicking on the 'plus' button
    1. Pick the area you just made, i.e. "test1-raids"
    1. Choose coords
-   1. Set the walker value to "00:00-23:59" for 24 hour operation.  If you do times across midnite, I won't help you!
+   1. Set the 'Value for Walkermode' to "00:00-23:59" for 24 hour operation.
+      1. If you do times across midnite, I won't help you!
+      1. Since my time doing MAD, most people that have had problems with walkers have one thing in common, don't become a statistic
+   1. Click to save the walker area
+   1. Click again to save the walker
+   1. Apply settings as before
 
 # Device
 
 Devices are self explanatory, whether they be ATVs or phones.  It is necessary to restart MAD after adding devices.
 
 1. In MADmin settings, click on devices
-1. Create a new one
-1. Name it appropriately
-1. Set the origin to the same value you set in pd/rgc during device setup
-1. Assign the walker you just created
+1. Create a new one by clicking on the 'plus' button found in the familiar location
+1. Name it appropriately setting the 'Origin' field
+   1. Set the origin to the same value you set in pd/rgc during device setup
+   1. I name mine of the form 'Atv001' for #1, 'Atv002' for #2 and so on
+1. Click the save button
+1. Assign the walker you the device you just created
 1. Apply settings
 1. Restart MAD
 
@@ -62,3 +78,11 @@ Assuming you setup your device up and followed the directions, you should have a
    1.  MAD will run through its startup sequence
    1.  You should see something about your area and it being initialized
 1. Turn on the device
+1. Say you set 60 second delays for pd & rgc, you should see a line that denotes a connection and waiting for injection
+   1. If things are silent so far, check your origin, i.e. does it match MAD
+   1. Does the websocket uri seem correct and not subject to fat fingers, i.e. ws://ip_address:port
+1. A countup for waiting for injection will start, assuming you have pd setup right, you should start getting GMO messages. 
+ This means your device is getting data to MAD successfully
+   1. Does pogodroid login successfully?  You can't do settings until is it authorized with the backend.  Reauth with the backend will fix many problems, the the #faq channel in discord.
+   1. is the origin correct
+   2. Does the 'post destination' field make sense, i.e. http://ip_address:port
