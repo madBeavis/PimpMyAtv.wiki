@@ -35,6 +35,8 @@ This is where having multiple accounts to throw at things help.  Think of it lik
 
 As the account(s) move through the area, they will eventually get the end times.  Monitor with the MADmin map by refreshing it in order to reload the latest data in hopes red spawnspots turn to blue or green.  When some of the spawnpoints in a circle are blue or green, recalculate the route (it is your call on how many you let it get complete) to generate a shorter route.  This will cut down on the points in the route, since you already have known data and don't need to waste time checking there.  There is a small trade off of time when MAD reallocates the workers to their new task, but that is better than letting them keep going over areas where the data is known.  Rinse and repeat until you get them all.
 
+You may find that there are spots where you can't get end times.  An event spawnpoint may have snuck in, you won't find it in normal spawn times.  From the MADmin map, you can click on the spot and a dialog will popup.  The top number is the ID for that spot.  With SQL, go in and delete that spot from the table trs_spawn by the method of your choice.
+
 # Intializing and finding end points on multiple areas with multiple workers
 
 You can do multiple areas at once, one just has to be aware of the caveats.  I have initialized more than a handful at once.  Some would disagree it is a good idea, but it works if done correctly.
