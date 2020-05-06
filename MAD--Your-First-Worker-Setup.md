@@ -41,6 +41,7 @@ Areas in MAD define the geographic area for a worker to work in and what mode th
 1. Pick the geofence to use in the 'geofence-included' field, i.e. the one you just made
 1. Since you have no data, you need to set init=true with just one round.  More rounds are only necessary for mon-mitm, not pokestop or raid modes.
 1. Accept default values for the remainder of the fields.  As I did early on, I screwed shit up royally, going back to defaults just worked.
+   1. If you want invasion data, you can set 'including_stops' to true.  This will cause the route calculated to get raids and also get near enough to stops on its travels to receive invasion data from stops.
 1. Click on the 'Apply Settings' button at the top right
 
 # Walker
