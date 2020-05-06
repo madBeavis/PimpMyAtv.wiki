@@ -10,6 +10,10 @@ There are several options on where to run MAD.  Most choose to run MAD on a VPS 
 
 I run MAD locally for a variety of reasons, mostly due to having a 3mbit DSL for internet.  The machine is [MSI GL63 8SC-059](https://www.amazon.com/gp/product/B07R6B94C7) laptop with an i7-8750h 6 core processor that I got during Fourth of July sales for $699.  I upgraded the ram to 16gb and install a 500gb WD black NVME ssd that I had collecting dust on the shelf.  I currently run Mint 19 on it.  I did my first install on a silly little Celeron mini-pc, which was slow, so I upgraded to a $400 laptop.  For a hands on person, there is something nice about having a monitor, keyboard and mouse right there in front of you to do the tasks necessary for running a whole setup.
 
+# Accounts
+
+As you need to be a level 5 account to enter gyms, you also need that level to do raids.  For my first, I just made a google based account on a spare phone, hotspotted it to my main phone without playing pogo on it and headed downtown to spin some stops, catch mons and get to level 5.  It took longer to drive than it did to level up.
+
 # Geofences
 
 Geofences define an area, with the corner points being setup by you.  I prefer to create and edit geofences by using the tools at [geo.jasparke.net](http://geo.jasparke.net/) site.  Some may vociferously bemoan the startup centering of it over the Vancouver area of Canada, but it's benefits far out way that insignificant detraction.  With the site you can import, create, edit and save geofences setups.
