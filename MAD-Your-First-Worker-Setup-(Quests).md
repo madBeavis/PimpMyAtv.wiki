@@ -14,7 +14,7 @@ You have an area you want to scan for monsters.  Make a geofence and put it into
 
 # Initialization
 
-You will only need to initialize the area for one lap, as all the data needed to scan quests is picked up in just one pass.
+You will only need to initialize the area for one lap, as all the data needed to scan quests is picked up in just one pass.  If you are running your stops within the raid area done from another tutorial, you can skip initialization.
 
 # Operation
 
@@ -32,7 +32,7 @@ Once MAD has scanned all the pokestops for quests, it will stop.  It is up to yo
 
 # A new day
 
-MAD will start scanning quests after midnite.  Workers will auto-magically start their work if you have the walkers setup correctly.  You don't have to do anything.  PMSF and RocketMAD won't present data from the prior day.  It is up to you
+MAD will start scanning quests after midnite.  Workers will auto-magically start their work if you have the walkers setup correctly.  You don't have to do anything.  PMSF and RocketMAD won't present data from the prior day.  It is up to you on how to handle Discord, I suggest the "AutoDelete" bot.
 
 # Events
 
