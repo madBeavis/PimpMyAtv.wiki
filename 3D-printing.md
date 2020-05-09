@@ -12,6 +12,6 @@ Using a 3D printer, you can make apparatuses for storing/holding your ATVs.  The
 * 8x a95xf1 holder by ColdShadow - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/701093776873095200) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/A95x_F1-stand_8_boards_v2%20--%20ColdShadow.stl)
 * Power cable protection for the Meanwell Power Supply LRS-350 by ColdShadow - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/701093776873095200) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/Meanwell_PSU.stl)
 
-# ATV board dimensional data
+# ATV Board Dimensional Data
 
 * a95x f1 - 81.05mm x 85.90mm - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/708818847423135775)
