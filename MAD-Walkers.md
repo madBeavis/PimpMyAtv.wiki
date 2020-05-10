@@ -2,6 +2,8 @@
 
 Walkers are the orders you give a device on how to operate.  They can do many things over the course of a day.  But they can be easily messed up, so I have written a quick tutorial on setting them up.  Treat them like your stupidest cousin when setting out their day, keep it simple and explicit.
 
+There are probably other ways to accomplish what I have set forth here.  I like the KISS principle, get data obtained with the least amount of work on my end.  My thinking may evolve over time and I will keep things up to date.
+
 # Things to avoid
 
 There are a few things that trip up people repeatedly and generally should be avoided, although some have had no issues.
@@ -9,25 +11,35 @@ There are a few things that trip up people repeatedly and generally should be av
 1. Do not cross midnite, such as have a period of 23:00-01:00.  This is one things that many people having issues with walkers insist on doing.  Just like chubby chasers, you have a friend that chooses to do it, even though it flies in the face of reason and common sense.  They only make good wingmen, don't be that guy.
 2. Start your walker at 00:00
 3. End you walker at 23:59
+4. Avoid the explicit idle mode, sometimes it works, sometimes it doesn't
 
 # An example walker scenario
 
-It is probably easiest to start with an example from one of my quest scanning walkers.  I run 8 walkers to scan quests, starting with suburb areas for an hour starting at 1am, move to inner areas until quests starting at 2am and monsters the rest of the day.
+It is probably easiest to start with an example from one of my quest scanning walkers.  Let's just say I run 8 walkers to scan quests, starting with suburb areas for an hour starting at 1am, move to inner areas until quests starting at 2am and monsters the rest of the day.
 
 Workers:
-1. I run 8 workers for quests
+1. 8 workers for quests
 
 Areas:
 1. Suburb 1, 2, 3 & 4 - S1 to S4
-2. Inner 1, 2, 3, 4 & 5 - I1 to I5
+2. Inner areas (main parts of town proper) 1, 2, 3, 4 & 5 - I1 to I5
+
+Walker areas:
+1. All set to coords
 
 The general entries and rational are as follows:
 
-1.  00:00-01:00  I stage up my workers with a dummy stop area that has one coord to get them near the area they will scan from 1-2am.  Make an area, calc a route and just delete all but one of the coords.  They don't do crap other than sit there, his is so I minimize transit time and subsequent cooldown time when worker should be scanning quests.
-2.  01:00-02:00  Workers 1 & 2 are assigned to area S1 and the others are assigned in similar manner.  They scan quests in outer areas for this time period.  As they are outer areas, I don't care about redundancy.
-3.  02:00-18:00  Workers are spread out, with 3 areas getting two workers and two getting one.  First things you notice is the time range, this does cause a slowdown if restarting mad and the quests get checked again, but also allows me to just clear trs_quest table and do quick rescans at 2pm for events.
-4.  02:00-18:00  Repeat x4 for all inner areas.  This adds redundancy, i.e. if i lose a device, the others will eventually get to it and eventually cover it.
-5.  03:00-23:59  Once quests have all finished for inner areas, the walker will go to scan monsters until midnite.
+1. 00:00-01:00  I stage up my workers with a raid area in the suburb that they will scan stops in the next walkerarea.
+   1. I was having trouble with quests not getting done and determined from watching the worker that they were wasting much time with cooldowns heading to the new area.
+   2. I don't give two shits about the data coming from this entry and the cooldown must be respected, so I choose to waste the time doing nothing that harms the data procurement.
+2. 01:00-02:00  Workers 1 & 2 are assigned to area S1, workers 3 & 4 are assigned to area S2 and the others are assigned in similar manner.
+   1. They scan quests in outer areas for this time period.  As they are outer areas, I don't care about redundancy, one set of work by two workers in each area is enough to satisfy my requirements.
+   2. I also do the outer areas first so that quests that I care less about end up at the top of the Discord channel.
+3. 02:00-18:00  Workers are spread out, with 3 areas getting two workers and two getting one.
+   1. First things you notice is the time range, this does cause a slowdown if restarting mad and the quests get checked again, but also allows me to just clear the trs_quest table and do quick rescan whenever events restart.
+4. 02:00-18:00  Repeat x4 for all inner areas, see below for a more visual representation.
+   1. This adds redundancy, i.e. if i lose a device, the others will eventually get to it and cover it.
+5. 03:00-23:59  Once quests have all finished for inner areas, the walker will go to scan monsters until midnite.
 
 Specific walkers:
 * Walker #1
