@@ -1,21 +1,23 @@
 # Foreward
 
-Walkers are the orders you give a device on how to operate.  They can do many things over the course of a day.  But they can be easily messed up, so I have written a quick tutorial on setting them up.  Treat them like your stupidest cousin when setting out their day, keep it simple and explicit.
+Walkers are the orders you give a device on how to operate.  They can do many things over the course of a day.  But they can be easily messed up, so I have written up a quick guide on how I setup my walkers.
 
-There are probably other ways to accomplish what I have set forth here.  I like the KISS principle, get data obtained with the least amount of work on my end.  My thinking may evolve over time and I will keep things up to date.
+Ever see the movie 50 First Dates?  As much as I hate to admit watching a chickflick, I liked it.  Walkers are best to be treated like someone with zero recall of what happened the day prior once they go to sleep.  If you haven't seen the movie, treat them like your stupidest cousin when setting out their day, keep the orders simple, concise and explicit.
+
+There are probably other ways to accomplish what I have set forth here.  I like the KISS principle to get data obtained I want/need with the least amount of work on my end.  My thinking may evolve over time and I will keep things up to date.
 
 # Things to avoid
 
-There are a few things that trip up people repeatedly and generally should be avoided, although some have had no issues.
+There are a few things that trip up people repeatedly and generally should be avoided.  Some have no problems, they are the exception.
 
 1. Do not cross midnite, such as have a period of 23:00-01:00.  This is one things that many people having issues with walkers insist on doing.  Just like chubby chasers, you have a friend that chooses to do it, even though it flies in the face of reason and common sense.  They only make good wingmen, don't be that guy.
-2. Start your walker at 00:00
-3. End you walker at 23:59
+2. Start your walker's day at 00:00
+3. End you walker's day at 23:59
 4. Avoid the explicit idle mode, sometimes it works, sometimes it doesn't
 
 # An example walker scenario
 
-It is probably easiest to start with an example from one of my quest scanning walkers.  Let's just say I run 8 walkers to scan quests, starting with suburb areas for an hour starting at 1am, move to inner areas until quests starting at 2am and monsters the rest of the day.
+It is probably easiest to start with an example from my quest scanning walkers.  Let's just say I run 8 walkers to scan quests, starting with suburb areas for an hour starting at 1am, move to inner areas until quests starting at 2am and monsters the rest of the day.
 
 Workers:
 1. 8 workers for quests
