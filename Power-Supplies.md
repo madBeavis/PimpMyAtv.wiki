@@ -1,6 +1,15 @@
-A more involved and DIY method of powering a set of ATV would be to use a 5v power supply.  You would need to get the power to the devices from the power supply, with terminal blocks being one among a myriad of options.  One cabling option is to use pigtails, with a link to connectors if you want to do your own wires.
+A more involved and DIY method of powering a set of ATV would be to use a power supply.  You would need to get the power to the devices from the power supply, with terminal blocks being one among a myriad of options.  One cabling option is to use pigtails, with a link to connectors if you want to do your own wires.
 
-Amazon links for products are as follows:
+ATVs may require different voltages.  Do check the power supply that comes with the devices.  Lower end devices appear to require 5v.  Higher end devices appear to need 12.  Some knowns voltages/devices are as follows:
+
+* 5v
+  * x96 mini 2/16
+  * a95x f1 2/16
+* 12v
+  * tx9s s912 2/8
+  * u2c s912 3/16
+
+Amazon links for some products are as follows:
 
 * https://www.amazon.com/MEAN-WELL-LRS-350-5-Single-Switchable/dp/B0131V9TG0/
 * https://www.amazon.com/Summer-Home-Position-Covered-Terminal-Connector/dp/B074DDL68Y/
