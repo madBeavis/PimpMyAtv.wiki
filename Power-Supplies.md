@@ -7,7 +7,7 @@ ATVs may require different voltages.  Do check the power supply that comes with 
   * a95x f1 2/16
   * u2c s912 3/16
 * 12v
-  * tx9s s912 2/8
+  * tx9s s912 2/8 (verified by 3 of us lol)
 
 Amazon links for some products are as follows:
 
