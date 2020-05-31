@@ -4,7 +4,7 @@ The following pictures are all from the MAD discord or provided by the user them
 
 ***
 
-[My ATV build](https://github.com/madBeavis/PimpMyAtv/wiki/The-Build) - I couldn't very well maintain these pages without showing some street credibility.  It is a currently a WIP, but does show the process for the most part.
+[My ATV build](https://github.com/madBeavis/PimpMyAtv/wiki/The-Build) - I couldn't very well maintain these pages without showing some street credibility.
 
 ***
 
