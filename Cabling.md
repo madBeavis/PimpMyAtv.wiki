@@ -23,6 +23,8 @@ The second and likely cheaper option is using a USB A to barrel connector.  The 
 
 Note: since these cables are cheap crap from China, it would be advised to at least continuity test them prior to use.  In addition, if they go bad, it has been demonstrated that they can at least stop power to other devices and possibly kill your whole power adapter.  How do you mitigate?  It may be extreme for some, but use a power supply and individually fuse the devices as shown in my [build](https://github.com/madBeavis/PimpMyAtv/wiki/The-Build).
 
+You always have the option of making use of the cable from the stock brick.  Cut and use as you see fit.
+
 # Voltage drop
 
 One thing to consider when entering the realm of doing custom wires is to consider voltage drop.  Here is a handy [calculator](https://www.calculator.net/voltage-drop-calculator.html) to determine values for voltage drop.
