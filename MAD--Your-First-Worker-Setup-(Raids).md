@@ -2,7 +2,11 @@ WORK-IN-PROGRESS
 
 # Foreward
 
-Initial setup for how to get things running in MAD can be a bit overwhelming for those that are not experienced.  This quick write up is meant to be an easy to follow and implement way to get things running.  There are a multitude of options, but as this is designed to get you running fast and simple, nothing beyond the bare essential settings will be covered, so all options/settings will not be discussed.  It assumes that you have ports/address/origin setup properly on one device with sane startup times for pd & rgc greater than 60 seconds.
+Initial setup for how to get things running in MAD can be a bit overwhelming for those that are not experienced.  This quick write up is meant to be an easy to follow and implement way to get things running.  There are a multitude of options, but as this is designed to get you running fast and simple, nothing beyond the bare essential settings will be covered, so all options/settings will not be discussed.  It assumes that you have ports/address/origin setup properly on one device with sane startup times for pd & rgc greater than 120 seconds.
+
+The gentlemen writing MAD have substantial experience with scanners, so accept their defaults until you gain more experience.  The time to tinker is later, the goal here is to get you up and running without too much other than self inflicted shenanigans.
+
+I chose raids as it is the easiest one to initialize and get running well.  Just about everything with MAD builds on prior experience, you have to get it somewhere so here we are.
 
 # Where to run MAD
 
@@ -12,7 +16,11 @@ I run MAD locally for a variety of reasons, mostly due to having a 3mbit DSL for
 
 # Accounts
 
-As you need to be a level 5 account to enter gyms, you also need that level to do raids.  For my first, I just made a google based account on a spare phone, hotspotted it to my main phone without playing pogo on it and headed downtown to spin some stops, catch mons and get to level 5.  It took longer to drive than it did to level up.
+As you need to be a level 5 account to enter gyms, you also need that level to do raids.  For my first, I just made a google based account on a spare phone, hotspotted it to my main phone without playing pogo on it and headed downtown to spin some stops, catch mons and get to level 5.  It took longer to drive downtown than it did to level up.
+
+# Networking
+
+I run my devices through a router that hooks up to a VPN for all the data that goes through it.  I keep my real life pogo accounts seperate from their scanner only relatives.  But remember these folks are not the same quality of mods at say ogame, but you never know if they could get their shit together someday, so better to be safer than sorry.
 
 # Geofences
 
@@ -20,7 +28,7 @@ Geofences define an area, with the corner points being setup by you.  I prefer t
 
 1. Navigate the map to your area of interest
 1. Click on the create button, a dialog pops up.  Put a name in it.  This is where you can also import existing fence coords.
-1. Start clicking where you want the corner points.  Close the area by clicking on your start point.  For your first area, I would keep things simple, say use an area of less than one square mile.  A park, downtown, your house - it is up to you.
+1. Start clicking where you want the corner points.  Close the area by clicking on your start point.  For your first area, I would keep things simple, say use an area of less than one quarter square mile.  A park, downtown, your neighborhood - it is up to you.
 1. You can edit the geofence by clicking on the checkbox just to the right of the geofence name
 1. Once you have the area set to your liking and ready to get it into MAD, click on the 'exp' button for the area.  Copy the lat long list from the dialog.
 1. Go into MADmin settings
@@ -90,7 +98,7 @@ Assuming you setup your device up and followed the directions, you should have a
    1.  MAD will run through its startup sequence
    1.  You should see something about your new area and it being initialized
 1. Turn on the device
-1. Say you set 60 second delays for pd & rgc, you should see a line that denotes a connection and waiting for injection approximately the boot time plus 60 seconds
+1. Say you set 120 second delays for pd & rgc, you should see a line that denotes a connection and waiting for injection approximately the boot time plus 120 seconds
    1. If you see something about unknown origin, you fat fingered the origin on the device and/or MAD
    1. Does the websocket uri seem correct and not subject to fat fingers, i.e. ws://ip_address:port
 1. A countup for waiting for injection will start, assuming you have pd setup right, you should start getting GMO messages. 
