@@ -28,6 +28,14 @@ If you have other ATVs, the concepts within and selected parts may apply, but on
 
 ***
 
+# Example setups
+
+There is a page dedicated to MAD user setups, head on over to the [ATV setup](https://github.com/madBeavis/PimpMyAtv/wiki/ATV-Setups) page and have a look.  The list is not exhaustive, but is illustrative of builds culled from discord.
+
+My first build with 32x x96 mini in a computer case can be found [here](https://github.com/madBeavis/PimpMyAtv/wiki/The-Build).  I am in the procurement phase of parts for my second build to house my s912 devices.
+
+***
+
 # Powering devices
 
 An ATV comes with a 5v power brick (with the exception of tx9s being 12v) you put in the outlet and then hookup up to your device with a plug.  However, you are not limited to using the stock power option provided to you.  This may work for a few devices, but quickly becomes unwieldy when you increase your device count, big power strips could be unbecoming depending on your situation and goals.  The power ports on devices can be different, please measure/research before ordering.
@@ -58,9 +66,3 @@ The following links describe a few methods that have been utilized to cool devic
 * [Heatsinks](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#heatsinks)
 * [Boards outside of case](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#board-outside-of-case)
 * [On case fans](https://github.com/madBeavis/PimpMyAtv/wiki/Cooling#fan-on-case)
-
-***
-
-# Example setups
-
-There is a page dedicated to MAD user setups, head on over to the [ATV setup](https://github.com/madBeavis/PimpMyAtv/wiki/ATV-Setups) page and have a look.
