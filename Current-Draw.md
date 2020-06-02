@@ -6,6 +6,8 @@ Expl0dingBanana was kind enough to post a quick test with wall meter to determin
 
 Isdor did some testing on 2x a95x f1, with one running raids and one mon_mitm, in the [post](https://discordapp.com/channels/465247740553592832/590787129458688000/699361261367853086).  The pair pulled 1.4 amps at a voltage of 5.1v.
 
+JabLuszko did a quick test on a tx9s utilizing a USB power meter in the [post](https://discordapp.com/channels/465247740553592832/590787129458688000/717383386775289987), showing it used 0.95A @ 4.9v.
+
 Assuming that these cheap chinese power bricks are not 100% efficiency, it is safe to say that the devices themselves pull less than 1amp.
 
 ***
