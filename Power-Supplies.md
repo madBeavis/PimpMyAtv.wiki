@@ -6,8 +6,13 @@ ATVs may require different voltages.  Do check the power supply that comes with 
   * x96 mini 2/16
   * a95x f1 2/16
   * u2c s912 3/16
+
+The tannix tx9s has apparently come with 5v and 12v power bricks.  
+
 * 12v
-  * tx9s s912 2/8 (verified by 3 of us lol)
+  * tx9s s912 2/8, verified by Beavis, Stuck7Throttle, ExplodingBanana and krzthehunter
+* 5v
+  * tx9s s912 2/8, verified by AcoVanConis
 
 Amazon links for some products are as follows:
 
