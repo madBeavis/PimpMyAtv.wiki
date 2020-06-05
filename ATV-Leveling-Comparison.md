@@ -26,9 +26,9 @@ For the comparison, I have the following ATVs:
 
 # Setup
 
-I run a separate instance of MAD for leveling with a separate database.  Instances of MAD are run locally on an i7-8750h laptop with 16gb ram and 500gb WB Black NVME ssd.  MAD was git pulled prior to start of the run and not started.  My intention was to not stop MAD during the runs or do anything that would slow things down.
+I run a separate instance of MAD for leveling with a separate database.  Instances of MAD are run locally on an i7-8750h laptop with 16gb ram and 500gb WB Black NVME ssd.  MAD was git pulled prior to start of the run.  My intention was to not stop MAD during the runs or do anything that would slow things down.
 
-ATV rom 1.2.7 with current PD 1.3.3.10 and RGC 1.10.1.  Pogo was 175.2.  As mentioned elsewhere, devices were provided with some cooling.  Temps observed during the run were about 40c for the x96mini with the s912 variants between 45c and 55c.  I did not run the add-on to speed up quests and leveling.  I run NFS on all my ATVs.
+ATV rom 1.2.7 with current PD 1.3.3.10 and RGC 1.10.1.  Pogo was 175.2.  As mentioned elsewhere, devices were provided with some cooling.  Temps observed during the run were about 40c for the x96mini with the s912 variants between 45c and 55c.  I did not run the add-on to speed up quests and leveling.  I run NFS on all my ATVs.  Minimal interaction with devices via scrcpy was done beyond checking xp.
 
 Walker setup was fairly standard.  It only takes 5 areas to reach 30 on my NYC setup.  Routes are quick calculated.  I wanted to minimize backtracking for any missed stops, so i set each walkerarea to rounds of 1.
 
@@ -66,6 +66,7 @@ Some of the takeaways for me are as follows:
 1.  The extra 1gb of ram in the 3gb U2C didn't yield any benefit over the 2gb of the tx9s
 1.  The s905w is out performed by the s912 variants by >30%
 1.  All boxes are able to be flashed with the MADrom without issue
+1.  you may not want a rack of s912, but having one on hand to level could prove useful
 
 A few random observations:
 1.  from what i have seen prior to placing the s912 variants on the discharge fans at the top of my computer case, the s912 variants handle the 80c temps far more stably than the x96 mini
