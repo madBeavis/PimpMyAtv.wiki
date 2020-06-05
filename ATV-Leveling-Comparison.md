@@ -46,11 +46,18 @@ For the next test, I wanted to see how the standard and recommended s905w based 
 I fired things up and let them run.  The following is tables for various times during the run.  I was coming off working nights, so sleep made more sense than times of even intervals, so it is what it is at this point.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/LevelingRace/0325.jpg)
+
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/LevelingRace/1200.jpg)
+
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/LevelingRace/1700.jpg)
+
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/LevelingRace/2850.jpg)
+
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/LevelingRace/3650.jpg)
+
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/LevelingRace/4600.jpg)
+
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/LevelingRace/4700.jpg)
+
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/LevelingRace/4800.jpg)
 
