@@ -66,7 +66,7 @@ Some of the takeaways for me are as follows:
 1.  The extra 1gb of ram in the 3gb U2C didn't yield any benefit over the 2gb of the tx9s
 1.  The s905w is out performed by the s912 variants by >30%
 1.  All boxes are able to be flashed with the MADrom without issue
-1.  you may not want a rack of s912, but having one on hand to level could prove useful
+1.  you may not want a rack of s912, but having one on hand to level could prove useful.  ymmv depending on your situation, i.e. for my suburban hell i won't likely see a difference, but if you are in a dense urban area a s912 could help
 
 A few random observations:
 1.  from what i have seen prior to placing the s912 variants on the discharge fans at the top of my computer case, the s912 variants handle the 80c temps far more stably than the x96 mini
