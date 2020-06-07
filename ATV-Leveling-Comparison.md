@@ -54,7 +54,7 @@ For the next test, I wanted to see how the standard and more standard s905w base
 
 I fired things up and let them run.  I was coming off working nights, so sleep made more sense than times of even intervals, so it is what it is.  The tables for timed data are at the end of this page.  As you can see though, the s912 variants are close but the s905w lags behind.
 
-I shutdown the test temporarily after 48hrs as the fastest ATV had reached what appeared to be a spin limit.  I skipped doing eggs to not skew the xp/hr value, but for any normally leveling I would recommend using lucky eggs.
+I shutdown the test after 48hrs as the fastest ATV had reached what appeared to be a spin limit.  I skipped doing eggs to not skew the xp/hr value, but for any normally leveling I would recommend using lucky eggs.
 ***
 
 # Summary
