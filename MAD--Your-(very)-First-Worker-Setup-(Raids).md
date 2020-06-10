@@ -67,7 +67,7 @@ Walker's define how a worker operates.  Best to treat them like your semi-retard
 1. Although not particularly realistic, but merely used as an illustration, we want this walker to just do raid scanning 24/7
    1. Add a new walker area to the walker by clicking on the 'plus' button
    1. Pick the area you just made, i.e. "test1-raids"
-   1. Choose coords
+   1. Choose coords.  Do not use others until you have more experience...
    1. Set the 'Value for Walkermode' to "00:00-23:59" for 24 hour operation.
       1. If you do times across midnite, I won't help you!
       1. Since my time doing MAD, most people that have had problems with walkers have one thing in common, don't become a statistic
