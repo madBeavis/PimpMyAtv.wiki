@@ -8,6 +8,8 @@ Isdor did some testing on 2x a95x f1, with one running raids and one mon_mitm, i
 
 JabLuszko did a quick test on a tx9s utilizing a USB power meter in the [post](https://discordapp.com/channels/465247740553592832/590787129458688000/717383386775289987), showing it used 0.95A @ 4.9v.
 
+Another thing to consider is startup current.  Some of these values were obtained once the device started.  As with Expl0dingBanana's values, startup may be higher than power draw once the device is running.
+
 Assuming that these cheap chinese power bricks are not 100% efficiency, it is safe to say that the devices themselves pull less than 1amp.
 
 ***
