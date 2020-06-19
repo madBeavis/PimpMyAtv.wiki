@@ -6,6 +6,13 @@ Expl0dingBanana was kind enough to post a quick test with wall meter to determin
 
 Isdor did some testing on 2x a95x f1, with one running raids and one mon_mitm, in the [post](https://discordapp.com/channels/465247740553592832/590787129458688000/699361261367853086).  The pair pulled 1.4 amps at a voltage of 5.1v.
 
+Expl0dingBanana did further tests on tx9s in this [post](https://discordapp.com/channels/465247740553592832/590787129458688000/718292145882267709).  Yielded the following information:
+
+* Tx9s @ 120v
+* startup: 6.9W
+* running: 5.5 - 6.5W
+* Peaks: 7.5W
+
 JabLuszko did a quick test on a tx9s utilizing a USB power meter in the [post](https://discordapp.com/channels/465247740553592832/590787129458688000/717383386775289987), showing it used 0.95A @ 4.9v.
 
 Another thing to consider is startup current.  Some of these values were obtained once the device is running.  As with Expl0dingBanana's values, startup may be higher than power draw once the device is running.
