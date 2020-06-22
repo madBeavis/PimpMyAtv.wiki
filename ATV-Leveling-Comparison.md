@@ -33,7 +33,7 @@ I run a separate instance of MAD for leveling with a separate database.  Both my
 
 ATV rom 1.2.7 with current PD 1.3.3.10 and RGC 1.10.1.  Pogo was 175.2.  As mentioned elsewhere, devices were provided with some cooling.  Temps observed during the run were about 40c for the x96mini with the s912 variants between 45c and 55c.  I did not run the add-on to speed up quests and leveling.  I run NFS on all my ATVs.  Minimal interaction with devices via scrcpy was done beyond checking xp.
 
-Walker setup was fairly standard.  It only takes 5 areas to reach 30 on my NYC setup.  Routes are quick calculated.  I wanted to minimize backtracking for any missed stops, so i set each walkerarea to rounds of 1.  You can find the fences and pokestop data on the code portion of this wiki.
+Walker setup was fairly standard.  It only takes 5 areas to reach 30 on my NYC setup.  Routes are quick calculated.  I wanted to minimize backtracking for any missed stops, so i set each walkerarea to rounds of 1.  You can find the fences and pokestop data on the [code](https://github.com/madBeavis/PimpMyAtv/tree/master/Leveling/geofences) portion of this wiki.
 
 ***
 
@@ -41,7 +41,7 @@ Walker setup was fairly standard.  It only takes 5 areas to reach 30 on my NYC s
 
 I was needing to make some new accounts for new devices, so I figured why not test devices them leveling up.  Hard to compare devices in much other than stability when they reside in the suburban hell that mine spend most of their time.
 
-So I setup 1x U2C and 3x tx9s to leveling in some of the well known leveling cities.  I only run calculated route runs in London, Tokyo, Paris and New York. After a day, I checked on their progress and to my surprise, the tx9s in NYC was already at level 27.  I did not do any lucky eggs to this point, but they were lasting for 1 hour each and you can stack them.  I loaded up all the eggs and let the devices run until they reached 30.
+So I setup 1x U2C and 3x tx9s to leveling in some of the well known leveling cities.  I only run calculated route runs in London, Tokyo, Paris and New York. After a day, I checked on their progress and to my surprise, the tx9s in NYC was already at level 27.  I did not do any lucky eggs to this point, but they were lasting for 1 hour each and you can stack them.  I loaded up all the eggs and let the devices run until they reached 30 within 2 days.
 
 ***
 
@@ -55,7 +55,7 @@ The second and third rounds were comparing actual device to device.  I create th
 
 For the next test, I wanted to see how the standard and more standard s905w based x96 mini compared to the s912 variants.  I created several more walkers for NYC, this time I was running 1x x96mini, 1x U2C and 6x tx9s.  My other U2C ATVs hadn't arrived yet and I didn't to pull any more x96 mini off their normal jobs.  For this test, I didn't pop any eggs to keep things cleaner.
 
-I fired things up and let them run.  I was coming off working nights, so sleep made more sense than times of even intervals, so it is what it is.  The tables for timed data are at the end of this page.  As you can see though, the s912 variants are close but the s905w lags behind.
+I fired things up and let them run.  I was coming off working nights, so sleep made more sense than times of even intervals, so it is what it is.  The tables for timed data are at the end of this page.  As you can see though, the s912 variants are close to each other but the s905w lags behind.
 
 I shutdown the test after 48hrs as the fastest ATV had reached what appeared to be a spin limit.  I skipped doing eggs to not skew the xp/hr value, but for any normally leveling I would recommend using lucky eggs.
 ***
