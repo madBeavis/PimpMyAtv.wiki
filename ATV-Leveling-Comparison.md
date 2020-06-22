@@ -57,7 +57,7 @@ For the next test, I wanted to see how the standard and more standard s905w base
 
 I fired things up and let them run.  I was coming off working nights, so sleep made more sense than times of even intervals, so it is what it is.  The tables for timed data are at the end of this page.  As you can see though, the s912 variants are close to each other but the s905w lags behind.
 
-I shutdown the test after 48hrs as the fastest ATV had reached what appeared to be a spin limit.  I skipped doing eggs to not skew the xp/hr value, but for any normally leveling I would recommend using lucky eggs.
+I shutdown the test after 48hrs as the fastest ATV had reached what appeared to be a spin limit.  I skipped doing eggs to not skew the xp/hr value.
 ***
 
 # Summary
@@ -72,9 +72,9 @@ Some of the takeaways for me are as follows:
 1.  you may not want a rack of s912, but having one on hand to level could prove useful.  ymmv depending on your situation, i.e. for my suburban hell i won't likely see a difference, but if you are in a dense urban area a s912 could help
 
 Differences from my normal leveling:
-1.  I pop eggs.  Leveling mode seems to handle the hatching screen well, but could result in reboots.  I think the xp, stardust and chance at relevant monsters like dratini from 10k eggs is worth the risk.  If you decide to sell accounts later or hit gyms with the accounts, decent monsters only make them more valuable.
-1.  I would stack all the lucky eggs at say level 27 and just let them run out.  Should get you to 30 in under two days based off my math.
-1.  I had run coords prior.  I think this leads to backtracking when the route is finished to retry missed stops for whatever reason, be that they are old, closed due to hours, etc.  I will be doing round of 1 for all further leveling endeavours.
+1.  I pop eggs, they are useless for workers once they reach level 30, so might as well use them.  Leveling mode seems to handle the hatching screen well, but could result in reboots.  I think the xp, stardust and chance at relevant monsters like dratini from 10k eggs is worth the risk.  If you decide to sell accounts later or hit gyms with the accounts, decent monsters only make them more valuable.
+1.  I would stack all 6 lucky eggs at say level 27.  Should get you to 30 in under two days based off the math.
+1.  I had run coords prior for the walkerareas.  Coords has the potential to lead to backtracking when the route is finished to retry missed stops.  I will be doing round of 1 for all further leveling endeavors.
 
 A few random observations:
 1.  From what i have seen prior to placing the s912 variants on the discharge fans at the top of my computer case, the s912 variants handle the 80c temps far more stably than the x96 mini
