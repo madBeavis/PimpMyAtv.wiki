@@ -5,18 +5,21 @@ Not much hard data exists to quantify how well ATVs perform against each other, 
 For the comparison, I have the following ATVs:
 
 1. x96 mini
-   1. s905w cpu (4 core)
+   1. s905w cpu (Quad-core Cortex-A53)
+   1. GPU: ARM Mali-450MP5
    1. 2gb/16gb
    1. residing in my computer case build but disabled relay control
    1. ~$35 from amazon
 2. Tannix tx9s
-   1. s912 cpu (8 core)
+   1. s912 cpu (Octa-core ARM Cortex-A53)
+   1. GPU: ARM Mali-T820MP3
    1. 2gb/8gb
    1. in stock case, set vertically on the top of my computer case build to provide airflow through case to reduce cpu temps
    1. $31 from amazon
    1. obtainable at time of this writing
 3. U2C
-   1. s912 cpu (8 core)
+   1. s912 cpu (Octa-core ARM Cortex-A53)
+   1. GPU: ARM Mali-T820MP3
    1. 3gb/16gb
    1. in stock case, set on top of computer case build
    1. $40 from amazon when i found them
@@ -26,11 +29,11 @@ For the comparison, I have the following ATVs:
 
 # Setup
 
-I run a separate instance of MAD for leveling with a separate database.  Instances of MAD are run locally on an i7-8750h laptop with 16gb ram and 500gb WB Black NVME ssd.  MAD was git pulled prior to start of the run.  My intention was to not stop MAD during the runs or do anything that would slow things down.
+I run a separate instance of MAD for leveling with a separate database.  Both my normal and leveling instances of MAD were run locally on an i7-8750h laptop with 16gb ram and 500gb WB Black NVME ssd.  MAD was git pulled prior to start of the run.  My intention was to not stop MAD during the runs or do anything that would slow things down.
 
 ATV rom 1.2.7 with current PD 1.3.3.10 and RGC 1.10.1.  Pogo was 175.2.  As mentioned elsewhere, devices were provided with some cooling.  Temps observed during the run were about 40c for the x96mini with the s912 variants between 45c and 55c.  I did not run the add-on to speed up quests and leveling.  I run NFS on all my ATVs.  Minimal interaction with devices via scrcpy was done beyond checking xp.
 
-Walker setup was fairly standard.  It only takes 5 areas to reach 30 on my NYC setup.  Routes are quick calculated.  I wanted to minimize backtracking for any missed stops, so i set each walkerarea to rounds of 1.
+Walker setup was fairly standard.  It only takes 5 areas to reach 30 on my NYC setup.  Routes are quick calculated.  I wanted to minimize backtracking for any missed stops, so i set each walkerarea to rounds of 1.  You can find the fences and pokestop data on the code portion of this wiki.
 
 ***
 
@@ -68,10 +71,19 @@ Some of the takeaways for me are as follows:
 1.  All boxes are able to be flashed with the MADrom without issue
 1.  you may not want a rack of s912, but having one on hand to level could prove useful.  ymmv depending on your situation, i.e. for my suburban hell i won't likely see a difference, but if you are in a dense urban area a s912 could help
 
+Differences from my normal leveling:
+1.  I pop eggs.  Leveling mode seems to handle the hatching screen well, but could result in reboots.  I think the xp, stardust and chance at relevant monsters like dratini from 10k eggs is worth the risk.  If you decide to sell accounts later or hit gyms with the accounts, decent monsters only make them more valuable.
+1.  I would stack all the lucky eggs at say level 27 and just let them run out.  Should get you to 30 in under two days based off my math.
+1.  I had run coords prior.  I think this leads to backtracking when the route is finished to retry missed stops for whatever reason, be that they are old, closed due to hours, etc.  I will be doing round of 1 for all further leveling endeavours.
+
 A few random observations:
-1.  from what i have seen prior to placing the s912 variants on the discharge fans at the top of my computer case, the s912 variants handle the 80c temps far more stably than the x96 mini
-1.  tx9s is a monster, U2C is similar sized to x96 mini
+1.  From what i have seen prior to placing the s912 variants on the discharge fans at the top of my computer case, the s912 variants handle the 80c temps far more stably than the x96 mini
+1.  tx9s is a monster in regards to size, U2C is similar sized to x96 mini
 1.  scrcpy is stable and fluid on s912 variants
+
+Further investigation / just wondering out loud (cooldowns probably mask though):
+1.  I would like to see if someone with a say a fiber level of internet would level faster
+1.  Is running local better than running on vps to speed up leveling
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/LevelingRace/0325.jpg)
 
