@@ -12,7 +12,7 @@ I chose raids as it is the easiest one to initialize and get running well.  Just
 
 There are several options on where to run MAD.  Most choose to run MAD on a VPS (Virtual Private Server).  Some run locally on a pi, an old device, vm or wsl.
 
-I run MAD locally for a variety of reasons, mostly due to having a 3mbit DSL for internet.  The machine is [MSI GL63 8SC-059](https://www.amazon.com/gp/product/B07R6B94C7) laptop with an i7-8750h 6 core processor that I got during Fourth of July sales for $699.  I upgraded the ram to 16gb and install a 500gb WD black NVME ssd that I had collecting dust on the shelf.  I currently run Mint 19 on it.  I did my first install on a silly little Celeron mini-pc, which was slow, so I upgraded to a $400 laptop.  For a hands on person, there is something nice about having a monitor, keyboard and mouse right there in front of you to do the tasks necessary for running a whole setup.
+I run MAD locally for a variety of reasons, mostly due to having a 3mbit DSL for internet.  The machine is [MSI GL63 8SC-059](https://www.amazon.com/gp/product/B07R6B94C7) laptop with an i7-8750h 6 core processor that I got during Fourth of July sales for $699.  I upgraded the ram to 16gb and install a 500gb WD black NVME ssd that I had collecting dust on the shelf.  I currently run Mint 19 on it.  I did my first install on a silly little Celeron mini-pc, which was slow, so I upgraded to a $400 laptop.  The cheap laptop didn't cut it, so I upgraded to the MSI.  For a hands on person, there is something nice about having a monitor, keyboard and mouse right there in front of you to do the tasks necessary for running a whole setup.
 
 # Accounts
 
