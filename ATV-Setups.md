@@ -7,6 +7,8 @@ The following pictures are all from the MAD discord or provided by the user them
 [My ATV build](https://github.com/madBeavis/PimpMyAtv/wiki/The-Build) - I couldn't very well maintain these pages without showing some street credibility.
 
 ***
+Expl0dingBanana - a variety of ATVs
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/Expl0dingBanana01.jpg
 
 krzthehunter - self titled 'the setup would make most wives MAD' (various ATVs and phones making use of passive cooling via tiles floor)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/krzthehunter01.jpg
