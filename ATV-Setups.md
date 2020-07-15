@@ -68,3 +68,6 @@ G3neRaL (3d printed enclosure for x96mini with fan)
 
 Cherry314159
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/cherry314159_01.jpg
+
+Mexmaps - 2x x96 on top, rest f1 / stacked using risers and pi cases
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/mexmaps01.jpg
