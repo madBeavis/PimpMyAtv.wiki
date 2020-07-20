@@ -1,6 +1,6 @@
 # Foreward
 
-Walkers are the orders you give a device on how to operate.  They can do many things over the course of a day.  But they can be easily messed up, so I have written up a quick guide on how I setup my walkers.
+Walkers are the orders you give a device on how to operate.  They can do many things over the course of a day.  But they can be easily messed up, so I have written up a quick guide on how I setup my walkers that are involved in questing.
 
 Ever see the movie 50 First Dates?  As much as I hate to admit watching a chickflick, I liked it.  Walkers are best to be treated like someone with zero recall of what happened the day prior once they go to sleep.  If you haven't seen the movie, treat them like your stupidest cousin when setting out their day, keep the orders simple, concise and explicit.
 
