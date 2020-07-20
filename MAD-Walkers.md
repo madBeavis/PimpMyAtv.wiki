@@ -15,6 +15,7 @@ There are a few things that trip up people repeatedly and generally should be av
 3. End you walker's day at 23:59
 4. Avoid the explicit idle mode, sometimes it works, sometimes it doesn't
 5. Basically, treat them like your retarded cousin.  Outsmarting him doesn't work, so keep things simple.
+6. I don't repeat areas in walker areas.  Make up dummy ones that are exact copies for areas.
 
 # An example walker scenario
 
