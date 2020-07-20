@@ -16,4 +16,4 @@ Using a 3D printer, you can make apparatuses for storing/holding your ATVs.  The
 # ATV Board Dimensional Data
 
 * a95x f1 - 81.05mm x 85.90mm - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/708818847423135775)
-* tx9s - [pictures](https://github.com/madBeavis/PimpMyAtv/tree/master/Pictures/Atv/tx9s/12v)
+* tx9s - [wiki](https://github.com/madBeavis/PimpMyAtv/tree/master/Pictures/Atv/tx9s/12v)
