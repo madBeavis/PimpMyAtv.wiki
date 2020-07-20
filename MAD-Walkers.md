@@ -14,6 +14,7 @@ There are a few things that trip up people repeatedly and generally should be av
 2. Start your walker's day at 00:00
 3. End you walker's day at 23:59
 4. Avoid the explicit idle mode, sometimes it works, sometimes it doesn't
+5. Basically, treat them like your retarded cousin.  Outsmarting him doesn't work, so keep things simple.
 
 # An example walker scenario
 
@@ -34,6 +35,7 @@ The general entries and rational are as follows:
 1. 00:00-01:00  I stage up my workers with a raid area in the suburb that they will scan stops in the next walkerarea.
    1. I was having trouble with quests not getting done and determined from watching the worker that they were wasting much time with cooldowns heading to the new area.
    2. I don't give two shits about the data coming from this entry and the cooldown must be respected, so I choose to waste the time doing nothing that harms the data procurement.
+   3. Set them to raid mode with stops to just collect invasion info
 2. 01:00-02:00  Workers 1 & 2 are assigned to area S1, workers 3 & 4 are assigned to area S2 and the others are assigned in similar manner.
    1. They scan quests in outer areas for this time period.  As they are outer areas, I don't care about redundancy, one set of work by two workers in each area is enough to satisfy my requirements.
    2. I also do the outer areas first so that quests that I care less about end up at the top of the Discord channel.
