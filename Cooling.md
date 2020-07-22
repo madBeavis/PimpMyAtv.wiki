@@ -15,6 +15,8 @@ The next easiest method would be to blow air across your ATV.  Probably cheap as
 
 Heatsinks can be utilized.  Start the hunt on eBay or Amazon, many are made for the Raspberry Pi.  It should go without saying that air flow should be provided.
 
+I ended up thermal pasting heatsinks onto my ATVs.  Some heatsinks come with thermal tape, it didn't seem to stick well.  I haven't tested it, but it is not hard to imagine a manufacturer specified application of thermal paste being superior at conducting heat compared to 1mm of thermal tape.
+
 Product links
 * [Heatsink #1](https://www.amazon.com/gp/product/B01JB8MQ76/)
 
