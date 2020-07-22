@@ -13,6 +13,9 @@ Expl0dingBanana - a variety of ATVs
 krzthehunter - self titled 'the setup would make most wives MAD' (various ATVs and phones making use of passive cooling via tiles floor)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/krzthehunter01.jpg
 
+LiquidArrogance
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/LiquidArrogance01.jpg
+
 Stuck7hrottle (stacked ATVs)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/Stuck7hrottle01.jpg
 
