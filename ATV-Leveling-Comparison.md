@@ -33,7 +33,7 @@ I run a separate instance of MAD for leveling with a separate database.  Both my
 
 ATV rom 1.2.7 with current PD 1.3.3.10 and RGC 1.10.1.  Pogo was 175.2.  As mentioned elsewhere, devices were provided with some cooling.  Temps observed during the run were about 40c for the x96mini with the s912 variants between 45c and 55c.  I did not run the add-on to speed up quests and leveling.  I run NFS on all my ATVs.  Minimal interaction with devices via scrcpy was done beyond checking xp.
 
-Walker setup was fairly standard.  It only takes 5 areas to reach 30 on my NYC setup.  Routes are quick calculated.  I wanted to minimize backtracking for any missed stops, so i set each walkerarea to rounds of 1.  You can find the fences and pokestop data on the [code](https://github.com/madBeavis/PimpMyAtv/tree/master/Leveling/geofences) portion of this wiki.
+Walker setup was fairly standard.  It only takes 5 areas to reach 30 on my NYC setup.  Routes are quick calculated (this was prior to ortools upgrade).  I wanted to minimize backtracking for any missed stops, so i set each walkerarea to rounds of 1.  You can find the fences and pokestop data on the [code](https://github.com/madBeavis/PimpMyAtv/tree/master/Leveling/geofences) portion of this wiki.
 
 ***
 
