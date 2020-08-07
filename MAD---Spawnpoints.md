@@ -29,7 +29,7 @@ Basically, there is no definitive answer to how many rounds you need.  It will l
 
 In lap mode, you will need end times to know how much is left when a worker happens upon spawn so that alerts can be presented with accurate data.  In order for PrioQ to work as designed, MAD needs to find know when the spawnpoint becomes active.  In order to do this, it needs to know how long the spawnpoint is active and when it ends.  The end time data is only available in the last 90 seconds of the spawn, often referred to as TTH (time till hidden).
 
-After you have initialized an area and having "coords_spawns_known" set to false, MAD will make a route to determine end times for spawnpoints without TTH.  As the account(s) move through the route, they get the pokemon proto data and hopefully get the end times as they travel through the route.
+After you have initialized an area and having "coords_spawns_known" set to false, MAD will make a route to determine end times for spawnpoints without TTH.  For further clarification, the name refers to MAD knowing the TTH for the spawn, not the physical location.  As the account(s) move through the route, they get the pokemon proto data and hopefully get the end times as they travel through the route.
 
 This is where having multiple accounts to throw at things help.  Think of it like a roulette wheel.  You pick a number, have one ball, spin the table and hope the ball lands on it.  Throw more accounts on it, ]you get more chances to get a ball on your number.  Think of it like having more than one ball in the game, where if any of the balls lands on your chosen number, you win.
 
