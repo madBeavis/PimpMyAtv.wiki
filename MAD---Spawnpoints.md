@@ -13,6 +13,10 @@ Spawnpoints on the Madmin map are colored as follows:
 2. Blue - inactive spawnspoint with known end time
 3. Red - spawnspoint without known end time
 
+# Geofence
+
+Do your initialization on an area bigger than you want to end up with scanning.  If you go exact, you will miss areas around some of the edges.  No point arguing, it just is.
+
 # Initialization Theory
 
 Given that spawns last 30 and 60 minutes, a perfect initialization of an area would to have a worker at a spot at the top of the hour, 20 minutes of the hour and 40 minutes of the hour.  Since this is not possible, workable solutions need to be explored.
