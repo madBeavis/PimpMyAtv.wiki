@@ -16,6 +16,7 @@ Advantages:
 1. Easy to add programs to it
 1. Programs can be setup to restart with the operating system
 1. Updates to programs follow a familiar and simple workflow
+1. When processes crash, they get restarted
 
 Disadvantages:
 1.  I often type pms instead of pm2.  As in real life, linux gets angry and spits back at me to express its displeasure with my insolence.
