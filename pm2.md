@@ -2,9 +2,9 @@ WIP - Work in progress
 
 # Foreward
 
-Running MAD and its associated apps 24/7/365 is a challenge, so why not use some software to make your life easier.  You can run MAD as a service, but that seems overly complicated compared to alternatives.  I have to go through major hoops just to find and remember, let alone restart my daemon that runs my SSH tunnel.
+Running MAD and its associated apps 24/7/365 is a challenge, so why not use some software to make your life easier.  You can run MAD as a service, but that seems overly complicated compared to alternatives.  I have to go through major hoops just to find and remember, let alone restart my daemon that runs my SSH tunnel.  If something goes wrong, I usually just reboot as it is quicker instead of starting/stopping/troubleshooting the daemon.
 
-I won't even touch Docker here.  I run it for Flo's TileServer on my VPS for Discord alerts.  Confounds me on many levels, I won't use unless I absolutely have to do it.
+I won't even touch Docker here.  I run it for Flo's TileServer on my VPS for Discord alerts.  Docker confounds me on many levels, I won't use unless I absolutely have to do it.  I will google when I am bored to see if i can find a reason for it, but I can't beyond programs like the tileserver that were setup for it.
 
 Your life will be easier with pm2 is the solution to what ails daemons and management of MAD and related programs.  As in the case of my daemon, the commands for pm2 processes are easy, i.e. "pm2 ls".
 
@@ -22,29 +22,36 @@ Disadvantages:
 
 Installation of pm2 is easy, done with the following [directions](https://www.npmjs.com/package/pm2).  I will assume that you have npm already, since it is required for programs associated with MAD.
 
-There is a lot you can do with pm2.  Once you have got things running, refer to the [pm2 page](https://www.npmjs.com/package/pm2) and/or the following [quick start](https://pm2.keymetrics.io/docs/usage/quick-start/)
+There is a lot you can do with pm2.  Once you have got things running, refer to the [pm2 page](https://www.npmjs.com/package/pm2) and/or the following [quick start](https://pm2.keymetrics.io/docs/usage/quick-start/).
 
 # Controlling logs
 
 pm2 has a modules that can be added to it.  I use [logrotate](https://github.com/keymetrics/pm2-logrotate) to control log files.  I followed the instructions to setup on the prior page.
 
-I wondered why my VPS disk space was growing, so I found that pm2 will keep many logs.  It doesn't make much sense to keep many logs in pm2 as I would only be interested in the ones in the respective program.  I used the command `pm2 set pm2-logrotate:max_size 1M` to limit their size and `pm2 set pm2-logrotate:retain 2` to limit their count.
+I wondered why my VPS disk space used was growing, so I googled and found that pm2 will keep many logs.  It doesn't make much sense to keep many logs in pm2 as I would only be interested in the ones in the respective program.  I used the command `pm2 set pm2-logrotate:max_size 1M` to limit their size and `pm2 set pm2-logrotate:retain 2` to limit their count to 2.
 
 # Setting up MAD
 
-Switch to your MAD directory, usually "cd MAD" from your directory.  Go ahead a git pull and update requirements.  Add MAD to pm2 by issing the following command: `pm2 start start.py --name="mad" --interpreter="python3"`
+Switch to your MAD directory.  Go ahead a git pull and update requirements.  Add MAD to pm2 by issing the following command: `pm2 start start.py --name="mad" --interpreter="python3"`
 
 # Persisting settings
 
-You must do a few things to get pm2 to persist processes across reboots.  One you get things the way you like, go ahead and do `pm2 save` to save your process list.  To get things working at startup, use the command `pm2 startup` to generate a startup script.
+You must do a few things to get pm2 to persist processes across reboots.  One you get things the way you like, go ahead and do `pm2 save` to save your process list.  To get things working at startup, use the command `pm2 startup` to generate a startup script and follow the directions.  Use some googlefoo if you run into further issues.  If you update processes, don't forget to save them.
 
 # Updating MAD
 
 You can setup pm2 to monitor directories and restart the process when files change.  I don't do it, doesn't make sense when you git pull and should update requirements anyways.  Seems more reasonable to `pm2 stop mad`, do your usual process and then restart with `pm2 start mad`.
 
+# A few useful commands
+
+The following are tips/tricks/commands that I use often:
+1. `pm2 ls`
+   1. lists processes
+
 # Various programs associated with MAD
 
 The following are commands I used to add various programs I run under the management umbrella of pm2.  All programs are started from their appropriate directories.  The commands are as follows:
+
 1. MAD
 `pm2 start start.py --name="mad" --interpreter="python3"`
 2. Pokealarm
@@ -56,7 +63,7 @@ The following are commands I used to add various programs I run under the manage
 5. A leveling instance of MAD
 `pm2 start start.py --name="level" --interpreter="python3"`
 6. Stopwatcher
-`pm2 start stop_watcher.py --interpreter="python3" --restart-delay=360000 --name "stopwatcher"`
+`pm2 start stop_watcher.py --interpreter="python3" --restart-delay=3600000 --name "stopwatcher"`
    1. restart delay makes it run once very 360000ms, so it runs once an hour
 7. RocketMAD
 `pm2 start runserver.py --name="rm" --interpreter="python3"`
