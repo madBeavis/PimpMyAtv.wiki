@@ -2,14 +2,16 @@ WIP - Work in progress
 
 # Foreward
 
-Running MAD and its associated apps 24/7/365 is a challenge, so why not use some software to make your life easier.  You can run MAD as a service, but that seems overly complicated compared to alternatives.  I have to go through major hoops just to find and remember, let alone restart my daemon that runs my SSH tunnel.  If something goes wrong, I usually just reboot as it is quicker instead of starting/stopping/troubleshooting the daemon.
+Running MAD and its associated apps 24/7/365 is a challenge, so why not use some software to make your life easier.
 
-I won't even touch Docker here.  I run it for Flo's TileServer on my VPS for Discord alerts.  Docker confounds me on many levels, I won't use unless I absolutely have to do it.  I will google when I am bored to see if i can find a reason for it, but I can't beyond programs like the tileserver that were setup for it.
+You can run MAD as a service, but that seems overly complicated compared to alternatives.  I have to go through major hoops just to find and remember, let alone restart my daemon that runs my SSH tunnel.  If something goes wrong, I usually just reboot as it is quicker instead of finding/starting/stopping/troubleshooting the daemon.
+
+I won't even touch Docker here.  I run it for Flo's TileServer on my VPS for Discord alerts.  Docker confounds me on many levels, I won't use unless I absolutely have to do it.  In case I suddenly become wrong, I will google when I am bored to see if i can find a reason for using Docker, but I can't beyond programs like the tileserver that were setup for it.
 
 Your life will be easier with pm2 is the solution to what ails daemons and management of MAD and related programs.  As in the case of my daemon, the commands for pm2 processes are easy, i.e. "pm2 ls".
 
 Advantages:
-1. Easy to use
+1. Easy to use - works well with standard workflows
 1. Easy to install
 1. Easy to add programs to it
 1. Programs can be setup to restart with the operating system
@@ -22,7 +24,7 @@ Disadvantages:
 
 Installation of pm2 is easy, done with the following [directions](https://www.npmjs.com/package/pm2).  I will assume that you have npm already, since it is required for programs associated with MAD.
 
-There is a lot you can do with pm2.  Once you have got things running, refer to the [pm2 page](https://www.npmjs.com/package/pm2) and/or the following [quick start](https://pm2.keymetrics.io/docs/usage/quick-start/).
+There is a lot you can do with pm2.  Once you have got things running, refer to the [pm2 page](https://www.npmjs.com/package/pm2) and/or the following [quick start](https://pm2.keymetrics.io/docs/usage/quick-start/) for anything beyond the basics described here.
 
 # Controlling logs
 
@@ -52,6 +54,7 @@ The following are tips/tricks/commands that I use often:
    1. gives you relevant information regarding the process
 1. `pm2 delete processname`
    1. delete the process
+1. `pm2 monit
 
 # Various programs associated with MAD
 
