@@ -22,9 +22,23 @@ Disadvantages:
 
 Installation of pm2 is easy, done with the following [directions](https://www.npmjs.com/package/pm2).  I will assume that you have npm already, since it is required for programs associated with MAD.
 
+# Controlling logs
+
+pm2 has a modules that can be added to it.  I use [logrotate](https://github.com/keymetrics/pm2-logrotate) to control log files.  I followed the instructions to setup on the prior page.
+
+I wondered why my VPS disk space was growing, so I found that pm2 will keep many logs.  It doesn't make much sense to keep many logs in pm2 as I would only be interested in the ones in the respective program.  I used the command `pm2 set pm2-logrotate:max_size 1M` to limit their size and `pm2 set pm2-logrotate:retain 2` to limit their count.
+
 # Setting up MAD
 
 Switch to your MAD directory, usually "cd MAD" from your directory.  Go ahead a git pull and update requirements.  Add MAD to pm2 by issing the following command: `pm2 start start.py --name="mad" --interpreter="python3"`
+
+# Persisting settings
+
+You must do a few things to get pm2 to persist processes across reboots.  One you get things the way you like, go ahead and do `pm2 save` to save your process list.  To get things working at startup, use the command `pm2 startup` to generate a startup script.
+
+# Updating MAD
+
+You can setup pm2 to monitor directories and restart the process when files change.  I don't do it, doesn't make sense when you git pull and should update requirements anyways.  Seems more reasonable to `pm2 stop mad`, do your usual process and then restart with `pm2 start mad`.
 
 # Various programs associated with MAD
 
@@ -42,3 +56,5 @@ The following are commands I used to add various programs I run under the manage
 6. Stopwatcher
 `pm2 start stop_watcher.py --interpreter="python3" --restart-delay=360000 --name "stopwatcher"`
    1. restart delay makes it run once very 360000
+7. RocketMAD
+`pm2 start runserver.py --name="rm" --interpreter="python3"`
