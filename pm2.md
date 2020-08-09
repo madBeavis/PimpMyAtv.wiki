@@ -30,15 +30,15 @@ Switch to your MAD directory, usually "cd MAD" from your directory.  Go ahead a 
 
 The following are commands I used to add various programs I run under the management umbrella of pm2.  All programs are started from their appropriate directories.  The commands are as follows:
 1. MAD
-   1. pm2 start start.py --name="mad" --interpreter="python3"
-1. Pokealarm
-   1. pm2 start start_pokealarm.py --name="pa" --interpreter="python"
-1. Pokealarm for PVP
-   1. pm2 start start_pokealarm.py --name="pa-pvp" --interpreter="python"
-1. RebootMadDevice
-   1. pm2 start CheckMadDevices.py --name="rmd" --interpreter="python3"
-1. A leveling instance of MAD
-   1. pm2 start start.py --name="level" --interpreter="python3"
-1. Stopwatcher
-   1. pm2 start stop_watcher.py --interpreter="python3" --restart-delay=360000 --name "stopwatcher"
-   2. restart delay makes it run once very 360000
+`pm2 start start.py --name="mad" --interpreter="python3"`
+2. Pokealarm
+`pm2 start start_pokealarm.py --name="pa" --interpreter="python"`
+3. Pokealarm for PVP
+`pm2 start start_pokealarm.py --name="pa-pvp" --interpreter="python"`
+4. RebootMadDevice
+`pm2 start CheckMadDevices.py --name="rmd" --interpreter="python3"`
+5. A leveling instance of MAD
+`pm2 start start.py --name="level" --interpreter="python3"`
+6. Stopwatcher
+`pm2 start stop_watcher.py --interpreter="python3" --restart-delay=360000 --name "stopwatcher"`
+   1. restart delay makes it run once very 360000
