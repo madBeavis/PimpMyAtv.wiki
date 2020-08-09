@@ -22,6 +22,8 @@ Disadvantages:
 
 Installation of pm2 is easy, done with the following [directions](https://www.npmjs.com/package/pm2).  I will assume that you have npm already, since it is required for programs associated with MAD.
 
+There is a lot you can do with pm2.  Once you have got things running, refer to the [pm2 page](https://www.npmjs.com/package/pm2) and/or the following [quick start](https://pm2.keymetrics.io/docs/usage/quick-start/)
+
 # Controlling logs
 
 pm2 has a modules that can be added to it.  I use [logrotate](https://github.com/keymetrics/pm2-logrotate) to control log files.  I followed the instructions to setup on the prior page.
@@ -55,6 +57,6 @@ The following are commands I used to add various programs I run under the manage
 `pm2 start start.py --name="level" --interpreter="python3"`
 6. Stopwatcher
 `pm2 start stop_watcher.py --interpreter="python3" --restart-delay=360000 --name "stopwatcher"`
-   1. restart delay makes it run once very 360000
+   1. restart delay makes it run once very 360000ms, so it runs once an hour
 7. RocketMAD
 `pm2 start runserver.py --name="rm" --interpreter="python3"`
