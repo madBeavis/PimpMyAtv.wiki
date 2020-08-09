@@ -45,8 +45,13 @@ You can setup pm2 to monitor directories and restart the process when files chan
 # A few useful commands
 
 The following are tips/tricks/commands that I use often:
+1. When referring to processes, you can use their name or index
 1. `pm2 ls`
    1. lists processes
+1. `pm2 describe mad`
+   1. gives you relevant information regarding the process
+1. `pm2 delete processname`
+   1. delete the process
 
 # Various programs associated with MAD
 
