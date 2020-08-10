@@ -62,6 +62,8 @@ The following are tips/tricks/commands that I use often:
 
 # Various programs associated with MAD
 
+Before I add programs to pm2, I always run them as normal to verify they are operational.
+
 The following are commands I used to add various programs I run under the management umbrella of pm2.  All programs are started from their appropriate directories.  The commands are as follows:
 
 1. MAD
