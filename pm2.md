@@ -2,7 +2,7 @@ WIP - Work in progress
 
 # Foreward
 
-Running MAD and its associated apps 24/7/365 is a challenge, so why not use some software to make your life easier.
+Running MAD and its associated apps 24/7/365 is a challenge, so why not use some software to make your life easier.  I run it on my local MAD scanning laptop and on my VPS.  Things just run, get restarted as needed and startup on boot.  None of this "my map doens't work" because I didn't remember to get RocketMAD going, but I tell them "I will look when I get home and see you next Tuesday".
 
 You can run MAD as a service, but that seems overly complicated compared to alternatives.  I have to go through major hoops just to find and remember, let alone restart my daemon that runs my SSH tunnel.  If something goes wrong, I usually just reboot as it is quicker instead of finding/starting/stopping/troubleshooting the daemon.
 
