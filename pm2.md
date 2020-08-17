@@ -69,7 +69,7 @@ The following are commands I used to add various programs I run under the manage
 1. MAD
 `pm2 start start.py --name="mad" --interpreter="python3"`
 1. MAD using venv
-`pm2 start start.py --name="gym" --interpreter="/path/to/some_env/bin/python3"`
+`pm2 start start.py --name="mad-venv" --interpreter="/path/to/some_env/bin/python3"`
 1. Pokealarm
 `pm2 start start_pokealarm.py --name="pa" --interpreter="python"`
 1. Pokealarm for PVP
