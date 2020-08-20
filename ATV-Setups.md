@@ -9,6 +9,8 @@ The following pictures are all from the MAD discord or provided by the user them
 ***
 Debaucus - starter build
 * [Costs](https://docs.google.com/spreadsheets/d/1154Pt8EXKuq1GOpgrc-coF-Qvap9WA1bMm37IjYyt8I/edit#gid=0)
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/Debaucus1-01.jpg
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/Debaucus1-02.jpg
 
 Expl0dingBanana - a variety of ATVs
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/Expl0dingBanana01.jpg
