@@ -11,6 +11,12 @@ Never forget the axiom of "happy wife, happy life".  Many tolerate our various l
 
 ***
 
+# Disclaimer
+
+Before you purchase parts for you use, verify that they do fit or will work.  If something is a generic link, for instance the POE adapters, verify what you are buying fits your ATV.  A concerted effort has been made, but there is a wide variety of information.  We thought we knew all ATV barrel connectors used 5v, but were wrong as a majority of them have a 12v power brick.  You are the last line of defense before you press order on your cart.
+
+***
+
 # Safety
 An unsafe setup is just wrong.  You will invest a substantial amount of time, energy and money into obtaining and maintaining a running setup.  Spend some time to buy quality equipment that won't go up in smoke and burn your place down.  Determine electrical requirements for your setup, don't just daisy chain multiple cheap power strips together and hope for the best.
 
