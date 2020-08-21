@@ -2,6 +2,6 @@ An esoteric method to power devices would be to use power over ethernet (POE), b
 
 You will need a POE switch and a POE splitter for each device.  Compared to standard switches, POE ones are expensive, but the math may change if you get a free used POE switch.  The upside to this method is that most of the cable run would be done with one cable and one could control the device from the switch interface.
 
-Example items are listed below:
+Example items are listed below (do your research and verify parts are fit for purpose):
 * [POE switch](https://www.amazon.com/TP-Link-Compliant-Shielded-Optimization-TL-SG1005P/dp/B076HZFY3F/)
 * [POE adapter 5v](https://www.amazon.com/DSLRKIT-Splitter-Ethernet-Compliant-IEEE802-3af/dp/B01DOSOCEE/)
