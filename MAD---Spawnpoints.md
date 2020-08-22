@@ -15,9 +15,9 @@ For normal day to day, i.e. outside of events, spawnpoints are fixed.  Monsters 
 Spawnpoints are fairly static, but since we are in the state of covid enhanced spawns, who knows.  New pokestops will add spawnpoints, but it may take a while.  Some seem to be added on a random basis.  Community day may add new spawnpoints.  Certain events, like the feature hour, will add spawnpoints.  There was also the great spawn change that happened in late 2019.  Handling event spawns is up to your discretion, whether you delete event ones through sql, restore standard spawnpoints or retain/backup for later use.  Either way, it is recommended to make regular backups of normal spawnpoints.
 
 Spawnpoints on the Madmin map are colored as follows:
-1. Green - active spawnspoint with known end time
-2. Blue - inactive spawnspoint with known end time
-3. Red - spawnspoint without known end time
+1. Green - active spawnspoint with a monster there and known end time
+2. Blue - inactive spawnspoint without a monster there and known end time
+3. Red - spawnspoint without known end time, maybe a monster is there, maybe there isn't
 
 Spawnpoints times are as follows:
 1. 30 minute point - a monster will be active for 30 minutes of the hour and inactive, i.e. no monster, for the other 30 minutes of the hour.
