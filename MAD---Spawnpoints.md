@@ -6,7 +6,7 @@ For this you want mon_mitm mode, trust me it will find iv data just fine.  Don't
 
 MAD does max 2 iv checks per position.  Don't bother asking for more.  If you iv list contains all mons, there could be some leftovers that didn't get iv checked.  They are kicked to a list and MAD will send an iv_mitm worker to get them, with priority based on position of the mon in your iv list.  I have a short iv list consisting of meta relevant mons, if you want them all, so be it.
 
-Is there points left out here?  Sure, the purpose of this is to not be a compendium of pokemon spawn information.  It is to get someone on the newer side of things up and running easily and properly.  The nuances related to and discussion of things can come later.
+Is there points left out here?  Sure, the purpose of this is to not be a compendium of pokemon spawn information.  It is to get someone on the newer side of things up and running easily and properly.  The nuances related to and discussion of things can come later.  Don't over think and make things unnecessarily complicated when you are just learning.
 
 # General Information
 
@@ -20,7 +20,7 @@ Spawnpoints on the Madmin map are colored as follows:
 3. Red - spawnspoint without known end time, maybe a monster is there, maybe there isn't
 
 Spawnpoints times are as follows:
-1. 30 minute point - a monster will be active for 30 minutes of the hour and inactive, i.e. no monster, for the other 30 minutes of the hour.
+1. 30 minute point - a monster will be active for 30 minutes of the hour and inactive, i.e. no monster, for the other 30 minutes of the hour.  If a monster spawns at 00:15, it will be there from 00:15-00:45.  There will be no monster from when it despawns at 00:45-00:15.
 2. 60 minute point - a monster will always be at the point.  When the 60 minutes are up, one will despawn and another will show.
 3. They repeat
 4. Only one monster can exist at a spawnpoint at any given time.
