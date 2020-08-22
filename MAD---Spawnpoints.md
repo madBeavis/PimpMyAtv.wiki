@@ -1,6 +1,6 @@
 # Foreward
 
-Finding spawnpoints is a critical part of having a useful setup utilizing PrioQ monster scanning method and getting accurate end times for alerts.  This is written as a quick guide to help newer folks get up and running efficiently.  The guide assumes you know the basics of geofences, areas, devices and walkers.
+Finding spawnpoints is a critical part of having a useful setup utilizing PrioQ monster scanning method and getting accurate end times for alerts.  This is written as a quick guide to help newer folks get up things up in running efficiently.  The guide assumes you know the basics of geofences, areas, devices and walkers.
 
 For this you want mon_mitm mode, trust me it will find iv data just fine.  Don't do this with iv_mitm, it won't do shit.  I know it is named iv_mitm, so don't think it is the only mode that does iv.  Sometimes it hurts more to argue than accept what how things are named.
 
@@ -8,7 +8,7 @@ MAD does max 2 iv checks per position.  Don't bother asking for more.  If you iv
 
 # General Information
 
-For normal day to day outside of events, spawnpoints are fixed.  Monsters will spawn at the place and at the same time all day and night.  If you find a monster at the corner down the street spawning at 15 minutes after the hour and lasting for 30 minutes, it will repeat that process each hour.
+For normal day to day, i.e. outside of events, spawnpoints are fixed.  Monsters will spawn at the place and at the same time all day and night.  If you find a monster at the corner down the street spawning at 15 minutes after the hour and lasting for 30 minutes, it will repeat that process each hour.
 
 Spawnpoints are fairly static, but since we are in the state of covid enhanced spawns, who knows.  New pokestops will add spawnpoints, but it may take a while.  Some seem to be added on a random basis.  Community day may add new spawnpoints.  Certain events, like the feature hour, will add spawnpoints.  There was also the great spawn change that happened in late 2019.  Handling event spawns is up to your discretion, whether you delete event ones through sql, restore standard spawnpoints or retain/backup for later use.  Either way, it is recommended to make regular backups of normal spawnpoints.
 
@@ -31,19 +31,19 @@ A separate instance might be too extreme, but efficient initializing can be done
 
 You begin with a geofence assigned to an area.  For smaller ones, say 1/4 square mile, I use one worker.  For larger ones, I use two workers to ensure good coverage.  If your init area seems oddly blank at the end, particularly if you know spawns should be there from real life visits, another worker may help because you have something going on that interrupts it before the worker reaches the end.
 
-The idea is to have it make several passes over spot in hopes that it gets a good sampling of times in regards to the minutes of the hour.  Basically, you don't want to have any gaps in your visits to a initialization coordinate greater than 30 minutes.  I usually set 20 rounds and let it run over night.  When I wake up, it is done or completed well enough, I move onto the next step.
+The idea is to have it make several passes over spot in hopes that it gets a good sampling of times in regards to the minutes of the hour.  Basically, you don't want to have any gaps in your visits to a initialization coordinate greater than 30 minutes.  I am lazy, so I usually set 20 rounds and let it run over night.  When I wake up, it is done or completed well enough, I move onto the next step.
 
-A half arsed initialization of one pass is just a waste of time and effort.  You came this far to set things up and start the work, might as well do it right or at least make an attempt.
+A half arsed initialization of one pass is just a waste of time and effort.  You came this far to set things up and start the work, might as well do it right or at least make a respectable attempt.
 
 There is no definitive answer to how many rounds you need.  It will likely take more than you want or like.  Different areas require different amounts, such as an area with clustered spawns may get by with less than an area with distributed spawns.  The former could work better as when you start the process to determine end times, the missed spawn points will be found as they are near ones MAD is already examining.  Well distributed spawns can't rely on nearby spawns that are known prior, so more rounds are necessary.
 
 # Determining end times
 
-In lap mode, you will need end times to know how much is left when a worker happens upon spawn so that alerts can be presented with accurate data.  In order for PrioQ to work as designed, MAD needs to find know when the spawnpoint becomes active.  In order to do this, it needs to know how long the spawnpoint is active and when it ends.  The end time data is only available in the last 90 seconds of the spawn, often referred to as TTH (time till hidden).
+In lap mode, you will need end times to know how much is left when a worker happens upon spawn so that alerts can be presented with accurate data.  In order for PrioQ to work as designed, MAD needs to find and subsequently know when the spawnpoint becomes active.  In order to do this, it needs to know how long the spawnpoint is active and when it ends.  The end time data is only available in the last 90 seconds of the spawn, often referred to as TTH (time till hidden).
 
 After you have initialized an area and having "coords_spawns_known" set to false, MAD will make a route to determine end times for spawnpoints without TTH.  For further clarification, the name refers to MAD knowing the TTH for the spawn, not the physical location.  As the account(s) move through the route, they get the proto data and hopefully get the end times as they travel through the route.
 
-This is where having multiple accounts to throw at things help.  Think of it like a roulette wheel.  You pick a number, have one ball, spin the table and hope the ball lands on it.  Throw more accounts on it, you get more chances to get a ball on your number.  Think of it like having more than one ball in the game, where if any of the balls lands on your chosen number, you win.
+This is where having multiple accounts to throw at things help.  Think of it like a roulette wheel.  You pick a number, have one ball, spin the table and hope the ball lands on it.  Throw more accounts on it, you get more chances to get a ball on your number.
 
 As the account(s) move through the area, they will eventually get the end times.  Monitor with the MADmin map by refreshing it in order to reload the latest data in hopes red spawnspots turn to blue or green.  When all of the spawnpoints in a circle are blue or green, recalculate the route (it is your call on how many you let it get complete) to generate a shorter route.  This will cut down on the points in the route, since you already have known data and don't need to waste time having a worker stop there to collect data from spawnpoints with known TTH.  There is a small trade off of time when MAD reallocates the workers to their new task, but that is better than letting them keep going over areas where the data is known.  Rinse and repeat until you get them all.  In spawn dense areas or ones with overlapping ranges for the worker location, don't be afraid to do a recalc and see if MAD can determine a shorter route with less points.
 
@@ -51,35 +51,45 @@ You may find that there are spots where you can't get end times.  An event spawn
 
 # Intializing and finding end points on multiple areas with multiple workers
 
-You can do multiple areas at once, one just has to be aware of the caveats.  I have initialized more than a handful at once.  Some would disagree it is a good idea, but it works if done being aware of the caveats.
+You can do multiple areas at once, one just has to be aware of the caveats.  I have initialized more than a handful at once.  Some could disagree it is a good idea, but it works if done being aware of the situation.
 
 I made the decision to dump and redo all the spawnspoints in town during early Februrary 2020 and start fresh data collection.  Lets just say I did 5 areas at a time for the sake of easy math.  I used up to 16 workers, but will use 15 as an example as the math is easier.
 
-Do note that quickest area to finish init will re-calc the route to one that attempts to find end times, causing the longer ones to restart initialization.  Is it a big deal?  I am lazy, so I set init rounds to 20 and just let them run over night.  This way the smallest area with the shorted route gets 20 rounds and the rest get more.  I will call that acceptable being part of over night team's work.
+Do note that quickest area to finish init will re-calc the route to one that attempts to find end times, causing the longer ones to restart initialization.  Is it a big deal?  I am lazy, so I set init rounds to 20 and just let them run over night.  This way the smallest area with the shortest route gets 20 rounds and the rest get more.  I will call that acceptable being part of over night team's work.
 
-For initialization, I put all the areas into one walker and put the walker on 15 devices.  Each walker area had a max walker value of 3 (15/5=3), so MAD will start at the first entry of the walker, fill it up with 3 workers and move on down the list doing the same.  I let them run over night, some had finished init, some had not.  Assuming there had been sufficient passes, I killed MAD and put it into configmode.  I took init off all the 5 areas and removed the max walker limit. I truncated trs_status table to clear the device status and started up MAD again so they start fresh work in the proper area to begin finding TTH.
+For initialization, I put all the areas into one walker and put the walker on 15 devices.  Each walker area had a max walker value of 3 (15/5=3), so MAD will start at the first entry of the walker, fill it up with 3 workers and move on down the list doing the same.  I let them run over night, some had finished init, some had not.
+
+Assuming there had been sufficient passes made for initialization, I killed MAD and put it into configmode.  I took init off all the 5 areas and removed the max walker limit. I truncated trs_status table to clear the device status and started up MAD again so they start fresh work in the proper area to begin finding TTH.
 
 From here, the principles are outlined as above for narrowing down end times.  Once the first area full enough of workers or completed, the workers just spill over and start working on the next in line.  Just keep re-calcing routes when end times are found until you are done.
 
 # Directing workers
 
-Sometimes spawnpoints will show up, they may have missed them on initialization or spawnpoints are added to the game.  Instead of redoing initialization, simply have a spare worker find the end times.  I will do this process whenever I can pull a worker off its normal route, such as going to bed.
+Sometimes spawnpoints will show up, they may have missed them on initialization or spawnpoints are added to the game.  Instead of redoing initialization, simply have a spare worker find the end times.  I will do this process whenever I can pull a worker off its normal route, such as going to bed or when raids have finished.
 
 On the madmin map, there is a little icon at the bottom right, click on it.  With the crosshairs, click on the spawnpoint that is red or center it on multiple red one.  A dialog will show, select a worker and set the time to 3600 seconds (1 hour).  This will move a worker there and sit it on the spot for an hour, which will find the end time for the spawnpoints.
 
-Let things set for the hour.  Don't apply settings, as this seems to reset the worker and put it back to its original task.  If the spawnpoint in question turns blue or green, move it to the next red one.
+Let things set for the hour.  Don't apply settings, as this seems to reset the worker and put it back to its original task.  If the spawnpoint in question turns blue or green, move it to the next red one.  If it is still red after the worker has sat there, you can try again or just delete it assuming it is dead.
 
 This technique can also be used to speed up finding spawnpoints over multiple areas.  Say area A has 5 positions in the route trying to find end times.  If you have workers that have spilled over to other area B & C, you can take them and place on the positions, allowing you to find the spawn end times in just one hour versus who knows how long if left to their own devices.
 
-How does one know that workers have been assigned properly?  Mad does not update location of the worker when they have assigned.  They are left at the spot along their original route and will not move.  You can also feel free to scrcpy into the device if you know what the location looks like.
+How does one know that workers have been assigned properly?  Mad does not update location of the worker when they have assigned.  They are left at the spot along their original route and will not move unless unless MAD makes a change or you move it.  You can also feel free to scrcpy into the device if you know what the location looks like.
 
 # Scan modes
 
 There are two modes for doing mon_mitm scanning.  Both involve having the area setting of "coords_spawns_known" set to true and "init" to false.  The following is a rudimentary explanation for beginners.
 
-The first mode is what I would call laps or rounds. MAD generates a route to scan all the spawn points in an area and just follows it.  This is set by having "delay_after_prio_event" set to empty and "starve_route" set to false.   Assuming you have indeed found all the spawnpoints, I don't really see a point to this mode when using small fences.  You will only get spawns as it passes, which yields less than optimal amounts of time to reach the spawn before they expire - consider how pissed you would be to have an unown spawn with 3 minutes left, odds are with sufficient coverage in PrioQ, you may have gotten an alert with a safe amount of time to travel there.  This mode will work if you don't have end times for all the spawns, it doesn't care, it will just make laps around the route.  Do note that alerts for spawns that don't have end time will be by default of about 2-3 minutes.
+The first mode is what I would call laps or rounds. MAD generates a route to scan all the spawn points in an area and just follows the path.  This is set by having "delay_after_prio_event" set to empty and "starve_route" set to false.  Assuming you have indeed found all the spawnpoints, I don't really see a point to this mode at any time.  You will only get spawns as it passes, which yields less than optimal amounts of time to reach the spawn before they expire - consider how pissed you would be to have an unown spawn with 3 minutes left, odds are with sufficient coverage in PrioQ, you may have gotten an alert with a safe amount of time to travel there.  This mode will work if you don't have end times for all the spawns, it doesn't care, it will just make laps around the route.  Do note that alerts for spawns that don't have known TTH will be by default of about 2-3 minutes.
 
 The second is called PrioQ.  This MAD analyzes the spawn times in the area and makes a route to hit them just after the spawn starts.  You engage the PrioQ mode by setting "delay_after_prio_event" to say 30 seconds and "starve_route" to true.  In order for it to work properly, you should know a vast majority or all of the end times for spawns in the area.  The main benefit of this mode that it will yield much longer times for the spawns being active.  One downside that PrioQ has is that in the process of bouncing around you may need to have another worker in the area to ameliorate the errors that the MAD console will show when it can't reach a spawn within the given setup parameters.  The settings beyond the aforementioned ones are described below - as with many things regarding MAD settings if you don't know, accept the defaults.  First place is to watch the logs, if you get lots of yellow skipped warnings, you can change your values, adjust your fence or throw another worker at the existing area.
 
 * delay_after_prio_event -- how long after the event, whether it is a raid hatch or monster spawn, that MAD sends a worker to collect the data.  This is in seconds.
-* priority_queue_clustering_timedelta -- what time window will MAD use to cluster events.  Say a monster spawns at 00:001 and one right next to it at 00:04, you would have to have a cluster of ~180 seconds so that MAD will make just one trip to the spot to get both monster spawns at once instead of making two jumps to get the two spawns.
+* priority_queue_clustering_timedelta -- what time window will MAD use to cluster events.  Say a monster spawns at 00:01 and one right next to it at 00:04, you would have to have a cluster of ~180 seconds so that MAD will make just one trip to the spot to get both monster spawns at once instead of making two jumps to get the two spawns.
+
+# Setting up your mon scanning
+
+There is no definitive answer on how many spawnpoints a worker will be able to cover.  A suburban area will have less density per area for than a good park or downtown area, so a worker will be able to cover more area.  Assume you have two areas both 1/2 mi^2, a square one vs a rectangle one will be covered better due to less transit times.
+
+There are a few ways to see if you are covering an area sufficiently.  I usually aim for 35-40 points in a route on the status page.  If you are not getting alerts with good times, say 25+ minutes, you might look at changes.  When MAD skips a scan in PrioQ, it will kick up an alert in yellow in the session log.
+
+Solutions?  Throw more workers at the area, which is what I have done for one of my parks and downtown (this also adds redundancy if one goes down).  You can also change your fences.  My town's streets are setup on grids and I usually keep my fences aligned to major streets and I am lazy.  If a few spawns are missed in areas known for lesser quality of monsters, I don't care enough.  Focus on what the areas that are quality.
