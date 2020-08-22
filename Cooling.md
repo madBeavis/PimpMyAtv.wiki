@@ -1,6 +1,6 @@
 # Overview
 
-Heat is detrimental to the performance of ATVs.  A rough number for throttling is ~80°C.  You can make use of the job function in MAD to determine temperature of your ATV.
+Heat is detrimental to the performance of ATVs.  A rough number for throttling is ~80°C.  You can make use of the job function in MAD to determine temperature of your ATV, get the file [here](https://github.com/Map-A-Droid/MAD_Personal_Commands/blob/master/madatv_get_device_infos.json).
 
 # Passive Cooling
 
