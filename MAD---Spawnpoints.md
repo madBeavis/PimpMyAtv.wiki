@@ -19,11 +19,17 @@ Spawnpoints on the Madmin map are colored as follows:
 2. Blue - inactive spawnspoint with known end time
 3. Red - spawnspoint without known end time
 
-They do not auto refresh, so if you want to see updates, you have to manually refresh the page.
+Spawnpoints times are as follows:
+1. 30 minute point - a monster will be active for 30 minutes of the hour and inactive, i.e. no monster, for the other 30 minutes of the hour.
+2. 60 minute point - a monster will always be at the point.  When the 60 minutes are up, one will despawn and another will show.
+3. They repeat
+4. Only one monster can exist at a spawnpoint at any given time.
+
+MADmin map does not auto refresh spawnpoints, so if you want to see updates, you have to manually refresh the page.
 
 # Geofence
 
-Do your initialization on an area bigger than you want to end up with scanning.  If you go exact, you will miss areas around some of the edges.
+Do your initialization on an area bigger than you want to end up with scanning.  If you go exact, you will miss areas around some of the edges.  It is just the way it is, as MAD seems to create a initialization route that bounds all the scan area circles, not provide the most coverage of an fence.
 
 # Initialization Theory
 
