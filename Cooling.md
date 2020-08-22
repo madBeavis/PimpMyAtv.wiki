@@ -6,6 +6,8 @@ Heat is detrimental to the performance of ATVs.  A rough number for throttling i
 
 Passive cooling is the easiest.  Simply put your ATV on some cool tile or in the basement and let lower ambient temperatures help your situation.  Got a colder room, move them to there if that is an option.
 
+For the tx9s, think about having them vertically.  If they are placed horizontally, hot air coming off the heatsink is essentially stagnant.  When vertical, at least the hot air can rise out of the case as it is well ventilated stock.
+
 # Air flow
 
 The next easiest method would be to blow air across your ATV.  Probably cheap as you may have the fan already.  There should be plenty of options at your local stores, but the following have been posted to Discord:
@@ -13,9 +15,9 @@ The next easiest method would be to blow air across your ATV.  Probably cheap as
 
 # Heatsinks
 
-Heatsinks can be utilized.  Start the hunt on eBay or Amazon, many are made for the Raspberry Pi.  It should go without saying that air flow should be provided.
+Heatsinks can be utilized for ATV like the x96.  Some like the f1 and tx9s come with them.  Start the hunt on eBay or Amazon, many are made for the Raspberry Pi.  It should go without saying that air flow should be provided.
 
-I ended up thermal pasting heatsinks onto my ATVs.  Some heatsinks come with thermal tape, it didn't seem to stick well.  I haven't tested it, but it is not hard to imagine a manufacturer specified application of thermal paste being superior at conducting heat compared to 1mm of thermal tape.
+I ended up thermal glueing heatsinks onto my x96 ATVs.  Some heatsinks come with thermal tape, it didn't seem to stick well.  I haven't tested it, but it is not hard to imagine a manufacturer specified application of thermal paste being superior at conducting heat compared to 1mm of thermal tape.
 
 Product links
 * [Heatsink #1](https://www.amazon.com/gp/product/B01JB8MQ76/)
@@ -27,6 +29,8 @@ Picture:
 There appears to be minimal write-ups on the regarding stacking ATVs.  A basic and workable approach is using [M2 Plastic Risers](https://www.amazon.com/HVAZI-240pcs-Standoffs-Assortment-Male-Female/dp/B07JYSFMRY/).  
 
 A few examples are given below, along with the [ATV Setups](https://github.com/madBeavis/PimpMyAtv/wiki/ATV-Setups).  Further investigation will require some basic googlefoo.  It will be left up to you as the end user to verify worthiness for your specific situation.
+
+Some like the x96 and f1 are easy to stack as they have mounting holes already drilled through the board.  The tx9s does not have holes as it clips in the case.  Isdor did make the leap and drilled holes in one of his to stack them [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/746450786967617559)[Pic1](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Atv/tx9s/12v/isdor-stacking-01.jpg)[Pic2](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Atv/tx9s/12v/isdor-stacking-02.jpg).
 
 A few examples for building your own are given below:
 * https://www.picocluster.com/blogs/picocluster-assembly-instructions/raspberry-pi-board-stack
