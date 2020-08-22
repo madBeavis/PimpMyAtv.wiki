@@ -6,6 +6,8 @@ For this you want mon_mitm mode, trust me it will find iv data just fine.  Don't
 
 MAD does max 2 iv checks per position.  Don't bother asking for more.  If you iv list contains all mons, there could be some leftovers that didn't get iv checked.  They are kicked to a list and MAD will send an iv_mitm worker to get them, with priority based on position of the mon in your iv list.  I have a short iv list consisting of meta relevant mons, if you want them all, so be it.
 
+Is there points left out here?  Sure, the purpose of this is to not be a compendium of pokemon spawn information.  It is to get someone on the newer side of things up and running easily and properly.  The nuances related to and discussion of things can come later.
+
 # General Information
 
 For normal day to day, i.e. outside of events, spawnpoints are fixed.  Monsters will spawn at the place and at the same time all day and night.  If you find a monster at the corner down the street spawning at 15 minutes after the hour and lasting for 30 minutes, it will repeat that process each hour.
