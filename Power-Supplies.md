@@ -15,7 +15,9 @@ The tannix tx9s has apparently come with 5v and 12v power bricks.
 * 5v
   * tx9s s912 2/8, verified by AcoVanConis
 
-Amazon links for some products for some products (for illustrative purposes only) are as follows:
+***
+
+Amazon links for some products for some products (for illustrative purposes only, do your homework before buying) are as follows:
 
 * https://www.amazon.com/MEAN-WELL-LRS-350-5-Single-Switchable/dp/B0131V9TG0/
 * https://www.amazon.com/Summer-Home-Position-Covered-Terminal-Connector/dp/B074DDL68Y/
