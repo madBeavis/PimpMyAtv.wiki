@@ -23,3 +23,7 @@ There are various options, but just a few for getting going:
 # Batch file
 
 The link to one of my batch files is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Windows/scrcpy_startup.bat).  A more basic bash file is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Linux/scrcpy_startup.sh).
+
+# Problems
+
+ATVs aren't exactly highend devices, particularly the s905w based ones.  You will have disconnects.  If things get particularly wonky, don't be afraid to do the command `adb kill-server` to restart adb on your computer.
