@@ -7,10 +7,11 @@ ATVs may require different voltages.  Do check the power supply that comes with 
   * a95x f1 2/16
   * u2c s912 3/16
 
-The tannix tx9s has apparently come with 5v and 12v power bricks.  
+The tannix tx9s has apparently come with 5v and 12v power bricks.
 
 * 12v
   * tx9s s912 2/8, verified by Beavis, Stuck7Throttle, ExplodingBanana and krzthehunter
+  * Several users have reported being able to run tx9s provided with 12v brick via barrel on 5v (note to self, should run a few leveling tests)
 * 5v
   * tx9s s912 2/8, verified by AcoVanConis
 
