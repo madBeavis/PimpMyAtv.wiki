@@ -1,6 +1,8 @@
 A more involved and DIY method of powering a set of ATV would be to use a power supply.  You would need to get the power to the devices from the power supply, with terminal blocks being one among a myriad of options.  One cabling option is to use pigtails, with a link to connectors if you want to do your own wires.
 
-ATVs may require different voltages.  Do check the power supply that comes with the devices.  Even for s912 based ATVs, some require 5v and some 12v.  Some knowns voltages/devices are as follows:
+ATVs may require different voltages.  Do check the power supply that comes with the devices.  For s912 based ATVs, some have 5v and some 12v bricks.
+
+Some knowns voltages/devices are as follows:
 
 * 5v
   * x96 mini 2/16
