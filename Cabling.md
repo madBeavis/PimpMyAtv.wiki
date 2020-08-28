@@ -29,7 +29,7 @@ You always have the option of making use of the cable from the stock brick.  Cut
 
 One thing to consider when entering the realm of doing custom wires is to consider voltage drop.  Here is a handy [calculator](https://www.calculator.net/voltage-drop-calculator.html) to determine values for voltage drop.
 
-# So you bought some pigtails...
+# So you procured some pigtails...
 
 If you like your ATVs, I would take a few moments to verify the cables are good.  This goes for cut off stock cables or pigtails you bought.
 
