@@ -28,3 +28,13 @@ You always have the option of making use of the cable from the stock brick.  Cut
 # Voltage drop
 
 One thing to consider when entering the realm of doing custom wires is to consider voltage drop.  Here is a handy [calculator](https://www.calculator.net/voltage-drop-calculator.html) to determine values for voltage drop.
+
+# So you bought some pigtails...
+
+If you like your ATVs, I would take a few moments to verify the cables are good.  This goes for cut off stock cables or pigtails you bought.
+
+Get a multi-meter, don't need a $400 fluke.  I use a $30 klein from amazon.
+
+Set the multi-meter to dc voltage mode.  Plug the stock brick into the outlet without hooking to ATV.  Take the positive lead from the meter, put on inside of barrel.  Take the negative lead from the meter, touch the outside of the barrel.  The meter should read +5v or +12v depending on the brick.  If it negative, something is awry.
+
+Next step is to figure out the polarity of the wiring, whether you bought a pigtail or recycling stock wires.  Your cables may have some + marks or something similar indicating positive, but I would still verify things.  Separate and cut a 1/4" of insulation to expose the wires.  Put your multi-meter into continuity mode and test that it beeps by touching the negative and positive lead together.  Verify that the cable isn't shorted by touching the negative lead to one wire and positive lead to the other - if it beeps you have a problem and don't use the cable.  Take the a lead from meter and touch the outside of barrel.  Touch the bare wires, the one that beeps is negative.  Put the lead from the meter inside the barrel and touch the other wire - if it beeps, you found the negative.
