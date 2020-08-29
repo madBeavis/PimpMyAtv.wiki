@@ -16,6 +16,10 @@ Devices that have not been confirmed:
 1. tx9s
 
 ***
+# Power control for USB hubs
+There is a project for controlling port power on select USB hubs on github called [uhubctl](https://github.com/mvp/uhubctl).  If you decide to go down this road, you will need to obtain support at that project.
+
+***
 # Example products
 
 Some examples are below (for illustrative purposes unless noted):
