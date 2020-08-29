@@ -1,8 +1,26 @@
-For methods not utilizing the stock brick, you will need a USB charger.  There are a variety of them in amp rating, port count and features.  Some have just one main switch, some have one for each port.  Some have lights, some don’t.  Shop around and see what is available.  You will need at least 1 amp per port rating, which equals 5 watts per port.
+For methods not utilizing the stock brick, you can utilize USB charger.  There are a variety of them in amp rating, port count and features.  Some have just one main switch, some have one for each port.  Some have lights, some don’t.  You will need at least 1 amp per port rating for s905w based ATVs, which equals 5 watts per port.
 
-Some examples are below:
+Shop around and see what is available.  The brand and configurations may vary depending on what region you live in and can order from.
 
-* [AmazonBasics 60W 10-Port Multi USB Wall Charger](https://www.amazon.com/gp/product/B0773J4N43/)
+***
+# Devices
+
+Some devices have been succesfully powered by USB hubs, some have not.
+
+Devices that can run off USB power:
+1. x96 mini
+2. a95x f1
+2. u2c s912
+
+Devices that have not been confirmed:
+1. tx9s
+
+***
+# Example products
+
+Some examples are below (for illustrative purposes unless noted):
+
+* [AmazonBasics 60W 10-Port Multi USB Wall Charger](https://www.amazon.com/gp/product/B0773J4N43/) - used myself on 10x x96 mini w/o issue
 * [10 port](https://www.amazon.com/gp/product/B07MM3CXGC/)
 * [22 port](https://www.amazon.com/gp/product/B07C3CCLCM/)
 * [100 port](https://www.amazon.com/Charging-Station-Noninterference-Multiport-Shopping/dp/B07R32GKN5/)
