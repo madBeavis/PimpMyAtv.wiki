@@ -53,7 +53,7 @@ The second and third rounds were comparing actual device to device.  I create th
 
 # s912 vs s905w
 
-For the next test, I wanted to see how the standard and more standard s905w based x96 mini compared to the s912 variants.  I created several more walkers for NYC, this time I was running 1x x96mini, 1x U2C and 6x tx9s.  My other U2C ATVs hadn't arrived yet and I didn't to pull any more x96 mini off their normal jobs.  For this test, I didn't pop any eggs to keep things cleaner.
+For the next test, I wanted to see how the standard s905w based x96 mini compared to the s912 variants.  I created several more walkers for NYC, this time I was running 1x x96mini, 1x U2C and 6x tx9s.  My other U2C ATVs hadn't arrived yet and I didn't to pull any more x96 mini off their normal jobs.  For this test, I didn't pop any eggs to keep things cleaner.
 
 I fired things up and let them run.  I was coming off working nights, so sleep made more sense than times of even intervals, so it is what it is.  The tables for timed data are at the end of this page.  As you can see though, the s912 variants are close to each other but the s905w lags behind.
 
