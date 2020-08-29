@@ -20,6 +20,7 @@ Devices that have not been confirmed:
 
 Some examples are below (for illustrative purposes unless noted):
 
+* [Anker 10-Port](https://www.amazon.com/Anker-10-Port-Charger-PowerPort-iPhone/dp/B00YRYS4T4/)
 * [AmazonBasics 60W 10-Port Multi USB Wall Charger](https://www.amazon.com/gp/product/B0773J4N43/) - used myself on 10x x96 mini w/o issue
 * [10 port](https://www.amazon.com/gp/product/B07MM3CXGC/)
 * [22 port](https://www.amazon.com/gp/product/B07C3CCLCM/)
