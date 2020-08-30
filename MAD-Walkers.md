@@ -40,6 +40,7 @@ The general entries and rational are as follows:
 2. 01:00-02:00  Workers 1 & 2 are assigned to area S1, workers 3 & 4 are assigned to area S2 and the others are assigned in similar manner.
    1. They scan quests in outer areas for this time period.  As they are outer areas, I don't care about redundancy, one set of work by two workers in each area is enough to satisfy my requirements.
    2. I also do the outer areas first so that quests that I care less about end up at the top of the Discord channel.
+2. 01:20-02:00  Return workers to main town, set to raid/invasion in order to keep them busy and chew up cooldowns so they can start quests at 2am sharp
 3. 02:00-18:00  Workers are spread out, with 3 areas getting two workers and two getting one
    1. First things you notice is the time range, this does cause a slowdown if restarting mad and the quest completion get checked again, but also allows me to just stop MAD, empty trs_quest table, empty trs_status and restart MWD to do quick rescan whenever events switch.
 4. 02:00-18:00  Repeat x4 for all inner areas
