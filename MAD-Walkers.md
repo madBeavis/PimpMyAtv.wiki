@@ -52,6 +52,7 @@ Specific walkers:
 * Walker #1
   * 00:00-01:00  Area S1 dummy staging
   * 01:00-02:00  Area S1 doing quests
+  * 01:20-02:00  Area I1-5 doing raids/invasions
   * 02:00-18:00  Area I1 doing quests
   * 02:00-18:00  Area I2 doing quests
   * 02:00-18:00  Area I3 doing quests
@@ -61,6 +62,7 @@ Specific walkers:
 * Walker #2
   * 00:00-01:00  Area S1 dummy staging
   * 01:00-02:00  Area S1 doing quests
+  * 01:20-02:00  Area I1-5 doing raids/invasions
   * 02:00-18:00  Area I1 doing quests
   * 02:00-18:00  Area I2 doing quests
   * 02:00-18:00  Area I3 doing quests
@@ -70,6 +72,7 @@ Specific walkers:
 * Walker #3
   * 00:00-01:00  Area S2 dummy staging
   * 01:00-02:00  Area S2 doing quests
+  * 01:20-02:00  Area I1-5 doing raids/invasions
   * 02:00-18:00  Area I2 doing quests
   * 02:00-18:00  Area I3 doing quests
   * 02:00-18:00  Area I4 doing quests
@@ -79,6 +82,7 @@ Specific walkers:
 * Walker #4
   * 00:00-01:00  Area S2 dummy staging
   * 01:00-02:00  Area S2 doing quests
+  * 01:20-02:00  Area I1-5 doing raids/invasions
   * 02:00-18:00  Area I2 doing quests
   * 02:00-18:00  Area I3 doing quests
   * 02:00-18:00  Area I4 doing quests
@@ -88,6 +92,7 @@ Specific walkers:
 * Walker #5
   * 00:00-01:00  Area S3 dummy staging
   * 01:00-02:00  Area S3 doing quests
+  * 01:20-02:00  Area I1-5 doing raids/invasions
   * 02:00-18:00  Area I3 doing quests
   * 02:00-18:00  Area I4 doing quests
   * 02:00-18:00  Area I5 doing quests
@@ -97,6 +102,7 @@ Specific walkers:
 * Walker #6
   * 00:00-01:00  Area S3 dummy staging
   * 01:00-02:00  Area S3 doing quests
+  * 01:20-02:00  Area I1-5 doing raids/invasions
   * 02:00-18:00  Area I3 doing quests
   * 02:00-18:00  Area I4 doing quests
   * 02:00-18:00  Area I5 doing quests
@@ -106,6 +112,7 @@ Specific walkers:
 * Walker #7
   * 00:00-01:00  Area S4 dummy staging
   * 01:00-02:00  Area S4 doing quests
+  * 01:20-02:00  Area I1-5 doing raids/invasions
   * 02:00-18:00  Area I4 doing quests
   * 02:00-18:00  Area I5 doing quests
   * 02:00-18:00  Area I1 doing quests
@@ -115,6 +122,7 @@ Specific walkers:
 * Walker #8
   * 00:00-01:00  Area S4 dummy staging
   * 01:00-02:00  Area S4 doing quests
+  * 01:20-02:00  Area I1-5 doing raids/invasions
   * 02:00-18:00  Area I5 doing quests
   * 02:00-18:00  Area I1 doing quests
   * 02:00-18:00  Area I2 doing quests
