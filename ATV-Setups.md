@@ -7,6 +7,9 @@ The following pictures are all from the MAD discord or provided by the user them
 [My ATV build](https://github.com/madBeavis/PimpMyAtv/wiki/The-Build) - I couldn't very well maintain these pages without showing some street credibility.
 
 ***
+ColdShadow - Ikea rebuild
+* [https://cdn.discordapp.com/attachments/694534361655279686/749988159533875250/IMG_20200831_144402.jpg]
+
 Debaucus - starter build
 * [Costs](https://docs.google.com/spreadsheets/d/1154Pt8EXKuq1GOpgrc-coF-Qvap9WA1bMm37IjYyt8I/edit#gid=0)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/Debaucus1-01.jpg
