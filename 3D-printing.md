@@ -1,6 +1,8 @@
 # 3D Models
 
-Using a 3D printer, you can make apparatuses for storing/holding your ATVs.  The following is what has been posted regarding models that have been shared:
+Using a 3D printer, you can make apparatuses for storing/holding your ATVs.  When you get to the stl files, right click on the "download" button and choose "save link as" to download the stl directly.
+
+The following is what has been posted regarding models that have been shared:
 
 * Two x96 mini designs by G3neral - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/680120433131126828) / [Wiki](https://github.com/madBeavis/PimpMyAtv/tree/master/Files)
   * relay add-on - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/733628078864990278)
