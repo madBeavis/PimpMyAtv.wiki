@@ -65,11 +65,23 @@ I made the decision to dump and redo all the spawnspoints in town during early F
 
 Do note that quickest area to finish init will re-calc the route to one that attempts to find end times, causing the longer ones to restart initialization.  Is it a big deal?  I am lazy, so I set init rounds to 20 and just let them run over night.  This way the smallest area with the shortest route gets 20 rounds and the rest get more.  I will call that acceptable being part of over night team's work.
 
-For initialization, I put all the areas into one walker and put the walker on 15 devices.  Each walker area had a max walker value of 3 (15/5=3), so MAD will start at the first entry of the walker, fill it up with 3 workers and move on down the list doing the same.  I let them run over night, some had finished init, some had not.
+For initialization, I put all the areas into one walker and put the walker on 15 devices.  Each walker area had a max walker value of 3 (15/5=3), so MAD will start at the first entry of the walker, fill it up with 3 workers and move on down the list doing the same.  I let them run over night, some had finished init, some had not.  So my walker ends up looking like this:
 
-Assuming there had been sufficient passes made for initialization, I killed MAD and put it into configmode.  I took init off all the 5 areas and removed the max walker limit. I truncated trs_status table to clear the device status and started up MAD again so they start fresh work in the proper area to begin finding TTH.
+1. Area 1, 3 worker limit, coords 00:00-23:59
+1. Area 2, 3 worker limit, coords 00:00-23:59
+1. Area 3, 3 worker limit, coords 00:00-23:59
+1. Area 4, 3 worker limit, coords 00:00-23:59
+1. Area 5, 3 worker limit, coords 00:00-23:59
 
-From here, the principles are outlined as above for narrowing down end times.  Once the first area full enough of workers or completed, the workers just spill over and start working on the next in line.  Just keep re-calcing routes when end times are found until you are done.
+Assuming there had been sufficient passes made for initialization, I killed MAD and put it into configmode.  I took init off all the 5 areas and removed the max walker limit. I truncated trs_status table to clear the device status and started up MAD again so they start fresh work in the proper area to begin finding TTH.  So my walker looks like this:
+
+1. Area 1, no worker limit, coords 00:00-23:59
+1. Area 2, no worker limit, coords 00:00-23:59
+1. Area 3, no worker limit, coords 00:00-23:59
+1. Area 4, no worker limit, coords 00:00-23:59
+1. Area 5, no worker limit, coords 00:00-23:59
+
+From here, the principles are outlined as above for narrowing down end times.  Once the first area full enough of workers or completed, the workers just spill over and start working on the next in line.  Just keep re-calcing routes when end times are found until you are done.  If you notice that devices have long times since getting data, they probably don't have work to do in this worker as there is no spots to be assigned - move them back to their normal duty/areas.
 
 # Directing workers
 
