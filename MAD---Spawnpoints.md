@@ -109,6 +109,8 @@ I stopped MAD and re-imported my prior spawn data.  I fired up an init on top of
 
 MAD was stopped again and put into config mode.  All limits on workers were removed for the walker.  Init mode for the areas was removed.  Started up MAD in find tth mode with spawn_coords_known set to false.  So I ended up with 39 workers on 33 areas looking for tth.  This method works as the top areas in the walker fill up as workers hookup to MAD and when an area is filled up, workers spill over to lower ones until it finds somewhere it can do work.  As tth was found, I re-calculated the route for the area (99+% shorter routes, but some did get longer as more spots were found) which causes workers to spill down the list as the routes higher up get shorter or go to zero length.  Rinse and repeat until no more tth to be found.  When you have workers that have higher than expected times for last data start appearing, there is no work for them to do, so put them back to work in their normal areas.
 
+Workers were allowed to run their normal routes for a week.  I then cleaned up the dead spawnpoints using MAD.  Some had less than a percent, with some around 5%.
+
 # Scan modes
 
 There are two modes for doing mon_mitm scanning.  Both involve having the area setting of "coords_spawns_known" set to true and "init" to false.  The following is a rudimentary explanation for beginners.
