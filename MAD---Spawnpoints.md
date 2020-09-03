@@ -83,20 +83,6 @@ Assuming there had been sufficient passes made for initialization, I killed MAD 
 
 From here, the principles are outlined as above for narrowing down end times.  Once the first area full enough of workers or completed, the workers just spill over and start working on the next in line.  Just keep re-calcing routes when end times are found until you are done.  If you notice that devices have long times since getting data, they probably don't have work to do in this worker as there is no spots to be assigned - move them back to their normal duty/areas.
 
-# August 2020 spawn increase
-
-Towards the end of August 2020, pogo increased the spawnpoints.  As I like others were actively running when this happened, I deleted all points with unknown tth and backed up my db.
-
-For tasks like this I keep a clone of all my mon areas to make tasks easier.  Say I have a regular mon area called "Downtown".  I make a clone one called "zDowntown" with spawn_coords_known set to false.  I did this for all areas and put them into one worker called "_Todo".  In the normal course of duty, if I say a few spawn points without tth known, I just recalc an area and put a worker or two on that walker.
-
-For a quick initialization test, I shutdown MAD and deleted all my prior data from trs_spawn.  I started MAD in config mode with -cm flag.  Since I had 33 areas and 39 workers available, I set the areas to init with 20 rounds.  For the 6 largest areas, I set the limit to 2 workers with the rest set to 1.  I cleared the trs_status table.
-
-Then I fired up a full init of my areas.  I let it run for a few hours and started to look at tth compared to my backups - I checked 10 random ones around town and saw that tth was within a few seconds, good enough for me.  I figured a few may have died, but I will deal with them later.
-
-I stopped MAD and reimported my prior spawn data.  I fired up an init on top of my existing data and let it run 4hrs to pickup most of the spots.  I probably got impatient figuring I would find more spawn spots as workers did their normal things.
-
-MAD was stopped again and put into config mode.  All limits on workers were removed for the walker.  Init mode for the areas was removed.  Started up MAD in find tth mode with spawn_coords_known set to false.  So I ended up with 39 workers on 33 areas looking for tth.  This method works as the top areas in the walker fill up as workers hookup to MAD and when an area is filled up, it spills over to lower ones until it finds somewhere it can do work.  As tth was found, I re-calculated the route for the area which causes workers to spill down the list as the routes higher up get shorter or go to zero length.  Rinse and repeat until no more tth to be found.  When you have workers that have higher than expected times for last data start appearing, there is no work for them to do, so put them back to work in their normal areas.
-
 # Directing workers
 
 Sometimes spawnpoints will show up, they may have missed them on initialization or spawnpoints are added to the game.  Instead of redoing initialization, simply have a spare worker find the end times.  I will do this process whenever I can pull a worker off its normal route, such as going to bed or when raids have finished.
@@ -108,6 +94,20 @@ Let things set for the hour.  Don't apply settings, as this seems to reset the w
 This technique can also be used to speed up finding spawnpoints over multiple areas.  Say area A has 5 positions in the route trying to find end times.  If you have workers that have spilled over to other area B & C, you can take them and place on the positions, allowing you to find the spawn end times in just one hour versus who knows how long if left to their own devices.
 
 How does one know that workers have been assigned properly?  Mad does not update location of the worker when they have assigned.  They are left at the spot along their original route and will not move unless unless MAD makes a change or you move it.  You can also feel free to scrcpy into the device if you know what the location looks like.
+
+# August 2020 spawn increase
+
+Towards the end of August 2020, pogo increased the spawnpoints.  As I like others were actively running when this happened, I deleted all points with unknown tth and backed up my db.
+
+For tasks like this I keep a clone of all my mon areas to make tasks easier.  Say I have a regular mon area called "Downtown".  I make a clone one called "zDowntown" with spawn_coords_known set to false.  I did this for all areas and put them into one worker called "_Todo".  In the normal course of duty, if I say a few spawn points without tth known, I just recalc the route for the area and put a worker or two on that walker to find tth. Or I just put my raid worker and have it sit for an hour.
+
+For a quick initialization test, I shutdown MAD and deleted all my prior data from trs_spawn.  I started MAD in config mode with -cm flag.  I set the areas to init with 20 rounds.  I had 33 areas and 39 workers available.  For the 6 largest areas, I set the limit to 2 workers with the rest set to 1.  I cleared the trs_status table.
+
+Then I fired up a full re-init of my areas.  I let it run for a few hours and started to look at tth compared to my backups - I checked 10 random ones around town and saw that tth was within a few seconds, good enough for me.  I figured a few spanwpoints may have died, but I will deal with them later.
+
+I stopped MAD and re-imported my prior spawn data.  I fired up an init on top of my existing data and let it run 4hrs to pickup most of the spots - admittedly I got impatient and it made sense at 2am.  I figured I would find more spawn spots as workers did their normal things and I did.
+
+MAD was stopped again and put into config mode.  All limits on workers were removed for the walker.  Init mode for the areas was removed.  Started up MAD in find tth mode with spawn_coords_known set to false.  So I ended up with 39 workers on 33 areas looking for tth.  This method works as the top areas in the walker fill up as workers hookup to MAD and when an area is filled up, workers spill over to lower ones until it finds somewhere it can do work.  As tth was found, I re-calculated the route for the area (99+% shorter routes, but some did get longer as more spots were found) which causes workers to spill down the list as the routes higher up get shorter or go to zero length.  Rinse and repeat until no more tth to be found.  When you have workers that have higher than expected times for last data start appearing, there is no work for them to do, so put them back to work in their normal areas.
 
 # Scan modes
 
