@@ -63,6 +63,14 @@ Pictures:
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Fans/beavis01.jpg
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Fans/beavis02.jpg
 
+# Powering fans
+
+There are several options for powering fans.  A full on power supply will depend on the size of your setup, just might not make sense for a small setup.  5v fans do exist and some regular 12v fans can run at 5v.  The following are some products (for illustrative purposes):
+
+* [usb to fan connector w/ 12v converter](https://www.amazon.com/CRJ-Voltage-Step-Up-Sleeved-Adapter/dp/B081K8LBH3)
+* [usb to fan connector](https://www.amazon.com/3-Pin-Sleeved-Adapter-Connector-USB-3Pin/dp/B07JW73KVR/)
+* [5v 120mm fan](https://www.amazon.com/ELUTENG-Computer-Receiver-Compatible-Playstation/dp/B06Y5WWBHH/)
+
 # Test results
 
 I wanted to see what effect cooling had on an ATV.  This was conducted on a x96mini with a single speed 40mm fan forcing air in.  Account was leveling in Paris.  Ambient temperature of 20°C (68°F).  It started with fan on.  Fan was turned off and let temperature rise to a plateau.  Then fan was turned on and run until the temperature stabilized.
