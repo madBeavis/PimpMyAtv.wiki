@@ -111,6 +111,8 @@ MAD was stopped again and put into config mode.  All limits on workers were remo
 
 Workers were allowed to run their normal routes for a week.  I then cleaned up the dead spawnpoints using MAD.  Some had less than a percent, with some around 5%.
 
+After several days, I began finding tth for the spots that reappeared.  It looks like there was 1000 spots on routes for spawnspots that needed tth.
+
 # Scan modes
 
 There are two modes for doing mon_mitm scanning.  Both involve having the area setting of "coords_spawns_known" set to true and "init" to false.  The following is a rudimentary explanation for beginners.
