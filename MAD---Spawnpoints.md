@@ -83,7 +83,7 @@ Assuming there had been sufficient passes made for initialization, I killed MAD 
 
 From here, the principles are outlined as above for narrowing down end times.  Once the first area full enough of workers or completed, the workers just spill over and start working on the next in line.  Just keep re-calcing routes when end times are found until you are done.  If you notice that devices have long times since getting data, they probably don't have work to do in this worker as there is no spots to be assigned - move them back to their normal duty/areas.
 
-When it is almost bedtime or going to be away from tth baby sitting duty, consider spreading out your workers.  It is inefficient for them to bounce between a couple points looking for tth that they will find the tth in a few hours.  Consider spreading them out on remaining areas so that they have a better chance to find tth on more points while you sleep.  Return them the normal no worker limits when you can devote more attention to them.
+When it is almost bedtime or going to be away from tth baby sitting duty, consider spreading out your workers.  It is inefficient for them to bounce between a couple points looking for tth that they will find the tth in a few hours, i.e. you end up wasting worker time.  Consider spreading them out on remaining areas so that they have a better chance to find tth on more points while you sleep - say route has 40 points, give it 5 workers.  Return them the normal no worker limits when you can devote more attention to them.
 
 # Directing workers
 
