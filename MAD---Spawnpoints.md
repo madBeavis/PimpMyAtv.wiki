@@ -29,7 +29,7 @@ MADmin map does not auto refresh spawnpoints, so if you want to see updates, you
 
 # Geofence
 
-Do your initialization on an area bigger than you want to end up with scanning.  If you go exact, you will miss areas around some of the edges.  It is just the way it is, as MAD seems to create a initialization route that bounds all the scan area circles, not provide the most coverage of an fence.
+Do your initialization on an area bigger than you want to end up with scanning.  If you go exact, you will miss areas around some of the edges.  It is just the way it is, as MAD seems to create a initialization route that bounds all the scan area circles, not provide the most coverage of the area inside fence.
 
 # Initialization Theory
 
@@ -82,6 +82,8 @@ Assuming there had been sufficient passes made for initialization, I killed MAD 
 1. Area 5, no worker limit, coords 00:00-23:59
 
 From here, the principles are outlined as above for narrowing down end times.  Once the first area full enough of workers or completed, the workers just spill over and start working on the next in line.  Just keep re-calcing routes when end times are found until you are done.  If you notice that devices have long times since getting data, they probably don't have work to do in this worker as there is no spots to be assigned - move them back to their normal duty/areas.
+
+Once workers have gotten to their areas, examine their route length.  If they have long route lengths, this could negatively impact their efficiency finding tth.  Think of the situation where one has a route length of 12 and the other 4.  The one with for will have a better chance of being there for tth when it has a shorter route, the idea would to be to hope that the round trip time is less than 90 seconds, making it hard to miss tth at any spot.  If it has a long router route, say 3 minutes, in theory it could conceivably not be there for any tth.  The way to manage this is to have smaller areas, sure it takes more work on your end but a few minutes of setup is better than hours of watching workers not find tth.
 
 When it is almost bedtime or going to be away from tth baby sitting duty, consider spreading out your workers.  It is inefficient for them to bounce between a couple points looking for tth that they will find the tth in a few hours, i.e. you end up wasting worker time.  Consider spreading them out on remaining areas so that they have a better chance to find tth on more points while you sleep - say route has 40 points, give it 5 workers.  Return them the normal no worker limits when you can devote more attention to them.
 
