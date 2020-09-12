@@ -24,6 +24,8 @@ I run my devices through a router that hooks up to a VPN for all the data that g
 
 # Geofences
 
+MAD now has a fence editor in it.  Right click at icon on upper right of map to start making one.  The remainder of the geofence section is maintained for historical purposes.
+
 Geofences define an area, with the corner points being setup by you.  I prefer to create and edit geofences by using the tools at [geo.jasparke.net](http://geo.jasparke.net/) site.  Some may vociferously bemoan the startup centering of it over the Vancouver area of Canada, but it's benefits far out way that insignificant detraction.  With the site you can import, create, edit and save geofences setups.
 
 1. Navigate the map to your area of interest
