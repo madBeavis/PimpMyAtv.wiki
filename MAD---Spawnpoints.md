@@ -135,3 +135,18 @@ There is no definitive answer on how many spawnpoints a worker will be able to c
 There are a few ways to see if you are covering an area sufficiently.  I usually aim for 35-40 points in a route on the status page.  If you are not getting alerts with good times, say 25+ minutes (for 30 minute spawnpoints), you might look at changes.  When MAD skips a scan in PrioQ, it will kick up an alert in yellow in the session log.
 
 Solutions?  Throw more workers at the area, which is what I have done for one of my parks and downtown (this also adds redundancy if one goes down).  You can also change your fences.  My town's streets are setup on grids and I usually keep my fences aligned to major streets and I am lazy.  If a few spawns are missed in areas known for lesser quality of monsters, I don't care enough.  Focus on what the areas that are quality.
+
+# FAQ
+
+The following are random scanning things that come up for newer users but don't fit cleanly in other areas.
+
+1. Routecalc takes too long
+   * Install ortools
+   * Consider a smaller area
+1. I am ready for production scanning, have all green and blue spawn points, but my route has zero length
+   * You left coords_spawns_known as false from when you were finding tth values.  So set coords_spawns_known to true, apply settings and recalc route.  Refresh map to show the new route.
+1. My workers aren't going where they should be even when I have applied settings
+   * Do you setting changes and apply
+   * Shutdown MAD
+   * Empty table trs_status
+   * Restart MAD
