@@ -13,7 +13,7 @@ tx9s:
 x96 mini:
 * Two x96 mini designs by G3neral - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/680120433131126828) / [Wiki](https://github.com/madBeavis/PimpMyAtv/tree/master/Files)
   * relay add-on - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/733628078864990278)
-* 6x x96 mini side stand by DexterKo - [Discord pics](https://discordapp.com/channels/465247740553592832/590787129458688000/759500009724313650)[Discord stl](https://discordapp.com/channels/465247740553592832/590787129458688000/759502798768963594)
+* 6x x96 mini side stand by DexterKo - [Discord pics](https://discordapp.com/channels/465247740553592832/590787129458688000/759500009724313650) - [Discord stl](https://discordapp.com/channels/465247740553592832/590787129458688000/759502798768963594)
   * [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/DexterKo%20--%20AshMap_Toolkit_v24_x96mini_6x-sidestand.stl)
 
 a95x f1:
