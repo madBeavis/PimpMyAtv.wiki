@@ -6,6 +6,9 @@ The following is what has been posted regarding models that have been shared:
 
 * Two x96 mini designs by G3neral - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/680120433131126828) / [Wiki](https://github.com/madBeavis/PimpMyAtv/tree/master/Files)
   * relay add-on - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/733628078864990278)
+* Two tx9s related designs by tobaem - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/759483567947907111)
+  * [5x tx9s holder](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/tobaem%20--%20halerung_tx9s_x5.stl)
+  * [2x tx9s holder](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/tobaem%20--%20halerung_tx9s_x2.stl)
 * 8x tx9s holder by RagingRectangle - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/734530440781889548) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/RagingRectangle%20--%20Tx9s_8_Boards_Vertical_Cabling.stl)
 * 16x a95xf1 by rjgeyer (build information & stl) - [Github](https://github.com/rgeyer/MapADroid/)
 * 25x a95xf1 holder by HydroBooster - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/662291866636779551) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/ATV_A95X_F1_25.STL)
