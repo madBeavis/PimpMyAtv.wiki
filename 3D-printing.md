@@ -13,11 +13,13 @@ tx9s:
 x96 mini:
 * Two x96 mini designs by G3neral - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/680120433131126828) / [Wiki](https://github.com/madBeavis/PimpMyAtv/tree/master/Files)
   * relay add-on - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/733628078864990278)
+* 6x x96 mini side stand by DexterKo - [Discord pics](https://discordapp.com/channels/465247740553592832/590787129458688000/759500009724313650)[Discord stl](https://discordapp.com/channels/465247740553592832/590787129458688000/759502798768963594)
+  * [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/DexterKo%20--%20AshMap_Toolkit_v24_x96mini_6x-sidestand.stl)
 
 a95x f1:
 * 16x a95xf1 by rjgeyer (build information & stl) - [Github](https://github.com/rgeyer/MapADroid/)
 * 25x a95xf1 holder by HydroBooster - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/662291866636779551) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/ATV_A95X_F1_25.STL)
-* 12x a95xf1 holder by Harambe1387 - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/700891251935019058) / [Wiki ](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/ATV_A95X_F1_25.STL)
+* 12x a95xf1 holder by Harambe1387 - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/700891251935019058) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/ATV_A95X_F1_25.STL)
 * 8x a95xf1 holder by ColdShadow - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/701093776873095200) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/A95x_F1-stand_8_boards_v2%20--%20ColdShadow.stl)
 
 Miscellaneous:
