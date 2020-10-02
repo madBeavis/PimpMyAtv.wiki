@@ -20,10 +20,14 @@ There are various options, but just a few for getting going:
 3. `--window-title atv056` sets the window title so you can know which ATV you are using
 4. `--render-driver=opengl` sets the render driver to opengl, seems more stable on my windows laptop, default on mint
 
+An example commands is as follows: `scrcpy -b4M -m1024 --window-title atv003  --render-driver=opengl`
+
 # Batch file
 
 The link to one of my batch files is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Windows/scrcpy_startup.bat).  A more basic bash file is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Linux/scrcpy_startup.sh).
 
 # Problems
 
-ATVs aren't exactly highend devices, particularly the s905w based ones.  You will have disconnects.  If things get particularly wonky, don't be afraid to do the command `adb kill-server` to restart adb on your computer.
+ATVs aren't exactly highend devices, particularly the s905w based ones.  You will have disconnects.  A device may struggle with scrcpy after flashing, but should clear up in time.
+
+If things get particularly wonky, don't be afraid to do the command `adb kill-server` to restart adb on your computer.
