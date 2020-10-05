@@ -23,6 +23,7 @@ a95x f1:
 * 8x a95xf1 holder by ColdShadow - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/701093776873095200) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/A95x_F1-stand_8_boards_v2%20--%20ColdShadow.stl)
 
 Miscellaneous:
+* IOT Applicance Shelving desings - [Website](https://www.thingiverse.com/thing:4602320)
 * Power cable protection for the Meanwell Power Supply LRS-350 by ColdShadow - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/701093776873095200) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/Meanwell_PSU.stl)
 * Fan mounts by Harambe1387
   * Single - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/704655839042076743) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/120mm_Fan_Mount-Single%20--%20Harambe1387.stl)
