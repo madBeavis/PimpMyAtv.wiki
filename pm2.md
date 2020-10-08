@@ -83,3 +83,5 @@ The following are commands I used to add various programs I run under the manage
    1. restart delay makes it run once very 360000ms, so it runs once an hour
 1. RocketMAD
 `pm2 start runserver.py --name="rm" --interpreter="python3"`
+1. Poracle
+`pm2 start src/app.js --name poracle`
