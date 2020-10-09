@@ -9,7 +9,7 @@ tx9s:
   * [5x tx9s holder](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/tobaem%20--%20halerung_tx9s_x5.stl)
   * [2x tx9s holder](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/tobaem%20--%20halerung_tx9s_x2.stl)
 * 8x tx9s holder by RagingRectangle - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/734530440781889548) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/RagingRectangle%20--%20Tx9s_8_Boards_Vertical_Cabling.stl)
-* 6x tx9s by Ƥ𝐎ᎶόＬĮⒷℝᗴ (based off of G3neral's x96 mini design)[Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/764200814100348928)
+* 6x tx9s by Ƥ𝐎ᎶόＬĮⒷℝᗴ (based off of G3neral's x96 mini design) - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/764200814100348928)
   * [Part 1](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/%C6%A4%F0%9D%90%8E%E1%8E%B6%CF%8C%EF%BC%AC%C4%AE%E2%92%B7%E2%84%9D%E1%97%B4%20tx9s%20--%20Body.stl)
   * [Part 2](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/%C6%A4%F0%9D%90%8E%E1%8E%B6%CF%8C%EF%BC%AC%C4%AE%E2%92%B7%E2%84%9D%E1%97%B4%20tx9s%20--%20Deckel.stl)
   * [Part 3](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/%C6%A4%F0%9D%90%8E%E1%8E%B6%CF%8C%EF%BC%AC%C4%AE%E2%92%B7%E2%84%9D%E1%97%B4%20tx9s%20--%20Gitter.stl)
