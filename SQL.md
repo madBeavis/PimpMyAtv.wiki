@@ -6,13 +6,13 @@ This write up is not about specifics, but will point you in the right direction 
 
 You should know which database server that you use to run MAD on, i.e. MySql or MariaDB.  Your google searches will have to be adjusted accordingly.  I will assume you have a running database.  I will refer to MySql throughout the remainder of the document.
 
-# My setup
+# Setups
 
-I run MAD locally on a laptop running Mint as an operating system and replicate data up to a VPS.  Most running MAD utilize a VPS for scanning.  I don't worry about security on my laptop, I have big dogs and toys that go boom, so my scanning laptop is very safe.
+I use MAD locally on a laptop running Mint as an operating system and replicate data up to a VPS.  Most running MAD utilize a VPS for scanning.  I don't worry about security on my laptop, I have big dogs and toys that go boom, so my scanning laptop is probably the safest one in existence.
 
-For your database, you will want to have it setup on a SSD whether it be on a VPS or locally.
+For your database, you will want to have it setup on a SSD whether it be on a VPS or locally.  The classic sign of a slow database is seeing "MITM workers falling behind" in the MAD session log.
 
-Replication is an advanced topic that took me many months to setup in a reliable manner.  Most likely due to me learning along the way.  It is not something you want to do unless you can't avoid it.  I do it only because I have crappy internet that won't allow a VPS based MAD setup.
+Replication is an advanced topic that took me many months to get running in a reliable manner.  There were many issues to address combined with me learning along the way.  It is not something you want to do unless you can't avoid it.  I do it only because I have crappy internet that won't allow a VPS based MAD setup.
 
 # Programs
 
@@ -20,7 +20,7 @@ I mainly use a windows 10 laptop to manage my MAD laptop.  I connect to the db o
 
 Since I do some management on my MAD laptop, researched free options but settled on running HeidiSQL utilizing wine.  Depending on your distro, wine may come with it.  I didn't have much luck with old wine that came with my distro, so I had to upgrade to latest.  Due to the variances in distros, you will have to google "install latest wine ubuntu 20.04" (substitue your distro name accordingly).
 
-For fancier queries utilizing joins, I use Microsoft Access as I already own it.  I setup some odbc connections, link the tables and start designing queries (that will likely end up as views in the db).  There are other paid options such as NaviCat (I use the sqlite version and it is nice).  If you don't own anything suitable, you can investigate openoffice or equiavalent.
+For fancier queries utilizing joins, I have to use another program besides HeidiSQL as it doesn't do visual design for queries.  I use Microsoft Access as I already own it.  I setup some odbc connections, link the tables and start designing queries (that will likely end up as views in the db).  There are other paid options such as NaviCat (I use the sqlite version and it is nice).  If you don't own anything suitable, you can investigate openoffice or equiavalent.
 
 # Security
 
@@ -34,7 +34,9 @@ Take your time reading how to harden your setup, you never know who will try to 
 
 # Using HeidiSQL examples
 
-Being a gui, things are simpler than command line.  Say you want to clear quests for a rescan after an event starts.  Navigate to the trs_quest table, right click on it and choose "Empty Table(s)" to delete all the records in it.
+Being a gui, things are simpler than command line.  Do take into consideration that HeidiSQL will allow you to do some stupid things that will cause harm to your database, such as dropping tables, compared to typing them by hand in the MySQL console.  Look at what you do and click prior to doing it.
+
+Say you want to clear quests for a rescan after an event starts.  Navigate to the trs_quest table, right click on it and choose "Empty Table(s)" to delete all the records in it.
 
 You will still have to write some sql for MAD tasks, but things are simpler.  Say you want to clean up your pokemon table and delete all pokemon older than a day.  For those new to sql, I would recommend using a select query first to inspect the data and then deleting from the grid even though it will be slower than a straight delete query.  It makes sense to build up to delete queries, with select first you can view the data and make sure the data is indeed what you want to delete prior to committing to the deleting of data.
 
@@ -46,4 +48,4 @@ Always backup your database, you don't want to lose all your hard work.  Monster
 
 # Optimizing your database
 
-I won't go into much detail here, but after large deletes or if queries have slowed down due to index issues, you should optimize your database.  Google "optimize mysql database mysqlcheck" to find examples on how to accomplish it.
+I can't cover all the issues of how it happens (google!), but after large deletes or if queries and/or inserts have slowed down (for instance due to indexes), you should optimize your database.  Google "optimize mysql database mysqlcheck" to find examples on how to accomplish it.  You can also use HeidiSQL to do it, from the menu "Tools -> Maintenance".  Either way, shutdown your MAD instance while you do it.
