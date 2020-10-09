@@ -1,5 +1,7 @@
 # Foreward
 
+WORK-IN-PROGRESS
+
 Interacting with the command line MySql (or MariaDB) database through the command line is not for everyone.  Some experienced folks may like it, but it is definitely not ideal for newcomers or the lazy folks like me.
 
 This write up is not about specifics, but will point you in the right direction via some googling to get things running efficiently for you.
