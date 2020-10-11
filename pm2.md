@@ -58,7 +58,7 @@ The following are tips/tricks/commands that I use often:
 1. `pm2 delete processname`
    1. delete the process
 1. `pm2 monit`
-   1. monitor pm2 describes
+   1. monitor pm2 processes
 
 # Various programs associated with MAD
 
