@@ -15,6 +15,8 @@ Never forget the axiom of "happy spouse, happy life".  Many tolerate our various
 
 Before you purchase parts for you use, verify that they do fit or will work.  If something is a generic link, for instance the POE adapters, verify what you are buying fits your ATV.  A concerted effort has been made, but there is a wide variety of information.  We thought we knew all ATV barrel connectors used 5v, but were wrong as a majority of them have a 12v power brick.  You are the last line of defense before you press order on your cart.
 
+Most item links are for Amazon USA, no slight is intended for those in other countries.  You will need to do some googling and such to find links for your country and shipping time tolerance.  I live in the USA, so it is the place where I buy 99% of my ATV parts - the prices are normally good, descriptions are not broken english, the shipping times are fast with Prime and returns are simple.
+
 ***
 
 # Safety
