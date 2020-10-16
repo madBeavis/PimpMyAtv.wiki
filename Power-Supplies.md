@@ -16,6 +16,7 @@ The tannix tx9s has apparently come with 5v and 12v power bricks.
   * Several accomplished users have reported being able to run tx9s provided with 12v brick via barrel on 5v as it appears that there is internal voltage stepdown from 12v to 5 (note to those inclined, could run a few leveling tests, frequency checks and/or temperature checks)
 * 5v
   * tx9s s912 2/8, verified by AcoVanConis
+* View on [Discord](https://discord.com/channels/465247740553592832/590787129458688000/766457670273073153)
 
 ***
 There are some options for powering ATVs, depending on your build.  Some standalone voltage specific PSUs are linked below, with 5v and 12v being options.  Depending on your situation, you could consider a standard computer PSU - for the 5v folks, pay close attention to the specifications on that rail.
