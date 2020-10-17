@@ -79,7 +79,7 @@ The following are commands I used to add various programs I run under the manage
 1. A leveling instance of MAD
 `pm2 start start.py --name="level" --interpreter="python3"`
 1. Stopwatcher
-`pm2 start stop_watcher.py --interpreter="python3" --restart-delay=3600000 --name "stopwatcher"`
+`pm2 start stop_watcher.py --interpreter="python3" --cron="0 */1 * * *" --name "stopwatcher"`
    1. restart delay makes it run once very 3600000ms, so it runs once an hour
 1. RocketMAD
 `pm2 start runserver.py --name="rm" --interpreter="python3"`
