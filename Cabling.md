@@ -12,7 +12,7 @@ For powering an ATV, the one option is a USB A-A cable.  No need to worry about 
 
 * [USB A-A Cable](https://www.amazon.com/Besgoods-2-Pack-Braided-Transfer-Player/dp/B07FCWS5QC)
 
-The second and likely cheaper option is using a USB A to barrel connector.  The ones I have purchased are on the order of $1.25 each.  This cable also works well on the x96mini when using ethernet, as it will lead to a cleaner install since ethernet and power are adjacent to each other.  Your connectors for your specific device may be different than the following, so please verify for yourself.  I have had one report of a bad barrel cable, so it could be prudent to check them for shorts utilizing a multi-meter.
+The second and likely cheaper option is using a USB A to barrel connector.  The ones I have purchased are on the order of $1.25 each.  This cable also works well on the x96mini when using ethernet, as it will lead to a cleaner install since ethernet and power are adjacent to each other.  Your connectors for your specific device may be different than the following, so please verify for yourself.  I have had one report of a bad barrel cable, so it could be prudent to check them for shorts utilizing a multi-meter (see section below on how to do it).
 
 * [x96 mini - 5.5mm x 2.1mm](https://www.amazon.com/gp/product/B073SNC45F/)
 * [a95x f1 - 4mm x 1.7mm](https://www.amazon.com/dp/B07PN2B861)
@@ -31,10 +31,11 @@ One thing to consider when entering the realm of doing custom wires is to consid
 
 # So you procured some pigtails...
 
-If you like your ATVs, I would take a few moments to verify the cables are good.  This goes for cut off stock cables or pigtails you bought.
+If you like your ATVs, I would take a few moments to verify the likely cheap cables you purchased are in working order.  This goes for cut off stock cables or pigtails you bought.
 
 Get a multi-meter, don't need a $400 fluke.  I use a $30 klein from amazon.
 
-Set the multi-meter to dc voltage mode.  Plug the stock brick into the outlet without hooking to ATV.  Take the positive lead from the meter, put on inside of barrel.  Take the negative lead from the meter, touch the outside of the barrel.  The meter should read +5v or +12v depending on the brick.  If it negative, something is awry.
+This step is probably not necessary, but just makes sure that nothing funky is up with stock power brick, causing negative to be on the inside of the barrel. 
+ Set the multi-meter to dc voltage mode.  Plug the stock brick into the outlet without hooking to ATV.  Take the positive lead from the meter, put on inside of barrel.  Take the negative lead from the meter, touch the outside of the barrel.  The meter should read +5v or +12v depending on the brick.  If it negative, something is awry.
 
-Next step is to figure out the polarity of the wiring, whether you bought a pigtail or recycling stock wires.  Your cables may have some + marks or something similar indicating positive, but I would still verify things.  Separate and cut a 1/4" of insulation to expose the wires.  Put your multi-meter into continuity mode and test that it beeps by touching the negative and positive lead together.  Verify that the cable isn't shorted by touching the negative lead to one wire and positive lead to the other - if it beeps you have a problem and don't use the cable.  Take the a lead from meter and touch the outside of barrel.  Touch the bare wires, the one that beeps is negative.  Put the lead from the meter inside the barrel and touch the other wire - if it beeps, you found the negative.
+Next step is to figure out the polarity of the wiring, whether you bought a pigtail or recycling stock wires.  Your cables may have some + marks, one of them has a ridge or something similar indicating positive, but I would still verify things.  Separate and cut a 1/4" of insulation to expose the wires.  Put your multi-meter into continuity mode and test that it beeps by touching the negative and positive lead together.  Verify that the cable isn't shorted by touching the negative lead to one wire and positive lead to the other - if it beeps you have a problem and don't use the cable.  Take the a lead from meter and touch the outside of barrel.  Touch the bare wires, the one that beeps is negative.  Put the lead from the meter inside the barrel and touch the other wire - if it beeps, you found the positive.
