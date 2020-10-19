@@ -1,6 +1,6 @@
 # Overview
 
-Heat is detrimental to the performance of ATVs.  A rough number for throttling is ~80°C.  You can make use of the job function in MAD to determine temperature of your ATV, get the file [here](https://github.com/Map-A-Droid/MAD_Personal_Commands/blob/master/madatv_get_device_infos.json).
+Heat is detrimental to the performance of ATVs.  On the ATV Experience roms, a rough number for throttling is ~80°C.  You can make use of the job function in MAD to determine temperature of your ATV, get the file [here](https://github.com/Map-A-Droid/MAD_Personal_Commands/blob/master/madatv_get_device_infos.json).
 
 # Passive Cooling
 
@@ -18,6 +18,10 @@ The next easiest method would be to blow air across your ATV.  Probably cheap as
 Heatsinks can be utilized for ATV like the x96.  Some like the f1 and tx9s come with them.  Start the hunt on eBay or Amazon, many are made for the Raspberry Pi.  It should go without saying that air flow should be provided.
 
 I ended up thermal glueing heatsinks onto my x96 ATVs.  Some heatsinks come with thermal tape, it didn't seem to stick well.  I haven't tested it, but it is not hard to imagine a manufacturer specified application of thermal paste being superior at conducting heat compared to 1mm of thermal tape.
+
+If you are doing a build, consider orienting the heatsinks properly to coincide with airflow.  It may be worth just a few degrees, but do it once and do it right.  Just doesn't seem right to spend all this time and effort on a build to not maximize cooling potential.
+
+There are so many heatsinks available, just shop around until you find one that is reasonably priced, fits and will accomplish what you need.
 
 Product links
 * [Heatsink #1](https://www.amazon.com/gp/product/B01JB8MQ76/)
@@ -65,7 +69,9 @@ Pictures:
 
 # Powering fans
 
-There are several options for powering fans.  A full on power supply will depend on the size of your setup, just might not make sense for a small setup.  5v fans do exist and some regular 12v fans can run at 5v.  The following are some products (for illustrative purposes):
+There are several options for powering fans.  A full on power supply will depend on the size of your setup, just might not make sense for a small setup.  5v fans do exist and some regular 12v fans can run at 5v (look on fan spec page, see if it lists a rpm for 5v).
+
+The following are some products (for illustrative purposes):
 
 * [usb to fan connector w/ 12v converter](https://www.amazon.com/CRJ-Voltage-Step-Up-Sleeved-Adapter/dp/B081K8LBH3)
 * [usb to fan connector](https://www.amazon.com/3-Pin-Sleeved-Adapter-Connector-USB-3Pin/dp/B07JW73KVR/)
