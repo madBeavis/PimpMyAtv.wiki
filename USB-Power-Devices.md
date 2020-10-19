@@ -12,7 +12,7 @@ Devices that can run off USB power:
 2. a95x f1
 2. u2c s912
 
-Devices that have not been confirmed:
+Devices that have not had success being powered off USB-USB (USB-Barrel apparently works):
 1. tx9s
 
 ***
