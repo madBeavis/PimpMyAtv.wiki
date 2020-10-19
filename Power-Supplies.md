@@ -19,7 +19,9 @@ The tannix tx9s has apparently come with 5v and 12v power bricks.
 * 12v brick and 5v on the box! View on [Discord](https://discord.com/channels/465247740553592832/590787129458688000/766457670273073153)
 
 ***
-There are some options for powering ATVs, depending on your build.  Some standalone voltage specific PSUs are linked below, with 5v and 12v being options.  Depending on your situation, you could consider a standard computer PSU - for the 5v folks, pay close attention to the specifications on that rail.
+There are some options for powering ATVs, depending on your build.  Some standalone voltage specific PSUs are linked below, with 5v and 12v being options.
+
+Depending on your situation, you could consider a standard computer PSU.  For the 5v ATV folks, pay close attention to the specifications on the 5v rail.  It wouldn't make sense to commit to a 900w computer PSU to get all the 5v you need, when a basic 5v PSU at 200w can do your system - you will just be wasting energy after you bought an over priced item.
 ***
 
 Amazon links for some products for some products (for illustrative purposes only, do your homework before buying) are as follows:
