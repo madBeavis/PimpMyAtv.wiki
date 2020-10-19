@@ -1,8 +1,10 @@
 # 3D Models
 
-Using a 3D printer, you can make apparatuses for storing/holding your ATVs.  When you get to the stl files, right click on the "download" button and choose "save link as" to download the stl directly.
+Using a 3D printer, you can make apparatuses for storing/holding your ATVs.  When you get to the stl files on github, right click on the "download" button and choose "save link as" to download the stl directly.
 
-The following is what has been posted regarding models that have been shared:
+If you have a new design that you want added, tag me on the post in Discord near it or send me a message with link to post.  I will get them added.
+
+The following is what has been posted regarding models that have been shared on Discord:
 
 tx9s:
 * Two tx9s related designs by tobaem - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/759483567947907111)
