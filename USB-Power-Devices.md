@@ -5,9 +5,9 @@ Shop around and see what is available.  The brand and configurations may vary de
 ***
 # Devices
 
-Some devices have been succesfully powered by USB hubs, some have not.
+Some devices have been successfully powered by USB hubs, some have not.
 
-Devices that can run off USB power:
+Devices that can run off USB-USB power:
 1. x96 mini
 2. a95x f1
 2. u2c s912
