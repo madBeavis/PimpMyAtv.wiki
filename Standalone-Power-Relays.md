@@ -21,7 +21,7 @@ Do your homework prior to purchasing as these are entering the realm of advanced
   * Operates via a http interface over TCP/IP
 * [Manual](http://tinkersphere.com/documents/HLK-SW16-UART-ETH-P2P.pdf)
 * [Bash scripts](https://github.com/rambkk/HLK-SW16)
-* PurseChicken is using this item, below are some code related to it
+* PurseChicken is using this item and has been kind enough to share his work
   * [Repository](https://github.com/rambkk/HLK-SW16)
   * [RebootMadDevice](https://github.com/GhostTalker/RebootMadDevice) by GhostTalker
 
