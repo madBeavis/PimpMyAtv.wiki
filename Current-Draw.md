@@ -23,9 +23,9 @@ JabLuszko did a quick test on a tx9s utilizing a USB power meter in the [post](h
 
 ***
 
-Another thing to consider is startup current.  Some of these values were obtained once the device is running.  As with Expl0dingBanana's values, startup may be higher than power draw once the device is running.
+Another thing to consider is startup current.  As with Expl0dingBanana's values, startup may be higher than power draw once the device is running.
 
-When picking your power solutions, whether it be usb or power supply, leave yourself some headroom.  Don't buy a power supply with a 40a rating and put 40 ATVs on it.
+When picking your power solutions, whether it be usb or power supply, leave yourself some headroom.  Don't buy a power supply with a 40a rating, put 40 ATVs on it, power them all on at once and wonder why things don't work right.
 
 Assuming that these cheap chinese power bricks are not 100% efficiency, it is safe to say that the devices themselves pull less than 1amp.
 
