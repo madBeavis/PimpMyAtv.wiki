@@ -1,3 +1,5 @@
+As of now, consider using the tx9s.  It is currently available and cheaper than the x96.
+
 I like the x96 mini, others don't as it has gotten a bad name for itself due to flashing issues.  Multiple versions are floating around, some can be flashed and some can't - reference the data at the end of this page.  The a95x f1 does not seem to suffer this issue, so has become the preferred device for some.
 
 My first ATV purchased was a x96 mini.  I currently have 32 in my [build](https://github.com/madBeavis/PimpMyAtv/wiki/The-Build) with no bad ones.  I have 4 x95x f1 that I found on a great deal on Amazon, currently collecting dust but were used as backup devices that I utilized for scanning while doing the build.
