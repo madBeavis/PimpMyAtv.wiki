@@ -1,6 +1,6 @@
 # Flashing devices
 
-For flashing an ATV, you want a good quality short cable.  The following one has proven to work consistantly:
+For flashing an ATV, you want a good quality short cable.  The following one has proven to work consistantly (when longer ones of lesser quality haven't):
 
 * [USB A-A Cable - Short](https://www.amazon.com/gp/product/B00P0E3954/)
 
