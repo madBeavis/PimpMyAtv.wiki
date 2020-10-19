@@ -18,9 +18,9 @@ There are various options, but just a few for getting going:
 1. `-m1024` sets the max resolution.  I use '-m512' once i get them setup and interact minimally.
 2. `-b4m` sets the bit rate
 3. `--window-title atv056` sets the window title so you can know which ATV you are observing
-4. `--render-driver=opengl` sets the render driver to opengl, seems more stable on my windows laptop, default on mint
+4. `--render-driver=opengl` sets the render driver to opengl, seems more stable on my windows laptop, default on mint.  Try it with or without, go with what works better.
 
-An example commands is as follows: `scrcpy -b4M -m1024 --window-title atv003  --render-driver=opengl`
+A ull example commands is as follows: `scrcpy -b4M -m1024 --window-title atv056 --render-driver=opengl`
 
 # Batch file
 
