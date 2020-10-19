@@ -35,7 +35,7 @@ Here is a handy [calculator](https://www.calculator.net/voltage-drop-calculator.
 
 If you like your ATVs, I would take a few moments to verify the likely cheap cables you purchased are in working order.  This goes for cut off stock cables or pigtails you bought.
 
-Get a multi-meter, don't need a $400 fluke.  I use a $30 klein from amazon.
+Get a multi-meter, don't need a $400 fluke.  I use a $30 klein from amazon.  Don't know how to use one?  Head over to youtube.com and find some instructional videos.  Each one is different, so you may have to crack open the manual or guide that came with your multimeter.
 
 This step is probably not necessary, but just makes sure that nothing funky is up with stock power brick, causing negative to be on the inside of the barrel. 
  Set the multi-meter to dc voltage mode.  Plug the stock brick into the outlet without hooking to ATV.  Take the positive lead from the meter, put on inside of barrel.  Take the negative lead from the meter, touch the outside of the barrel.  The meter should read +5v or +12v depending on the brick.  If it negative, something is awry.
