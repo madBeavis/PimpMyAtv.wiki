@@ -15,7 +15,7 @@ Never forget the axiom of "happy spouse, happy life".  Many tolerate our various
 
 Before you purchase parts for you use, verify that they do fit or will work.  If something is a generic link, for instance the POE adapters, verify what you are buying fits your ATV.  A concerted effort has been made, but there is a wide variety of information.  We thought we knew all ATV barrel connectors used 5v, but were wrong as a majority of them have a 12v power brick.  You are the last line of defense before you press order on your cart.
 
-Most item links are for Amazon USA - no slight is intended for those in other countries.  You will need to do some googling and such to find links for your country and shipping time tolerance.  I live in the USA, so it is the place where I buy 99% of my ATV parts - the prices are normally good, descriptions are not broken english, the shipping times are fast with Prime and returns are simple.
+Most item links are for Amazon USA - no slight is intended for those in other countries.  You will need to do some googling and such to find links for your country and shipping time tolerance.  I live in the USA, so it is the place where I buy 99% of my ATV related parts - the prices are normally good, descriptions are not broken english, the shipping times are fast with Prime and returns are simple.
 
 ***
 
@@ -30,9 +30,9 @@ Your environment can also impact your setup.  Animals can do all sorts of silly 
 
 # Devices
 
-The information within covers the two most common ATVs used with MAD, the [x96 mini](https://github.com/madBeavis/PimpMyAtv/wiki/x96-mini),the a95x f1 and some s912 variants.  Some parts may interchange, some may not, please verify fitness for duty prior to purchasing parts.
+The information within covers the three most common ATVs used with MAD, the [x96 mini](https://github.com/madBeavis/PimpMyAtv/wiki/x96-mini),the a95x f1 and the s912 variant the Tx9s.  Some parts may interchange, some may not, please verify fitness for duty prior to purchasing parts.
 
-If you have other ATVs, the concepts within and selected parts may apply, but one should expect to do their own research when procuring parts on less common devices.  I can only buy so many devices, so if you have something esoteric and feel it would be worthwhile to have the information in an easily accessible format for others, shoot me a message on discord.
+If you have other ATVs, the concepts within and selected parts may apply, but one should expect to do their own research when procuring parts on less common devices.  I can only buy so many devices, so if you have something esoteric and feel it would be worthwhile to have the information in an easily accessible format for others, bring it up on the ATV channel on the MAD discord.
 
 ***
 
@@ -46,7 +46,7 @@ My first build with 32x x96 mini in a computer case can be found [here](https://
 
 # Powering devices
 
-An ATV comes with a 5v power brick (with the exception of tx9s being 12v) you put in the outlet and then hookup up to your device with a plug.  However, you are not limited to using the stock power option provided to you.  This may work for a few devices, but quickly becomes unwieldy when you increase your device count, big power strips could be unbecoming depending on your situation and goals.  The power ports on devices can be different, please measure/research before ordering.
+An ATV comes with a 5v power brick (with the exception of most tx9s being 12v) you put in the outlet and then hookup up to your device with a plug.  However, you are not limited to using the stock power option provided to you.  This may work for a few devices, but quickly becomes unwieldy when you increase your device count, big power strips could be unbecoming depending on your situation and goals.  The power ports on devices can be different, please measure/research before ordering.
 
 A quick test was run to determine amperage pull of A95fx1:
 
