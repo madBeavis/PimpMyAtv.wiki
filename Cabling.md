@@ -27,7 +27,9 @@ You always have the option of making use of the cable from the stock brick.  Cut
 
 # Voltage drop
 
-One thing to consider when entering the realm of doing custom wires is to consider voltage drop.  Here is a handy [calculator](https://www.calculator.net/voltage-drop-calculator.html) to determine values for voltage drop.
+One thing to consider when entering the realm of doing custom wires is to consider voltage drop.  Voltage drop is pretty simple.  The longer the cable, the more voltage drop.  More current through the cable, the more drop.
+
+Here is a handy [calculator](https://www.calculator.net/voltage-drop-calculator.html) to determine values for voltage drop.  A specific example for our setups is [here](https://www.calculator.net/voltage-drop-calculator.html?material=aluminum&wiresize=52.96&voltage=5&phase=dc&noofconductor=1&distance=3&distanceunit=feet&amperes=1&x=53&y=24).
 
 # So you procured some pigtails...
 
