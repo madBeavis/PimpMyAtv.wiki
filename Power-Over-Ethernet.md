@@ -1,4 +1,4 @@
-An esoteric method to power devices would be to use power over ethernet (POE), but this method would appear to cost prohibitive for the average relay/pi based setup.
+An esoteric method to power devices would be to use power over ethernet (POE), but this method would appear to cost prohibitive compared the average relay/pi based setup.
 
 You will need a POE switch and a POE splitter for each device.  Compared to standard switches, POE ones are expensive, but the math may change if you get a free used POE switch.  The upside to this method is that most of the cable run would be done with one cable and one could control the device from the switch interface.
 
