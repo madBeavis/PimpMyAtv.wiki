@@ -7,7 +7,7 @@ If you have a new design that you want added, tag me on the post in Discord near
 The following is what has been posted regarding models that have been shared on Discord:
 
 tx9s:
-* Two tx9s related designs by tobaem - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/759483567947907111)
+* tobaem - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/759483567947907111)
   * [5x tx9s holder](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/tobaem%20--%20halerung_tx9s_x5.stl)
   * [2x tx9s holder](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/tobaem%20--%20halerung_tx9s_x2.stl)
 * RagingRectangle
