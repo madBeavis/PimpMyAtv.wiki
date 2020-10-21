@@ -69,11 +69,13 @@ The following are commands I used to add various programs I run under the manage
 1. MAD
 `pm2 start start.py --name="mad" --interpreter="python3"`
 1. MAD using venv
-`pm2 start start.py --name="mad-venv" --interpreter="/path/to/your_venv/bin/python3"`
+`pm2 start start.py --name="mad-venv" --interpreter="/path/to/your_mad_venv/bin/python3"`
 1. Pokealarm
-`pm2 start start_pokealarm.py --name="pa" --interpreter="python"`
+   * Python2.7 `pm2 start start_pokealarm.py --name="pa" --interpreter="python"`
+   * Python3 `pm2 start start_pokealarm.py --name="pa" --interpreter="/path/to/your_pa_venv/bin/python3"`
 1. Pokealarm for PVP
-`pm2 start start_pokealarm.py --name="pa-pvp" --interpreter="python"`
+   * Python2.7 `pm2 start start_pokealarm.py --name="pa-pvp" --interpreter="python"`
+   * Python3 `pm2 start start_pokealarm.py --name="pa-pvp" --interpreter="/path/to/your_pa-pvp_venv/bin/python3"`
 1. RebootMadDevice
 `pm2 start CheckMadDevices.py --name="rmd" --interpreter="python3"`
 1. A leveling instance of MAD
