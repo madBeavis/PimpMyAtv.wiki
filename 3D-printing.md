@@ -11,6 +11,7 @@ tx9s:
   * [5x tx9s holder](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/tobaem%20--%20halerung_tx9s_x5.stl)
   * [2x tx9s holder](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/tobaem%20--%20halerung_tx9s_x2.stl)
 * RagingRectangle
+  * Stand for tx9s & a95x f1 [Thingiverse](https://www.thingiverse.com/thing:4629713)
   * 8x stand [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/734530440781889548) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/RagingRectangle%20--%20Tx9s_8_Boards_Vertical_Cabling.stl)
   * 10x stand [Discord](https://discord.com/channels/465247740553592832/465247740553592835/768256953540542505) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/RagingRectangle%20--%20Tx9s_10_Boards_Vertical_Cabling.stl)
 * 6x tx9s by Ƥ𝐎ᎶόＬĮⒷℝᗴ (based off of G3neral's x96 mini design) - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/764200814100348928)
@@ -25,6 +26,7 @@ x96 mini:
   * [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/DexterKo%20--%20AshMap_Toolkit_v24_x96mini_6x-sidestand.stl)
 
 a95x f1:
+* Stand for tx9s & a95x f1 by RagingRectangle [Thingiverse](https://www.thingiverse.com/thing:4629713)
 * 16x a95xf1 by rjgeyer (build information & stl) - [Github](https://github.com/rgeyer/MapADroid/)
 * 25x a95xf1 holder by HydroBooster - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/662291866636779551) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/ATV_A95X_F1_25.STL)
 * 12x a95xf1 holder by Harambe1387 - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/700891251935019058) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/ATV_A95X_F1_25.STL)
