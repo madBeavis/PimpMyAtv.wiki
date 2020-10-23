@@ -7,13 +7,14 @@ The following pictures are all from the MAD discord or provided by the user them
 [My ATV build](https://github.com/madBeavis/PimpMyAtv/wiki/The-Build) - I couldn't very well maintain these pages without showing some street credibility.
 
 ***
-ExXtReMe - x96mini rack case build
-* https://discordapp.com/channels/465247740553592832/590787129458688000/764446960097820682
-* [Build Outline](https://www.thingiverse.com/thing:4619878)
 
 LiquidArrogance aka "Private Particleboard"
 * [wiki wip build](https://github.com/LiquidArrogance/iwantmyatv/wiki/cabinet_fans)
 * [original setup](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/LiquidArrogance01.jpg)
+
+ExXtReMe - x96mini rack case build
+* https://discordapp.com/channels/465247740553592832/590787129458688000/764446960097820682
+* [Build Outline](https://www.thingiverse.com/thing:4619878)
 
 ColdShadow - Ikea rebuild
 * https://cdn.discordapp.com/attachments/694534361655279686/749988159533875250/IMG_20200831_144402.jpg
