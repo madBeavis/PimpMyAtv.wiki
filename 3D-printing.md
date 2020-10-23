@@ -2,9 +2,9 @@
 
 Using a 3D printer, you can make apparatuses for storing/holding your ATVs.  When you get to the stl files on github, right click on the "download" button and choose "save link as" to download the stl directly.
 
-If you have a new design that you want added, tag me on the post in Discord near it or send me a message with link to post.  I will get them added.
+If you have a new design that you want added, tag me on the post in Discord near it or send me a message with link to post.  I will get them added.  One alternative you can use is Thingiverse, which allows you more ability to document and store files, I just link to your page there.
 
-The following is what has been posted regarding models that have been shared on Discord:
+The following is what has been posted regarding models that have been shared on Discord or by direct message:
 
 tx9s:
 * tobaem - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/759483567947907111)
@@ -20,17 +20,24 @@ tx9s:
   * [Part 3](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/%C6%A4%F0%9D%90%8E%E1%8E%B6%CF%8C%EF%BC%AC%C4%AE%E2%92%B7%E2%84%9D%E1%97%B4%20tx9s%20--%20Gitter.stl)
 
 x96 mini:
-* Two x96 mini designs by G3neral - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/680120433131126828) / [Wiki](https://github.com/madBeavis/PimpMyAtv/tree/master/Files)
-  * relay add-on - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/733628078864990278)
-* 6x x96 mini side stand by DexterKo - [Discord pics](https://discordapp.com/channels/465247740553592832/590787129458688000/759500009724313650) / [Discord stl](https://discordapp.com/channels/465247740553592832/590787129458688000/759502798768963594)
+* G3neral
+  * Two x96 mini designs - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/680120433131126828) / [Wiki](https://github.com/madBeavis/PimpMyAtv/tree/master/Files)
+    * relay add-on - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/733628078864990278)
+* DexterKo
+  * 6x x96 mini side stand - [Discord pics](https://discordapp.com/channels/465247740553592832/590787129458688000/759500009724313650) / [Discord stl](https://discordapp.com/channels/465247740553592832/590787129458688000/759502798768963594)
   * [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/DexterKo%20--%20AshMap_Toolkit_v24_x96mini_6x-sidestand.stl)
 
 a95x f1:
-* Stand for tx9s & a95x f1 by RagingRectangle [Thingiverse](https://www.thingiverse.com/thing:4629713)
-* 16x a95xf1 by rjgeyer (build information & stl) - [Github](https://github.com/rgeyer/MapADroid/)
-* 25x a95xf1 holder by HydroBooster - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/662291866636779551) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/ATV_A95X_F1_25.STL)
-* 12x a95xf1 holder by Harambe1387 - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/700891251935019058) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/ATV_A95X_F1_25.STL)
-* 8x a95xf1 holder by ColdShadow - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/701093776873095200) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/A95x_F1-stand_8_boards_v2%20--%20ColdShadow.stl)
+* RagingRectangle
+  * Stand for tx9s & a95x f1 - [Thingiverse](https://www.thingiverse.com/thing:4629713)
+* rjgeyer
+  * 16x a95xf1 (build information & stl) - [Github](https://github.com/rgeyer/MapADroid/)
+* HydroBooster
+  * 25x a95xf1 holder - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/662291866636779551) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/ATV_A95X_F1_25.STL)
+* Harambe1387
+  * 12x a95xf1 holder - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/700891251935019058) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/ATV_A95X_F1_25.STL)
+* ColdShadow  
+  * 8x a95xf1 holder - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/701093776873095200) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/A95x_F1-stand_8_boards_v2%20--%20ColdShadow.stl)
 
 Miscellaneous:
 * IOT Applicance Shelving desings - [Website](https://www.thingiverse.com/thing:4602320)
