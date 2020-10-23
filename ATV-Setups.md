@@ -11,6 +11,10 @@ ExXtReMe - x96mini rack case build
 * https://discordapp.com/channels/465247740553592832/590787129458688000/764446960097820682
 * [Build Outline](https://www.thingiverse.com/thing:4619878)
 
+LiquidArrogance
+* [wiki wip build](https://github.com/LiquidArrogance/iwantmyatv/wiki/cabinet_fans)
+* [original setup](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/LiquidArrogance01.jpg)
+
 ColdShadow - Ikea rebuild
 * https://cdn.discordapp.com/attachments/694534361655279686/749988159533875250/IMG_20200831_144402.jpg
 
@@ -24,9 +28,6 @@ Expl0dingBanana - a variety of ATVs
 
 krzthehunter - self titled 'the setup would make most wives MAD' (various ATVs and phones making use of passive cooling via tiles floor)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/krzthehunter01.jpg
-
-LiquidArrogance
-* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/LiquidArrogance01.jpg
 
 Stuck7hrottle (stacked ATVs)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/Stuck7hrottle01.jpg
