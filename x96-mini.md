@@ -1,4 +1,4 @@
-As of now, consider using the tx9s.  It is currently available and cheaper than the x96.
+As of now, consider using the tx9s.  It is currently available and cheaper than the x96.  The only reason I could buying a x96 is the size of the board (being the smallest) or you go a great deal on one.
 
 I like the x96 mini, others don't as it has gotten a bad name for itself due to flashing issues.  Multiple versions are floating around, some can be flashed and some can't - reference the data at the end of this page.  The a95x f1 does not seem to suffer this issue, so has become the preferred device for some.
 
