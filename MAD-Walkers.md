@@ -4,7 +4,7 @@ Walkers are the orders you give a device on how to operate.  They can do many th
 
 Ever see the movie 50 First Dates?  As much as I hate to admit watching a chickflick, I liked it.  Walkers are best to be treated like someone with zero recall of what happened the day prior once they go to sleep.  If you haven't seen the movie, treat them like your stupidest cousin when setting out their day, keep the orders simple, in order of time, concise and explicit.
 
-There are probably other ways to accomplish what I have set forth here.  I like the KISS principle to get data obtained I want/need with the least amount of work on my end.  If you find yourself thinking about doing anything that violates the KISS principle for walkers, it is probably time to think about more devices or utilizing the MAD addon.  I don't use the addon as I use just 10 workers for quests, as I have ~600 quests with 47 mon scanners available and 6 strictly on another instance.
+There are probably other ways to accomplish what I have set forth here.  I like the KISS principle to get data obtained I want/need with the least amount of work on my end.  If you find yourself thinking about doing anything that violates the KISS principle for walkers, it is probably time to think about more devices or utilizing the MAD addon to increase the quests per hour a worker can accomplish.  I don't use the addon as I use just 10 workers for quests, as I have ~600 quests with 47 mon scanners available and 6 strictly on another instance.
 
 My thinking may evolve over time and I will keep things up to date.
 
@@ -19,6 +19,7 @@ There are a few things that trip up people repeatedly and generally should be av
 1. Basically, treat them like your retarded cousin.  Outsmarting him doesn't work if there isn't something to outsmart, so keep things simple.
 1. I don't repeat areas in walker areas.  I make up dummy ones that are exact copies for areas if you need to do such.
 1. Build in redundancy to questing, which is outlined further
+1. Stay aware of quest rewards.  Some will come up once in a while that get completed before MAD will clean on the usual spin 3 stops and cleanup quests.  I got bit by that in Oct 2020 and had to cleanup my workers manually, so I just left my quest areas on cleanup after every spin.  I lose efficiency, but I don't have to worry about troublesome quests.
 
 # An example walker scenario
 
