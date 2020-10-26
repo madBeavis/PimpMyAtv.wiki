@@ -2,16 +2,16 @@
 
 Walkers are the orders you give a device on how to operate.  They can do many things over the course of a day.  But they can be easily messed up, so I have written up a quick guide on how I setup my walkers that are involved in questing.  The remainder of devices on main instance are mon-mitm from 00:00-23:59 on coords using PrioQ.
 
-Ever see the movie 50 First Dates?  As much as I hate to admit watching a chickflick, I liked it.  Walkers are best to be treated like someone with zero recall of what happened the day prior once they go to sleep.  If you haven't seen the movie, treat them like your stupidest cousin when setting out their day, keep the orders simple, in order of time, concise and explicit.
+Ever see the movie 50 First Dates?  As much as I hate to admit watching a chickflick, I liked it.  Walkers are best to be treated like someone with zero recall of what happened the day prior once time crosses midnite.  If you haven't seen the movie, treat them like your stupidest cousin when setting out their day, keep the orders simple, in order of time while being concise and explicit.
 
-There are probably other ways to accomplish what I have set forth here.  I like the KISS principle to get data obtained I want/need with the least amount of work on my end.  If you find yourself thinking about doing anything that violates the KISS principle for walkers, it is probably time to think about more devices or utilizing the MAD addon to increase the quests per hour a worker can accomplish.  I don't use the addon as I use just 10 workers for quests, as I have ~600 quests with 47 mon scanners available and 6 strictly on another instance.
+There are probably other ways to accomplish what I have set forth here.  I like the KISS principle to get data obtained I want/need with the least amount of work on my end in the long run.  If you find yourself thinking about doing anything that violates the KISS principle for walkers, it is probably time to think about more devices or utilizing the MAD addon to increase the quests per hour a worker can accomplish.  I don't use the addon as I use just 10 workers for quests for my ~600 pokestops I scan.  I have 53 ATVs, so 47 mon scanners available to do quest work and 6 strictly on another instance.
 
 My thinking may evolve over time and I will keep things up to date.
 
 # Things to avoid
 
 There are a few things that trip up people repeatedly and generally should be avoided.  The following are some examples and general guidelines for how I choose to setup walkers:
-1. Do not cross midnite, such as have a period of 23:00-01:00.  This is one things that many people having issues with walkers insist on doing.  Just like chubby chasers, you have a friend that chooses to do it, even though it flies in the face of reason and common sense.  They only make good wingmen, don't be that guy.
+1. Do not cross midnite, such as have a period of 23:00-01:00.  This is one things that many people having issues with walkers insist on doing.  Just like chubby chasers.  You have a friend that chooses to do it, even though it flies in the face of reason and common sense.  They only make good wingmen, don't be that guy.
 1. A busy worker is a happy worker, make sure they always have something to do
 1. Start your walker's day at 00:00
 1. End you walker's day at 23:59
