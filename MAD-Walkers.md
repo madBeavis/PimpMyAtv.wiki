@@ -17,7 +17,7 @@ There are a few things that trip up people repeatedly and generally should be av
 1. End you walker's day at 23:59
 1. Avoid the explicit idle mode, historically sometimes it works, sometimes it doesn't.  Better to just have them do invasions or mons.
 1. Basically, treat them like your retarded cousin.  Outsmarting him doesn't work if there isn't something to outsmart, so keep things simple.
-1. I don't repeat areas in walker areas.  I make up dummy ones that are exact copies for areas if you need to do such.
+1. I don't repeat areas in same walker.  I make up dummy ones that are exact copies for areas if you need to do such.
 1. Build in redundancy to questing, which is outlined further
 1. Stay aware of quest rewards.  Some will come up once in a while that get completed before MAD will clean on the usual spin 3 stops and cleanup quests.  I got bit by that in Oct 2020 and had to cleanup my workers manually, so I just left my quest areas on cleanup after every spin.  I lose efficiency, but I don't have to worry about troublesome quests.
 
