@@ -14,7 +14,7 @@ You will have to experiment, but it will be likely on the order of many square m
 One thing to consider also is what raids you are interest in finding quickly so you can mobilize to it.  As long as there is only one T5 boss, as long as you get the egg you can get the rest of the data from just that.  If there is 2 T5 bosses and you are more interested in one, things become more critical, as you must pass the gym in a more often in order to get the proper raid in a timely manner.
 
 # Monsters
-This guide considers mon_mitm mostly, which should be doing the bulk of your iv work.  If you do iv_mitm, you will have to play them until you get the times from initial contact by mon_mitm worker that kicked an iv inspection to the iv_mitm list to when it is followed up by the iv_mitm worker getting ivs.
+This guide considers mon_mitm mostly, which should be doing the bulk of your iv work.  You get 3 species IV check per jump, they take 15sec a piece [discord](https://discord.com/channels/465247740553592832/467318193141317659/773351293858349057).  If you do iv_mitm for some nutty reason, you are on your own.
 
 If you are tempted or find yourself trying to do super clever things in workers such as multiple areas on periods to cover disparate areas, just buy more devices or stop reading further.
 
