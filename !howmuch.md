@@ -1,9 +1,17 @@
 WIP 2020-11-03
 
 # Foreward
-People often ask how much area a worker can cover for various modes.  Due to the many factors, there is no definitive answer, but you can help determine if you are good enough with a little knowledge.  For frame of reference, this guide will also assume you are not running the quest enhancer on pogodroid.  I will use freedom units instead of metric, as that is what I work in.  Basic grep commands are given, you can feel free to learn more to expand upon them further yourself, I am only pointing you in a good direction to get started.
+People often ask how much area a worker can cover for various modes.  Due to the many factors, there is no definitive answer, but you can help determine if you providing sufficient coverage with a little knowledge.  Do you want 100% coverage with mons that have greater than 29 minute alert times or are you fine with 20 minutes?  So much is up to your criteria, so you should define it prior to proceeding further or at least after the second read of this writeup.
+
+A few assumptions:
+* For frame of reference, this guide will also assume you are not running the quest enhancer on pogodroid.  I have not used it, so can't advise anything beyond do your research.
+* I will use freedom units instead of metric, as that is what I work in.
+* Basic grep commands are given, you can feel free to learn more to expand upon them further yourself, I am only pointing you in a good direction to get started.
 
 My town is situated on a grid.  It makes logical ways to start laying out fences, but may not be the best.  Since I scan the area I lived and played, I had boots on the ground to help influence choices.  I also have a river splitting areas of town, so areas got divided up by that geographic feature as only spoofers seem to have helicopters, the rest of us have to use streets and bridges.
+
+# Leveling
+
 
 # Pokestops
 For quests, assume 50-60 pokestops spun and subsequent quests obtained per hour per device as a starting point.  A dense downtown area will have more quests obtained per hour than a sparse suburban to rural area due to higher proportion of transit times and subsequent cooldowns.
