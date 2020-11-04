@@ -1,21 +1,27 @@
-WIP
+WIP 2020-11-03
 
 # Foreward
-People often ask how much area a worker can cover for various modes.  Due to the many factors, there is no definitive answer, but you can help determine if you are good enough with a little knowledge.  This guide will also assume you are not running the quest enhancer on pogodroid.  I will use freedom units instead of metric.  Basic grep commands are given, you can feel free to learn and expand upon them further yourself, I am only pointing you in a good direction to get started.
+People often ask how much area a worker can cover for various modes.  Due to the many factors, there is no definitive answer, but you can help determine if you are good enough with a little knowledge.  For frame of reference, this guide will also assume you are not running the quest enhancer on pogodroid.  I will use freedom units instead of metric, as that is what I work in.  Basic grep commands are given, you can feel free to learn more to expand upon them further yourself, I am only pointing you in a good direction to get started.
 
 # Pokestops
 For quests, assume 50-60 pokestops spun and subsequent quests obtained per hour per device.  A dense downtown area will have more quests obtained per hour than a sparse suburban to rural area due to higher proportion of transit times and subsequent cooldowns.
 
-Starting with the low end of 50 quests per hour.  So if you have 600 quests, you will need roughly 12 questing hours to complete.  Say you want quests to start at 2am and finish by 4 - that is 2hrs time.  You will need roughly 6 questers.
+Starting with the low end of 50 quests per hour.  So if you have 600 quests, you will need roughly 12 questing hours to complete.  Say you want quests to start at 2am and finish by 4 - that is 2hrs time.  You will need roughly 6 questers running during that period.  If they finish before that, you can lower the count.  If they take longer to finish that 2hrs, increase the count of workers.  As I had learned in the past, do be cognizant of what the questers are doing prior to questing, so you aren't wasting time burning up cooldowns instead of actively questing.
 
 # Raids / Invasions
 You will have to experiment, but it will be likely on the order of many square miles.  Your mon scanners will likely be getting the eggs, raids and invasions before your raid worker gets them.  So observe your discord alerts and if you like the times, leave the area the same size.  If it is too slow, shrink the area and/or remove outlier gym(s) that cause higher wait time for data.
 
+One thing to consider also is what raids you are interest in finding quickly so you can mobilize to it.  As long as there is only one T5 boss, as long as you get the egg you can get the rest of the data from just that.  If there is 2 T5 bosses and you are more interested in one, things become more critical, as you must pass the gym in a more often in order to get the proper raid in a timely manner.
+
 # Monsters
-This quide considers mon_mitm mostly.  This will do the bulk of your iv work.  If you do iv_mitm, you will have to play them until you get the times from initial contact by mon_mitm worker that kicked an iv inspection to the iv_mitm list to when it is followed up by the iv_mitm worker getting ivs.
+This guide considers mon_mitm mostly, which should be doing the bulk of your iv work.  If you do iv_mitm, you will have to play them until you get the times from initial contact by mon_mitm worker that kicked an iv inspection to the iv_mitm list to when it is followed up by the iv_mitm worker getting ivs.
+
+If you are tempted or find yourself trying to do super clever things in workers such as multiple areas on periods to cover disparate areas, just buy more devices or stop reading further.
 
 Mon areas that are not covered well can be changed by reducing area covered and/or adding more workers.  Also consider your shape when using PrioQ, as transit time for a half square mile area shaped like a square will be less than a half square mile area that is a long sliver.
 
-For lap mode of mons, I consider it the mode where one prioritizes quantity of mons over quality, i.e. less mons with higher remaining times for spawns you get with PrioQ.  Basically you want your route to be completed in less than 30min, as that is the shortest spawn time.  You can find it by issuing the following command (or some variation there of) in the MAD/logs directory: `grep "reached the first spot again" LogFileName`.
+For example, I run two workers on the park nearest my house as I want near perfect coverage.  It is rather monster dense and the area is 1/4 square mile.  I used to cover my downtown area (<1/8 square mile), which is pretty dense for spawns (for my area), with two workers.  I tested with one worker and found it only missed a few PrioQ points per hour and I only farm the area for stops, so don't give a damn if I cover it perfectly like my park.  Say a mon spawning was missed, it is likely to be picked up the next time near it as there is just that many spawns, although with a crap time until despawn.  So player on my discord with the nickname GrumpyCat (who works downtown), get less service but he doesn't even know it and I get to cover another area, so we both win.
 
-For PrioQ, you will have to watch discord alerts for times and the logs for the data.  If you alert times aren't near 30 or 60 minutes, consider the prior methods of area and worker modification.  Instead of watching the log files, you can issue the following command (or a variant there of) `grep "AreaNameToQuery.*skipped" LogFileName`.
+For lap mode of mons, I consider it the mode where one prioritizes quantity of mons over quality of spawn times, i.e. less mons with higher remaining times for spawns you get with PrioQ.  Basically you want your route to be completed in less than 30min, as that is the shortest spawn time.  You can find it by issuing the following command (or some variation there of) in the MAD/logs directory: `grep "reached the first spot again" LogFileName`.
+
+For PrioQ, you will have to watch discord alerts for times and the logs for the data.  As a starting point to work from, I usually aim for a route length of 40-50 in the MAD status page.  If you alert times aren't near 30 or 60 minutes (minus the delay_after_prio_event value), consider the prior methods of area and worker modification.  Instead of watching the log files, you can issue the following command (or a variant there of) `grep "AreaNameToQuery.*skipped" LogFileName`.
