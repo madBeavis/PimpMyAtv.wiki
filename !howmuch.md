@@ -11,7 +11,7 @@ A few assumptions:
 My town is situated on a grid.  It makes logical ways to start laying out fences, but may not be the best.  Since I scan the area I lived and played, I had boots on the ground to help influence choices.  I also have a river splitting areas of town, so areas got divided up by that geographic feature as only spoofers seem to have helicopters, the rest of us have to use streets and bridges.
 
 # Leveling
-
+The question with leveling is how much effort you are willing to put into it and get faster rewards.  If you aren't bothered by slower times (3 days or so), by all means use routefree.  Routed takes more effort to setup, but the results speak for themselves [here](https://github.com/madBeavis/PimpMyAtv/wiki/ATV-Leveling-Comparison).  I have made over 60 level 30 accts, that extra day to reach level 30 adds up over a quantity of accounts being generated.
 
 # Pokestops
 For quests, assume 50-60 pokestops spun and subsequent quests obtained per hour per device as a starting point.  A dense downtown area will have more quests obtained per hour than a sparse suburban to rural area due to higher proportion of transit times and subsequent cooldowns.
