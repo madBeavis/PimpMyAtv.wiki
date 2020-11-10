@@ -1,6 +1,6 @@
 The following pictures are of some setups of users, running the gamut from simple desktop to industrial grade, in no particular order.  Peruse through them to get some ideas.
 
-The following pictures are all from the MAD discord or provided by the user themselves.  If you would prefer your setup not included below, let me know via private message on MAD's discord and they will be removed promptly.  If you want your build pics included, get in contact.
+The following pictures are all from the MAD discord or provided by the user themselves.  If you would prefer your setup not included below, let me know via private message on MAD's discord and they will be removed promptly.  If you want your build pics included, get in contact - I don't have time or desire to scroll through Discord looking for pics and such.
 
 ***
 
