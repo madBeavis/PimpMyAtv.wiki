@@ -34,7 +34,7 @@ There appears to be minimal write-ups on the regarding stacking ATVs.  A basic a
 
 A few examples are given below, along with the [ATV Setups](https://github.com/madBeavis/PimpMyAtv/wiki/ATV-Setups).  Further investigation will require some basic googlefoo.  It will be left up to you as the end user to verify worthiness for your specific situation.
 
-Some like the x96 and f1 are easy to stack as they have mounting holes already drilled through the board.  The tx9s does not have holes as it clips in the case.  Isdor did make the leap and drilled holes in one of his to stack them [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/746450786967617559)[Pic1](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Atv/tx9s/12v/isdor-stacking-01.jpg)[Pic2](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Atv/tx9s/12v/isdor-stacking-02.jpg).
+Some like the x96 and f1 are easy to stack as they have mounting holes already drilled through the board.  The tx9s does not have holes as it clips in the case.  Isdor did make the leap and drilled holes in one of his to stack them [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/746450786967617559) - [Pic1](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Atv/tx9s/12v/isdor-stacking-01.jpg) - [Pic2](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Atv/tx9s/12v/isdor-stacking-02.jpg).
 
 A few examples for building your own are given below:
 * https://www.picocluster.com/blogs/picocluster-assembly-instructions/raspberry-pi-board-stack
