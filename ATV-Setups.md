@@ -17,6 +17,10 @@ ExaltedAngel
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/ExaltedAngle01.jpg
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/ExaltedAngle02.jpg
 
+Mette
+* [Discord](https://discord.com/channels/465247740553592832/590787129458688000/775821883861762048)
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/Mette01.jpg
+
 ExXtReMe - x96mini rack case build
 * https://discordapp.com/channels/465247740553592832/590787129458688000/764446960097820682
 * [Build Outline](https://www.thingiverse.com/thing:4619878)
