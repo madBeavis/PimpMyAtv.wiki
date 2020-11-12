@@ -136,6 +136,23 @@ There are a few ways to see if you are covering an area sufficiently.  I usually
 
 Solutions?  Throw more workers at the area, which is what I have done for one of my parks and downtown (this also adds redundancy if one goes down).  You can also change your fences.  My town's streets are setup on grids and I usually keep my fences aligned to major streets and I am lazy.  If a few spawns are missed in areas known for lesser quality of monsters, I don't care enough.  Focus on what the areas that are quality.
 
+# MAD settings
+
+As always, accept defaults until you have reached the points where you know the ramifications for your changes.  MAD settings for the area are for each stage of this process are as follows:
+* Initialization
+  * coords_spawns_known to false
+  * init to true
+  * init_mode_rounds to at least 10 - I use 20 for overnight work
+* Finding TTH
+  * coords_spawns_known to false
+  * init to false
+* Production scanning
+  * coords_spawns_known to true
+  * lap mode - good enough
+  * PrioQ
+    * starve_route to true
+    * delay_after_prio_event to 30 (seconds)
+
 # FAQ
 
 The following are random scanning things that come up for newer users but don't fit cleanly in other areas.
