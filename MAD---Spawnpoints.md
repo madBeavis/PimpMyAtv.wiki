@@ -8,6 +8,8 @@ MAD does max 2 iv checks per position.  Don't bother asking for more.  If you iv
 
 Is there points left out here?  Sure, the purpose of this is to not be a compendium of pokemon spawn information.  It is to get someone on the newer side of things up and running easily and properly.  The nuances related to and discussion of things can come later.  Don't over think and make things unnecessarily complicated when you are just learning.
 
+The expectation here is that this guide will be read through before trying to do things.  Specific settings for each stage are conveniently at the end.
+
 # General Information
 
 For normal day to day, i.e. outside of events, spawnpoints are fixed.  Monsters will spawn at the place and at the same time all day and night.  If you find a monster at the corner down the street spawning at 15 minutes after the hour and lasting for 30 minutes, it will repeat that process each hour.
@@ -29,21 +31,23 @@ MADmin map does not auto refresh spawnpoints, so if you want to see updates, you
 
 # Geofence
 
-Do your initialization on an area bigger than you want to end up with scanning.  If you go exact, you will miss areas around some of the edges.  It is just the way it is, as MAD seems to create a initialization route that bounds all the scan area circles, not provide the most coverage of the area inside fence.
+Do your initialization on an area bigger than you want to end up with scanning.  If you go exact, you will miss areas around some of the edges.  It is just the way it is, as MAD seems to create a initialization route that bounds all the scan area circles, not provide the most coverage of the area inside fence.  Make your fence, calculate the init route and look at the map to see if you need to expand the fence to catch the final intended monster scanning area fully initialized properly.
 
 # Initialization Theory
 
-Given that spawns last 30 and 60 minutes, a perfect initialization of an area would to have a worker at a spot at the top of the hour, 20 minutes of the hour and 40 minutes of the hour.  Since this is not possible, workable solutions need to be explored.
+Given that spawns last 30 and 60 minutes, a very solid initialization of an area would to have a worker at a spot at the top of the hour, 20 minutes of the hour and 40 minutes of the hour.  Since this is not possible, workable solutions need to be explored.
 
 A separate instance might be too extreme, but efficient initializing can be done on you main instance if done with care.  What can mess up your initialization?  Anything that reloads settings, whether it be another init finishing, re-calculating a route, pressing the "Apply Settings" button or restarting MAD.
 
-You begin with a geofence assigned to an area.  For smaller ones, say 1/4 square mile, I use one worker.  For larger ones, I use two workers to ensure good coverage.  If your init area seems oddly blank at the end, particularly if you know spawns should be there from real life visits, another worker may help because you have something going on that interrupts it before the worker reaches the end.
+You begin with a geofence assigned to an area.  For smaller ones, say 1/4 square mile, I use one worker.  For larger ones, I use two workers to ensure good coverage.  If your init area seems oddly blank at the end, particularly if you know spawns should be there from real life visits, another worker may help because you have something going on that interrupts it before the single worker reaches the end of the route.
 
 The idea is to have it make several passes over spot in hopes that it gets a good sampling of times in regards to the minutes of the hour.  Basically, you don't want to have any gaps in your visits to a initialization coordinate greater than 30 minutes.  I am lazy, so I usually set 20 rounds and let it run over night.  When I wake up, it is done or completed well enough, I move onto the next step.
 
 A half arsed initialization of one pass is just a waste of time and effort.  You came this far to set things up and start the work, might as well do it right or at least make a respectable attempt.
 
 There is no definitive answer to how many rounds you need.  It will likely take more than you want or like.  Different areas require different amounts, such as an area with clustered spawns may get by with less than an area with distributed spawns.  The former could work better as when you start the process to determine end times, the missed spawn points will be found as they are near ones MAD is already examining.  Well distributed spawns can't rely on nearby spawns that are known prior, so more rounds are necessary.
+
+ExaltedAngel came up with an initialization method that is worth mentioning, I will outline so that you can have another option for initialization.  One can get by with less devices in exchange for more monitoring and risk of something going awry - I prefer the shotgun approach with many devices, but this will work if setup right, things go well and it is monitored responsibly.  Setup 3 walkers for initialization of the area in question - have one start at top of the hour, the next at 20 minutes after the hour and the final one at 40 minutes after the hour.  Assuming all goes well, they start and stay staggered close enough to their planned travels through the area.  You will have to watch and babysit the workers to ensure that nothing interferes with the init on MAD's end or a device doesn't go wonky (like a reboot), resulting in a gap of more than 30 minutes between any of the passes for the workers over a routepoint.
 
 # Determining end times
 
