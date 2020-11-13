@@ -30,4 +30,4 @@ The link to one of my batch files is [here](https://github.com/madBeavis/PimpMyA
 
 ATVs aren't exactly highend devices, particularly the s905w based ones.  You will have disconnects and the display will stutter.  Don't be surprised scrcpy gets worse when pogo is in the foreground.  A device may struggle with scrcpy right after flashing, but should clear up in time.
 
-If things get particularly wonky, don't be afraid to do the command `adb kill-server` to restart the adb server on your computer.
+If things get particularly wonky, don't be afraid to do the command `adb kill-server` to restart the adb server on your computer.  Sometimes you will have to reboot a device to get scrcpy running properly.
