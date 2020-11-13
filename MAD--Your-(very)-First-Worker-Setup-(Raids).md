@@ -4,9 +4,9 @@ WORK-IN-PROGRESS
 
 Initial setup for how to get things running in MAD can be a bit overwhelming for those that are not experienced.  This quick write up is meant to be an easy to follow and implement way to get things running.  There are a multitude of options, but as this is designed to get you running fast and simple, nothing beyond the bare essential settings will be covered, so all options/settings will not be discussed.  It assumes that you have ports/address/origin setup properly on one device with sane startup times for pd & rgc greater than 120 seconds.
 
-The gentlemen writing MAD have substantial experience with scanners, so accept their defaults until you gain more experience.  The time to tinker is later, the goal here is to get you up and running without too much other than self inflicted shenanigans.
+The gentlemen writing MAD and determining default settings have substantial experience with scanners, so accept their defaults until you gain more experience.  The time to tinker is later, the goal here is to get you up and running without too much other than self inflicted shenanigans.  Basically, if you can't outline the effects you will cause with changes, don't do it.
 
-I chose raids as it is the easiest one to initialize and get running well.  Just about everything with MAD builds on prior experience, you have to get it somewhere so here we are.
+I chose raids as it is the easiest one to initialize and get running well.  Just about everything with MAD builds on prior experience, you have to get it somewhere, so here we are.
 
 # Where to run MAD
 
@@ -26,7 +26,7 @@ I run my devices through a router that hooks up to a VPN for all the data that g
 
 MAD now has a fence editor in it.  Right click at icon on upper right of map to start making one.  The remainder of the geofence section is maintained for historical purposes.
 
-Geofences define an area, with the corner points being setup by you.  I prefer to create and edit geofences by using the tools at [geo.jasparke.net](http://geo.jasparke.net/) site.  Some may vociferously bemoan the startup centering of it over the Vancouver area of Canada, but it's benefits far out way that insignificant detraction.  With the site you can import, create, edit and save geofences setups.
+Geofences define an area, with the corner points being setup by you.  I prefer to create and edit geofences by using the tools at [geo.jasparke.net](http://geo.jasparke.net/) site, as i learned it prior to MAD having a fence editor.  Some may vociferously bemoan the startup centering of it over the Vancouver area of Canada, but it's benefits far out way that insignificant detraction.  With the site you can import, create, edit and save geofences setups.
 
 1. Navigate the map to your area of interest
 1. Click on the create button, a dialog pops up.  Put a name in it.  This is where you can also import existing fence coords.
@@ -45,12 +45,12 @@ Geofences define an area, with the corner points being setup by you.  I prefer t
 
 # Areas
 
-Areas in MAD define the geographic area for a worker to work in and what mode they will be in for that area.  For the first one ever, I would go with just plain raid scanning.  Get things running here, you can easily expand your modes.
+Areas in MAD define the geographic area for a worker to work in and what they will be in for that area.  For the first one ever, I would go with just plain raid scanning.  Get things running here, you can easily expand your modes as you gain experience.
 
 1. Get into MADmin settings, click on 'area' at the top.
 1. Create a new area by clicking on the 'plus' button, choosing raids_mitm from the dropdown.
-1. Name the area, you will find you own convention over time, but for now "test1-raids"
-   1. I have chosen the convention of Area-Mode to name my areas.
+1. Name the area, you will find you own convention over time, but for now "raids-test1"
+   1. I have chosen the convention of Mode-Area to name my areas.
    1. But to each their own, you can always change it later.
 1. Pick the geofence to use in the 'geofence-included' field, i.e. the one you just made
 1. Since you have no data, you need to set init=true with just one round.  More rounds are only necessary for mon-mitm, not pokestop or raid modes.
@@ -66,13 +66,13 @@ Walker's define how a worker operates.  Best to treat them like your semi-retard
 1. Create a new walker by clicking on the 'plus' button at the upper right, set the 'walkername' variable to "walkertest1"
 1. Save it
 1. Find the walker from your long list of one, click on the name to edit the details of it
-1. Although not particularly realistic, but merely used as an illustration, we want this walker to just do raid scanning 24/7
+1. Although not particularly realistic, but merely used as an illustration, we want this walker to just do raid scanning 24/7 (invasions are 24/7 though)
    1. Add a new walker area to the walker by clicking on the 'plus' button
    1. Pick the area you just made, i.e. "test1-raids"
-   1. Choose coords.  Do not use others until you have more experience...
+   1. Choose coords.  Do not use others until you have more experience.
    1. Set the 'Value for Walkermode' to "00:00-23:59" for 24 hour operation.
       1. If you do times across midnite, I won't help you!
-      1. Since my time doing MAD, most people that have had problems with walkers have one thing in common, don't become a statistic
+      1. Since my time doing MAD, most people that have had problems with walkers have one this thing in common, don't become a statistic
    1. Click to save the walker area
    1. Click again to save the walker
    1. Apply settings as before
@@ -90,6 +90,7 @@ Devices are self explanatory, whether they be ATVs or phones.  It is necessary t
 1. Assign the walker you the device you just created
 1. Apply settings
 1. Restart MAD
+   1. This used to be required, but I would still suggest it after adding a device
 
 # What to expect from MAD
 
@@ -100,7 +101,7 @@ Assuming you setup your device up and followed the directions, you should have a
    1.  MAD will run through its startup sequence
    1.  You should see something about your new area and it being initialized
 1. Turn on the device
-1. Say you set 120 second delays for pd & rgc, you should see a line that denotes a connection and waiting for injection approximately the boot time plus 120 seconds
+1. Say you set 60 second delays for pd & rgc, you should see a line that denotes a connection and waiting for injection approximately the boot time plus 120 seconds
    1. If you see something about unknown origin, you fat fingered the origin on the device and/or MAD
    1. Does the websocket uri seem correct and not subject to fat fingers, i.e. ws://ip_address:port
 1. A countup for waiting for injection will start, assuming you have pd setup right, you should start getting GMO messages. 
@@ -108,3 +109,4 @@ Assuming you setup your device up and followed the directions, you should have a
    1. Does pogodroid login successfully?  You can't do settings until is it authorized with the backend.  Reauth with the backend will fix many problems, the the #faq channel in discord.
    1. is the origin correct
    2. Does the 'post destination' field make sense, i.e. http://ip_address:port
+1. If you are in the ocean, that is not bad, as things communicating.  MAD just doesn't have things for worker to do as defined by the walker.  Check your settings.
