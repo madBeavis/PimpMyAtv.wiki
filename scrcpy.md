@@ -2,6 +2,8 @@
 
 Scrcpy is a program used to monitor and interact with ATVs.  TeamViewer is an alternative that has been discussed, but I don't use it so can't comment or advise further.
 
+For folks that are on the newer side and setting up ATVs, it is recommended that you use a keyboard, mouse and monitor.
+
 # Get the program
 
 The program can be found at their [github](https://github.com/Genymobile/scrcpy).  Scroll down and find the appropriate version for your computer OS, i.e. windows, mac or linux.  You may or may not have to install adb depending on your OS.  This is one program I recommend keeping updated, new versions do seem to yield improvements.
