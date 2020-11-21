@@ -88,7 +88,7 @@ The wiring of how things are hooked up as follows, going from the PSU to the atv
      * Check your board for voltage requirements, I have seen options of 5v, 12v and 24v for relay activation
      * Some boards like Numato have 2x power feeds, one for logic and one for relay activation.  So rtfm before making wiring decisions because I didn't and my Numato didn't fire up immediately.  There may also be jumpers that you need to configure.
 4. Fuse block to individual relay feed
-   * White wire provides 12v to the relay in question
+   * White wire provides 12v to the relay we are using
 5. Relay to ATV
    * Blue wire is hooked to NC on the relay and positive input on the barrel connector (inside portion of barrel)
 6. Fuse block to ATV
