@@ -53,3 +53,44 @@ I run my system locally with a laptop running MAD.  I tried the VPS based soluti
 Time is money.  I wanted the simplest solution, so that is worth paying a higher dollar amount for a straightforward solution.  One board, one answer, simple as that.  The Numato baord is $180 for 32 relays.  The Hi-Link is $60 for 16 relays, so $120 for 32.  Given the space constraints (I couldn't stack or layout 2x Hi-Link) for my build and time is money, it was an easy choice.
 
 For those of you that run a VPS solution and house ATVs at other locations, the Pi based solution could make sense.  For me, I would probably still run a Numato or Hi-Link on a Pi vs Pi/GPIO setup).  If I was to do such a thing, I would have 8-16 ATVs setup in a computer case, so the recipient just has to plug in power and hook a RJ-45 into their home network.  Inside the case I would have a cheap router and a switch, too hookup and fix ip addresses.  There would be a Raspberry Pi to run GhostTalker's scripts and relays.  A couple of power supplies (12v and 5v) plus power blocks to distribute and protect devices with fuses.
+
+***
+
+# Basic example setup
+
+Open the picture from [here](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Atv/BasicRelaySetup12v-01.jpg) before you read further.  Read along while referencing the picture.
+
+The picture is a basic 12v only relay setup with minimal wiring to illustrate how things are hooked up with as few components as possible to make things simpler to follow.  A fellow member of MAD had wanted to get some relays for his ATVs, so I whipped this setup up to show him how it was done in about 30 minutes in the hope that it would also help others in the future.  It is not production ready, but is done for illustrative purposes to show folks how a relay setup can be done.  The components are as follows:
+
+1. Upper right shiny box - 12v 40a power supply unit aka PSU
+2. Middle upper - Hi-Link 12v ethernet relay board with 16 relays
+   * I did not put the ethernet add-on board on it to keep things simpler
+   * 12v refers to what voltage you feed into the logic and/or relay activation
+   * For this example, I would also be using 12v to feed power to the ATV.  You can put a range into the relays within board specs.
+3. Middle lower - 12 hookup fuse/distribution block
+4. Left - tx9s atv
+
+The wiring of how things are hooked up as follows, going from the PSU to the atv.  I did not have enough colors of wires as I figured, but I think the quantity I had available will suffice.  I would also not use such small gauge wiring from the PSU to fuse block, but I think the 18 gauge I used will suffice for the purpose of this exercise.  The wiring description is as follows:
+
+1. 120v (or local wall power) to PSU - black wire that feeds into the PSU, right 3 terminals
+   * Standard computer power cord with female end cut off
+   * These PSU don't come with manuals, but there are small diagrams on the end of the PSU above the terminal strip that outline what their individual functions are
+   * for the USA 120v = ground - green / neutral - white / hot - black
+   * refer to directions on the internet how to hook up to your local power standard
+2. PSU to fuse block
+   * red is positive 12v - this PSU has 3x positive hookups, which are the left ones on the PSU terminal strip
+   * black is ground - this PSU has 3x ground hookups, the middle ones on the terminal strip
+   * This fuse block is just one of many configurations available.  The 12v power comes in from the PSU, goes through the fuse and then out to the individual hookups.
+3. Fuse block to 12v relay board
+   * Red is positive 12v
+   * Black is ground
+   * Board variations
+     * Check your board for voltage requirements, I have seen options of 5v, 12v and 24v for relay activation
+     * Some boards like Numato have 2x power feeds, one for logic and one for relay activation.  So rtfm before making wiring decisions because I didn't and my Numato didn't fire up immediately.  There may also be jumpers that you need to configure.
+4. Fuse block to individual relay feed
+   * White wire provides 12v to the relay in question
+5. Relay to ATV
+   * Blue wire is hooked to NC on the relay and positive input on the barrel connector (inside portion of barrel)
+6. Fuse block to ATV
+   * Yellow wire is hooked to negative on the fuse block and negative on the barrel connector (outside portion of barrel)
+7. Barrel connector plugs into ATV
