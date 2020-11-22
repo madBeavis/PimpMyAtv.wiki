@@ -36,3 +36,4 @@ Before making your purchasing decision, here are a few factors to consider:
    * Sweden
    * Norway
    * Italy
+1. Australia / New Zealand
