@@ -14,6 +14,8 @@ Before making your purchasing decision, here are a few factors to consider:
 1. Power bricks match your needs - none issue if using relays or usb hub
 1. Returns policy and ease - not all are simple like taking box to kohls or ups store while out on errands
 
+***
+
 1. Worldwide shippers
    * Alibaba
    * Gearbest
