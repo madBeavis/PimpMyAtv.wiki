@@ -9,7 +9,7 @@ For some of us, like those in the USA, getting stuff is easy and it is called Am
 Before making your purchasing decision, here are a few factors to consider:
 1. Price
 1. Some places offer quantity discounts - often from china longer shipping times
-1. Shipping time - stuff may be at a local shipping center, in same state, in country or on continent or china
+1. Shipping time - stuff may be at a local shipping center, in same state, in country, on continent or china
 1. Shipping costs
 1. Power bricks match your needs - none issue if using relays or usb hub
 1. Returns policy and ease - not all are simple like taking box to kohls or ups store while out on errands
