@@ -17,15 +17,15 @@ Before making your purchasing decision, here are a few factors to consider:
 ***
 
 1. Worldwide shippers
-   * Alibaba
-   * Gearbest
-   * Geekbuying
-   * Aliexpress
-   * Banggood
-   * Dhgate
+   * [Alibaba](www.alibaba.com)
+   * [Gearbest](http://www.gearbest.com)
+   * [Geekbuying](http://geekbuying.com)
+   * [Aliexpress](http://aliexpress.com)
+   * [Banggood](http://banggood.com)
+   * [Dhgate](http://www.dhgate.com)
 1. USA
-   * Amazon
-   * ebay
+   * [Amazon](http://www.amazon.com)
+   * [ebay](http://www.ebay.com)
 1. Canada
 1. Mexico
 1. United Kingdom
