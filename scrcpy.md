@@ -2,7 +2,7 @@
 
 Scrcpy is a program used to monitor and interact with ATVs.  TeamViewer is an alternative that has been discussed, but I don't use it so can't comment or advise further.
 
-For folks that are on the newer side and setting up ATVs, it is recommended that you use a keyboard, mouse and monitor.  You will also find that a regular mouse connected to the ATV will not interact pogo, so you need scrcpy.
+For folks that are on the newer side and setting up ATVs, it is recommended that you use a keyboard, mouse and monitor.  You will also find that a regular mouse connected to the ATV will not interact with pogo, so you need scrcpy.
 
 # Get the program
 
