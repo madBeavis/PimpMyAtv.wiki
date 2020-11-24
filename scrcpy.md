@@ -19,7 +19,7 @@ You can monitor multiple ATVs at once, but that is a more advanced subject and w
 You will need to use adb to connect to the ATV.  The roms come configured for it already, so you just need to issue the appropriate command.
 
 There are various options, but just a few for getting going:
-1. `-m1024` sets the max resolution.  I use '-m512' once i get them setup and interact minimally.
+1. `-m1024` sets the max resolution.  I use '-m512' once i get them setup and interact minimally.  LiquidArrogance has had good luck with -m768.
 2. `-b4m` sets the bit rate
 3. `--window-title atv056` sets the window title so you can know which ATV you are observing
 4. `--render-driver=opengl` sets the render driver to opengl, seems more stable on my windows laptop, default on mint.  Try it with or without, go with what works better.
@@ -34,4 +34,4 @@ The link to one of my batch files is [here](https://github.com/madBeavis/PimpMyA
 
 ATVs aren't exactly highend devices, particularly the s905w based ones.  You will have disconnects and the display will stutter.  Don't be surprised scrcpy gets worse when pogo is in the foreground.  A device may struggle with scrcpy right after flashing, but should clear up in time.
 
-If things get particularly wonky, don't be afraid to do the command `adb kill-server` to restart the adb server on your computer.  Sometimes you will have to reboot a device to get scrcpy running properly.
+If things get particularly wonky, don't be afraid to do the command `adb kill-server` to restart the adb server on your computer.  Sometimes you will have to reboot a device to get scrcpy running properly, so you can get in to do what you need prior to pogo starting.
