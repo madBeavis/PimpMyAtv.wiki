@@ -6,7 +6,9 @@ For folks that are on the newer side and setting up ATVs, it is recommended that
 
 # Get the program
 
-The program can be found at their [github](https://github.com/Genymobile/scrcpy).  Scroll down and find the appropriate version for your computer OS, i.e. windows, mac or linux.  You may or may not have to install adb depending on your OS.  This is one program I recommend keeping updated, new versions do seem to yield improvements.
+The program can be found at their [github](https://github.com/Genymobile/scrcpy).  Scroll down and find the appropriate version for your computer OS, i.e. windows, mac or linux.  You may or may not have to install adb depending on your OS.
+
+This is one program I generally recommend keeping updated, new versions do seem to yield improvements.  I would recommend keeping a copy of older versions in case they bork a new one, so you can always revert if older version is more stable with your setup.
 
 # Usage
 
