@@ -19,7 +19,7 @@ You can monitor multiple ATVs at once, but that is a more advanced subject and w
 You will need to use adb to connect to the ATV.  The roms come configured for it already, so you just need to issue the appropriate command.
 
 There are various options, but just a few for getting going:
-1. `-m1024` sets the max resolution.  I use '-m512' once i get them setup and interact minimally.  LiquidArrogance has had good luck with -m768.
+1. `-m1024` sets the max resolution.  I historically used '-m512' once i get them setup and interact minimally.  LiquidArrogance has had good luck with -m768.  I am currently testing '-m256' to just view.
 2. `-b4m` sets the bit rate
 3. `--window-title atv056` sets the window title so you can know which ATV you are observing
 4. `--render-driver=opengl` sets the render driver to opengl, seems more stable on my windows laptop, default on mint.  Try it with or without, go with what works better.
