@@ -39,7 +39,7 @@ Do your homework prior to purchasing as these are entering the realm of advanced
 ***
 
 # Why use power relays?
-To some, the whole idea of this seems complicated.  You don't need to know the inner workings of relays or be super competent with electrical projects.  There are no step by step ATV instructions or videos to watch, but there is people around to guide you through the process from design to implementation, you just have to do the work.
+To some, the whole idea of this seems complicated.  You don't need to know the inner workings of relays or be super competent with electrical projects.  There are no step by step ATV instructions or videos to watch, but there is people around to guide you through the process from design to implementation.  Since this is an advanced topic, it will be expected for one wanting to embark on the relay journey, it won't be as simple as auto-config of an ATV.
 
 The reason to do use power relays is to provide unmatched reliability in your system - no more having ATVs that aren't doing something between jack and shit, just consuming electricity.  MAD will handle restarts when its criteria is satisfied, but we all know that reboots don't resolve all issues with ATVs.  However, a power cycle will resolve the issue near 100% of the time (excluding google issues), but it is time to work smarter not harder.
 
