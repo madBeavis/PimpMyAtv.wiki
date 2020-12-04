@@ -2,7 +2,7 @@
 
 Several example relay setups are outlined below.  Don't be afraid to ask questions.
 
-Do your homework prior to purchasing as these are entering the realm of advanced setups and some of the hardware is not documented well, if at all.  Each type has detractions and benefits, but they also could also change depending on your circumstances, i.e. money available vs time to tinker.
+Do your homework prior to purchasing as these are entering the realm of advanced setups and some of the hardware is not documented well, if at all.  Each type has detractions and benefits, but they also could also change depending on your circumstances, i.e. money available vs time/desire to tinker.
 
 # Namuto
 * Build outline [here](https://github.com/madBeavis/PimpMyAtv/wiki/The-Build)
