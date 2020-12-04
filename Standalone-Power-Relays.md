@@ -5,9 +5,9 @@ Several example relay setups are outlined below.  Don't be afraid to ask questio
 Do your homework prior to purchasing as these are entering the realm of advanced setups and some of the hardware is not documented well, if at all.  Each type has detractions and benefits, but they also could also change depending on your circumstances, i.e. money available vs time/desire to tinker.
 
 # Namuto
-* Build outline [here](https://github.com/madBeavis/PimpMyAtv/wiki/The-Build)
+* Build outline of my [build](https://github.com/madBeavis/PimpMyAtv/wiki/The-Build)
 * [32 channel ethernet relay](https://numato.com/product/32-channel-ethernet-relay-module)
-  * The one I used operates through telnet over TCP/IP
+  * The one I used operates through telnet over TCP/IP, Numato makes other options
   * Programming examples in several languages.  Look through others as the python one seems lacking compared to others.
   * Numato has its own program that is a basic home control type one, called Rhea, basic on/off functionality.
 * [Python scripts](https://github.com/madBeavis/PimpMyAtv/blob/master/numato/)
@@ -34,7 +34,7 @@ Do your homework prior to purchasing as these are entering the realm of advanced
 # Raspberry Pi
 * Using GPIO - Not an ATV example, but one could easily adapt [this](https://www.electronicshub.org/control-a-relay-using-raspberry-pi/) to work for ATV
 * Plenty of other examples found via googling.  Seems like a lot of tinkering from my perspective compared to near plug and play you get from the Numato and Hi-Link setups, but if that is your thing I can't stop you.
-* Expansion beyond standard GPIO count for Pi, things get more complicated.  One can do 100+ ATV setup off of a Hi-Link or Numato setup, things would get interesting fast on a Pi setup.
+* Expansion beyond standard GPIO count for Pi, things get more complicated.  One can do 200+ ATV setup off of a Hi-Link or Numato setup with multiple board, things would get interesting fast on a Pi setup.
 
 ***
 
@@ -48,9 +48,9 @@ Get the setup done right and run GhostTalker's scripts, the system will handle t
 # Which one is right for you?
 I don't know all the details of your setups or your desires.  All I can do is explain why I chose the Numato board for my setup.  What puts the Numato in the plus column for me could put it in the negative column for you.
 
-I run my system locally with a laptop running MAD.  I tried the VPS based solution, but my internet is too crappy for it to work right.  Therefore, I am able to run the Numato or Hi-Link boards without the requirement of other hardware as it runs on my MAD laptop.  If I wanted to run the Pi based, that would be another piece of equipment to purchase and rely upon.  Had I used a VPS based solution, I would have probably ran a Pi to control the Numato.  I knew that I wanted more ATVs that a stock Pi based system offered and I hate soldering, a Pi based relay was not an option.
+I run my system locally with a laptop running MAD.  I tried the VPS based solution, but my internet is too crappy for it to work right.  Therefore, I am able to run the Numato or Hi-Link boards without the requirement of other hardware as it runs on my MAD laptop.  If I wanted to run the Pi based relays, that would be another piece of equipment to purchase and rely upon.  Had I used a VPS based solution, I would have probably ran a Pi to control the Numato.  I knew that I wanted more ATVs that a stock Pi based system offered and I hate soldering, so a Pi based relay was not an option.
 
-Time is money.  I wanted the simplest solution, so that is worth paying a higher dollar amount for a straightforward solution.  One board, one answer, simple as that.  The Numato baord is $180 for 32 relays.  The Hi-Link is $60 for 16 relays, so $120 for 32.  Given the space constraints (I couldn't stack or layout 2x Hi-Link) for my build and time is money, it was an easy choice.
+Time is money.  I wanted the simplest solution, so that is worth paying a higher dollar amount for a straightforward solution.  One board, one answer, simple as that.  The Numato baord was $180 for 32 relays.  The Hi-Link is $60 for 16 relays, so $120 for 32.  Given the space constraints (I couldn't stack or layout 2x Hi-Link) for my build and time is money, it was an easy choice.
 
 For those of you that run a VPS solution and house ATVs at other locations, the Pi based solution could make sense.  For me, I would probably still run a Numato or Hi-Link on a Pi vs Pi/GPIO setup).  If I was to do such a thing, I would have 8-16 ATVs setup in a computer case, so the recipient just has to plug in power and hook a RJ-45 into their home network.  Inside the case I would have a cheap router and a switch, too hookup and fix ip addresses.  There would be a Raspberry Pi to run GhostTalker's scripts and relays.  A couple of power supplies (12v and 5v) plus power blocks to distribute and protect devices with fuses.
 
@@ -70,7 +70,7 @@ The picture is a basic 12v only relay setup one could use for say a tx9s setup w
 3. Middle lower - 12 hookup fuse/distribution block
 4. Left - tx9s atv
 
-The wiring of how things are hooked up as follows, going from the PSU to the atv.  I did not have enough colors of wires as I figured, but I think the quantity I had available will suffice.  I would also not use such small gauge wiring from the PSU to fuse block, but I think the 18 gauge I used will suffice for the purpose of this exercise.  The wiring description is as follows:
+The wiring of how things are hooked up as follows, going from the PSU to the ATV.  I did not have enough colors of wires as I figured, but I think the quantity I had available will suffice.  I would also not use such small gauge wiring from the PSU to fuse block, but I think the 18 gauge I used will suffice for the purpose of this exercise.  The wiring description is as follows:
 
 1. 120v (or local wall power) to PSU - black wire that feeds into the PSU, right 3 terminals
    * Standard computer power cord with female end cut off
