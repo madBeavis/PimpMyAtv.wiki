@@ -87,4 +87,4 @@ The following are commands I used to add various programs I run under the manage
 
 # Command line parameters
 
-`pm2 start start.py -v` will not work.  You must add debug option by adding the parameter to the above command: `pm2 start start.py -node-args=-v`
+`pm2 start start.py -v` will not work.  You must add debug option by adding the parameter to the above command: `pm2 start start.py -node-args="-v"`
