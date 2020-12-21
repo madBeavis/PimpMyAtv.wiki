@@ -1,14 +1,14 @@
 # Foreward
 
-Scrcpy is a program used to monitor and interact with ATVs.  TeamViewer is an alternative that has been discussed, but I don't use it so can't comment or advise further.
+Scrcpy is a program used to monitor and interact with ATVs.  [TeamViewer](www.teamviewer.com) is an alternative that has been discussed, but I don't use it so can't comment or advise further.  The same goes for [AirDroid](https://www.airdroid.com).
 
-For folks that are on the newer side and setting up ATVs, it is recommended that you use a keyboard, mouse and monitor.  You will also find that a regular mouse connected to the ATV will not interact with pogo, so you need scrcpy.
+For folks that are on the newer side and setting up ATVs, I have been told to recommended that you use a keyboard, mouse and monitor.  You will also find that a regular mouse connected to the ATV will not interact with pogo, so you need scrcpy anyways.
 
 # Get the program
 
 The program can be found at their [github](https://github.com/Genymobile/scrcpy).  Scroll down and find the appropriate version for your computer OS, i.e. windows, mac or linux.  You may or may not have to install adb depending on your OS.
 
-This is one program I generally recommend keeping updated, new versions do seem to yield improvements.  I would recommend keeping a copy of older versions in case they bork a new one, so you can always revert if older version is more stable with your setup.  Their [releases page](https://github.com/Genymobile/scrcpy/releases) has the historic versions.
+This is one program I generally recommend keeping updated, new versions typically seem to yield improvements.  I would recommend keeping a copy of older versions in case they bork a new one, so you can always revert if older version is more stable with your setup.  Their [releases page](https://github.com/Genymobile/scrcpy/releases) has the current and historic versions.
 
 # Usage
 
@@ -22,16 +22,22 @@ There are various options, but just a few for getting going:
 1. `-m1024` sets the max resolution.  I historically used '-m512' once i get them setup and interact minimally.  LiquidArrogance has had good luck with -m768.  I am currently testing '-m256' to just view.
 2. `-b4m` sets the bit rate
 3. `--window-title atv056` sets the window title so you can know which ATV you are observing
-4. `--render-driver=opengl` sets the render driver to opengl, seems more stable on my windows laptop, default on mint.  Try it with or without, go with what works better.
+4. `--render-driver=opengl` sets the render driver to opengl, seems more stable on my windows laptop, default on mint.  Try it with or without, go with what works better
 
-A ull example commands is as follows: `scrcpy -b4M -m1024 --window-title atv056 --render-driver=opengl`
+A full example commands is as follows: `scrcpy -b4M -m1024 --window-title atv056 --render-driver=opengl`
 
 # Batch file
 
 The link to one of my batch files is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Windows/scrcpy_startup.bat).  A basic bash file for linux is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Linux/scrcpy_startup.sh).
 
-# Problems
+# Problems / Troubleshooting
 
-ATVs aren't exactly highend devices, particularly the s905w based ones.  You will have disconnects and the display will stutter.  Don't be surprised scrcpy gets worse when pogo is in the foreground.  A device may struggle with scrcpy right after flashing, but should clear up in time.
+ATVs aren't exactly highend devices, particularly the s905w based ones.  You will have disconnects and the display will stutter.  Don't be surprised scrcpy gets worse when pogo is in the foreground.  A device may struggle with scrcpy right after flashing, but tends to clear up in time.
 
-If things get particularly wonky, don't be afraid to do the command `adb kill-server` to restart the adb server on your computer.  Sometimes you will have to reboot a device to get scrcpy running properly, so you can get in to do what you need prior to pogo starting.
+If things get wonky and the prior hasn't helped enough, don't be afraid try some of the following troubleshooting steps:
+* `adb kill-server` to restart the adb server on your computer
+* Reboot device so you can get in to do what you need prior to pogo starting
+* Pause the device in madmin
+* Middle click to put pogo to the background, then re-open pogo
+* Verify your video drivers are up to date
+* Try a different version of scrcpy
