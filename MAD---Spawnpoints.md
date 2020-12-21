@@ -93,7 +93,7 @@ When it is almost bedtime or going to be away from tth baby sitting duty, consid
 
 # Directing workers
 
-Sometimes spawnpoints will show up, they may have missed them on initialization or spawnpoints are added to the game.  Instead of redoing initialization, simply have a spare worker find the end times.  I will do this process whenever I can pull a worker off its normal route, such as going to bed or when raids have finished.
+Sometimes spawnpoints will show up, they may have missed them on initialization or spawnpoints are added to the game around pokestops.  Instead of wiping the spawn data and redoing initialization, simply have a spare worker find the end times.  I will do this process whenever I can pull a worker off its normal route, such as going to bed or when raids have finished.
 
 On the madmin map, there is a little icon at the bottom right, click on it.  With the crosshairs, click on the spawnpoint that is red or center it on multiple red one.  A dialog will show, select a worker and set the time to 3600 seconds (1 hour).  This will move a worker there and sit it on the spot for an hour, which will find the end time for the spawnpoints.
 
@@ -120,6 +120,16 @@ MAD was stopped again and put into config mode.  All limits on workers were remo
 Workers were allowed to run their normal routes for a week.  I then cleaned up the dead spawnpoints per geofence using MAD statistics.  Some had less than a percent, with some around 8%.
 
 After several days, I began finding tth for the spots that reappeared.  It looks like there was 1000 spots on routes for spawnspots that needed tth.  Took me 24hrs using 35 workers.
+
+# December 2020 spawn move / increase
+
+Data is still coming in.  I saw no new spawnpoints in parks.  Some in commercial areas.  Most in residential.  It also appears that some of these could have been move of spots and deletion of some.
+
+I addressed it by letting workers run their regular routes and just let new spots show up as red dots on madmin map.  During evening and night, I went about the business of finding tth for spots by pulling workers off most areas (my users are not usually out at night).
+
+After the spawn increase/change that happened, there was a change in how mad assigns workers to areas when spawn_coords_known is set to false.  After the change, mad will fill up the first area with workers on all available coordinates.  Say you have two areas, 8 workers and 7 coords with missing tth on both.  MAD will assign 7 workers to the first area and 1 will spill over to the second area.  Prior to the internal changes, MAD would spread them out - you would likely end up with half on each area.
+
+I can make a case for each way MAD current and used to handle assigning workers with spawn_coords_known.  The new method really makes sense if you can sit there and re-calc routes every hour, causing workers to spill down the area list to work on other tth.  You are pretty much guaranteed to find the tth of all spots a worker sits on if it is there for an hour unmolested.  But it fails the going to bed test - you will only find as many coords as you have workers.  Set some worker limits, let the workers do multiple coords overnight and you should get more tth found.
 
 # Scan modes
 
