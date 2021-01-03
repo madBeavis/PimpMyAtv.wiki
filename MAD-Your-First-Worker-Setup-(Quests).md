@@ -10,10 +10,10 @@ You should run a level 30 account for doing quests.  The account can be any leve
 
 The items are locked per level as below:
 
-* Level 1: Elite Charge TM, Elite Fast TM, Incubator, Super Incubator, Incense, Pokeball
+* Level 1: Elite Charge TM, Elite Fast TM, Incubator, Super Incubator, Incense, Pokeball, Lucky Egg, Premium Raid Pass, Star Piece, Lures (normal, glacial, magnetic, mossy)
 * Level 4: Nanab Berry
-* Level 5: Potion, Revive, Rare Candy, Remote Raid Pass
-* Level 8: Razz Berry
+* Level 5: Potion, Revive, Rare Candy, Remote Raid Pass, Gym Access
+* Level 8: Razz Berry, Rocket Radar
 * Level 10: Super Potion, Golden Razz, Evolution Items (Kings Rock, Upgrade, etc)
 * Level 12: Great Ball
 * Level 15: Hyper Potion, Fast TM
@@ -21,6 +21,7 @@ The items are locked per level as below:
 * Level 20: Ultra Ball, Silver Pinap
 * Level 25: Max Potion, Charge TM
 * Level 30: Max Revive
+* Level 40: XL Candy, XL Rare Candy
 
 # Setup
 
