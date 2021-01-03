@@ -8,6 +8,20 @@ This write up assumes you have a working MAD setup and know how to setup devices
 
 You should run a level 30 account for doing quests.  The account can be any level to get the monster quests as they are not tied to level.  However, items are tied to level, so you can't get rewards for items you can't obtain.  Do quests and do it once, so use a level 30.  You can run a lower level, but do be aware you may get data that doesn't match what most users will get from the pokestop.
 
+The items are locked per level as below:
+
+1. Level 1: Elite Charge TM, Elite Fast TM, Incubator, Super Incubator, Incense, Pokeball
+1. Level 4: Nanab Berry
+1. Level 5: Gyms*, Potion, Revive, Rare Candy, Remote Raid Pass
+1. Level 8: Razz Berry, Rocket Radar
+1. Level 10: Super Potion, Golden Razz, Evolution Items (Kings Rock, Upgrade, etc)
+1. Level 12: Great Ball
+1. Level 15: Hyper Potion, Fast TM
+1. Level 18: Pinap
+1. Level 20: Ultra Ball, Silver Pinap
+1. Level 25: Max Potion, Charge TM
+1. Level 30: Max Revive
+
 # Setup
 
 You have an area you want to scan for monsters.  Make a geofence and put it into MAD.  Make an area for the geofence, choosing 'Quest Scanner', i.e. pokestops.  For variables, pick your geofence,set init=true and name it something like "Quests-Area1".  Make a walker and put it on coords from 00:00-23:59 for all day scanning.  Assign the walker to a device.
