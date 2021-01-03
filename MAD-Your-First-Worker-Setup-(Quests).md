@@ -24,7 +24,7 @@ The items are locked per level as below:
 
 # Setup
 
-You have an area you want to scan for monsters.  Make a geofence and put it into MAD.  Make an area for the geofence, choosing 'Quest Scanner', i.e. pokestops.  For variables, pick your geofence,set init=true and name it something like "Quests-Area1".  Make a walker and put it on coords from 00:00-23:59 for all day scanning.  Assign the walker to a device.
+You have an area you want to scan for quest.  Make a geofence and put it into MAD.  Make an area for the geofence, choosing 'Quest Scanner', i.e. pokestops.  For variables, pick your geofence,set init=true and name it something like "Quests-Area1".  Make a walker and put it on coords from 00:00-23:59 for all day scanning.  Assign the walker to a device.
 
 # Initialization
 
