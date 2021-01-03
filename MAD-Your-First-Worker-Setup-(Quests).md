@@ -12,8 +12,8 @@ The items are locked per level as below:
 
 1. Level 1: Elite Charge TM, Elite Fast TM, Incubator, Super Incubator, Incense, Pokeball
 1. Level 4: Nanab Berry
-1. Level 5: Gyms*, Potion, Revive, Rare Candy, Remote Raid Pass
-1. Level 8: Razz Berry, Rocket Radar
+1. Level 5: Potion, Revive, Rare Candy, Remote Raid Pass
+1. Level 8: Razz Berry
 1. Level 10: Super Potion, Golden Razz, Evolution Items (Kings Rock, Upgrade, etc)
 1. Level 12: Great Ball
 1. Level 15: Hyper Potion, Fast TM
