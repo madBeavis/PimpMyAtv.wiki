@@ -9,6 +9,7 @@ You need accounts to put on devices so that MAD can control them.  The following
 The different modes in MAD have different level requirements.  The values and why are as follows;
 
 1. raids_mitm requires level 5+
+1. invasions do not show until level 8
 1. mon_mitm and iv_mitm require level 30+
    1. MAD will ignore data below level 30
    1. All accounts level 30 and above get the same iv for mons
