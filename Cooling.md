@@ -84,4 +84,4 @@ I wanted to see what effect cooling had on an ATV.  This was conducted on a x96m
 Link:
 * [x96mini temperature test](https://github.com/madBeavis/PimpMyAtv/blob/master/TestResults/MADmin%20-%20Temperature%20Testing%20-%20x96mini%20%26%2040mm%20fan.pdf)
 
-dkmur collected an extensive amount of temperature data on his setup, can see it here [discord](https://discord.com/channels/465247740553592832/590787129458688000/795370535633682443) - [temp data](https://snapshot.raintank.io/dashboard/snapshot/zPBhG8axL0H9Lmm15hJZ9Ab3kHP2DJt1?orgId=2)
+dkmur collected an extensive amount of temperature data on his setup, can see it here [discord](https://discord.com/channels/465247740553592832/590787129458688000/795370535633682443) - [temp data](https://snapshot.raintank.io/dashboard/snapshot/XPcH8go7l4cQ71OPjvHk9u1vverKBQLa)
