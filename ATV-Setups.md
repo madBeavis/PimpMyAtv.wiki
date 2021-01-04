@@ -12,6 +12,10 @@ LiquidArrogance aka "Private Particleboard"
 * [wiki wip build](https://github.com/LiquidArrogance/iwantmyatv/wiki/cabinet_fans)
 * [original setup](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/LiquidArrogance01.jpg)
 
+dkmur (well organized cabinet, Jay Pritchett would be proud)
+* [discord](https://discord.com/channels/465247740553592832/590787129458688000/795370535633682443) - [temp data](https://snapshot.raintank.io/dashboard/snapshot/zPBhG8axL0H9Lmm15hJZ9Ab3kHP2DJt1?orgId=2)
+* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/dkmur02.jpg
+
 ExaltedAngel
 * [Discord](https://discord.com/channels/465247740553592832/590787129458688000/775813383005011968)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/ExaltedAngle01.jpg
@@ -53,10 +57,6 @@ isdor (current setup housed in computer case - using pi, relays and 5v power sup
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/isdor03.jpg
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/isdor04.jpg
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/isdor05.jpg
-
-dkmur (well organized cabinet, Jay Pritchett would be proud)
-* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/dkmur01.jpg
-* https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/dkmur02.jpg
 
 AcoVanConis (stacked ATV outside of cases)
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/AcoVanConis01.jpg
