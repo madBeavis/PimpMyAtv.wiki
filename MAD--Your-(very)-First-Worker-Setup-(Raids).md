@@ -2,7 +2,9 @@ WORK-IN-PROGRESS
 
 # Foreward
 
-Initial setup for how to get things running in MAD can be a bit overwhelming for those that are not experienced.  This quick write up is meant to be an easy to follow and implement way to get things running.  There are a multitude of options, but as this is designed to get you running fast and simple, nothing beyond the bare essential settings will be covered, so all options/settings will not be discussed.  It assumes that you have ports/address/origin setup properly on one device with sane startup times for pd & rgc greater than 120 seconds.
+Initial setup for how to get things running in MAD can be a bit overwhelming for those that are new.  Resist the urge to get distracted by shiny shit as that fascination will likely slow your progress towards fulfilling the goal of a working server and building foundational skills along the way.  You do not want to get too far ahead of yourself, as in real life, one has to learn how to roll before one can crawl before one can walk before one can run.
+
+This quick write up is meant to be an easy to follow and implement way to get things running.  There are a multitude of options, but as this is designed to get you running fast and simple, nothing beyond the bare essential settings will be covered, so all options/settings will not be discussed.  It assumes that you have ports/address/origin setup properly on one device with sane startup times for pd & rgc about 60 seconds.
 
 The gentlemen writing MAD and determining default settings have substantial experience with scanners, so accept their defaults until you gain more experience.  The time to tinker is later, the goal here is to get you up and running without too much other than self inflicted shenanigans.  Basically, if you can't outline the effects you will cause with changes, don't do it.
 
@@ -24,7 +26,9 @@ I run my devices through a router that hooks up to a VPN for all the data that g
 
 # Geofences
 
-MAD now has a fence editor in it.  Right click at icon on upper right of map to start making one.  The remainder of the geofence section is maintained for historical purposes.
+MAD now has a fence editor in it.  Right click at icon on upper right of map to start making one.  Go to the map, navigate the map to the area of interest.  In the upper right corner, you will see a little triangle button, click on it.  Click on the map on one of the corner points of the area you want to define.  Keep clicking to make corner points around the area you want to define.  Click on the first point you made to close the geofence.  Give it a name.
+
+The remainder of the geofence section is maintained for historical purposes.
 
 Geofences define an area, with the corner points being setup by you.  I prefer to create and edit geofences by using the tools at [geo.jasparke.net](http://geo.jasparke.net/) site, as i learned it prior to MAD having a fence editor.  Some may vociferously bemoan the startup centering of it over the Vancouver area of Canada, but it's benefits far out way that insignificant detraction.  With the site you can import, create, edit and save geofences setups.
 
