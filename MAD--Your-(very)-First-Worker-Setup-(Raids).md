@@ -100,7 +100,7 @@ Devices are self explanatory, whether they be ATVs or phones.  It is necessary t
 
 Assuming you setup your device up and followed the directions, you should have a setup that will run.  This will guide you though what to expect and some common errors.
 
-1. If you are on a VPS or even local machine, check that your firewall allows the pd & rgc ports to pass
+1. If you are on a VPS or even local machine, check that your firewall allows the pd & rgc ports to pass.  Make a mental note can proxy them through nginx to make the process more secure.
 1. Start MAD with the device powered off
    1.  MAD will run through its startup sequence
    1.  You should see something about your new area and it being initialized
