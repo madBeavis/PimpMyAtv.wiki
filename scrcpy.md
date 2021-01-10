@@ -41,3 +41,4 @@ If things get wonky and the prior hasn't helped enough, don't be afraid try some
 * Middle click to put pogo to the background, then re-open pogo
 * Verify your video drivers are up to date
 * Try a different version of scrcpy
+* Did you fix the ip address for your devices?  Hard to connect to something that can change, silly to look at router and if it can't connect to MAD you can't run a job to get ip.  Just fix your ip addresses.
