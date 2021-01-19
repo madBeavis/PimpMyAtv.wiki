@@ -60,7 +60,7 @@ For those of you that run a VPS solution and house ATVs at other locations, the 
 
 # Basic example setup
 
-If you are new to relays or don't quite understand how one would wire the parts up for a MAD setup, this section is for you.  To begin, open the picture from [here](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Atv/BasicRelaySetup12v-01.jpg) before you read further.  Read along while referencing the picture.
+If you are new to relays or don't quite understand how one would wire the parts up for a MAD setup, this section is for you.  To begin, open the picture from [here](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Atv/BasicRelaySetup12v-01.jpg) before you read further.  Read along while referencing the picture.
 
 The picture is a basic 12v only relay setup one could use for say a tx9s setup with minimal wiring.  Hopefully this illustrate how things are hooked up with as few components as possible with the goal to make things simple to comprehend.  A fellow member of MAD had wanted to get some relays for his ATVs, so I whipped this physical demo setup up to show him how it was done in about 30 minutes in the hope that it would also help others in the future.  It is not production ready, but is done for illustrative purposes to show folks how a relay setup can be done.  The components are as follows:
 
