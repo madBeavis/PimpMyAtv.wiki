@@ -8,7 +8,7 @@ Due to work/life constraints, I travel for work so I needed a setup that was por
 # Android TV Devices
 The first ATVs I bought were x96 minis.  I got lucky and randomly picked a vendor that carries the correct version to be flashable, i.e. Q6X V2.3 18186.  So far I have had 100% (28/28 with 4 more boxed at the house to finish build)(32/32 as of Jan14,2020) good devices from the vendor [Supvin on Amazon](https://www.amazon.com/gp/product/B07SQTNM3P/).  In February of 2020, the vendor ran out of stock, unsure if it is a good source anymore.  Before purchasing them from any source, don't be afraid to ask the seller for the board version.
 
-[x96mini](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/x96mini-stock.jpg)
+![x96mini](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/x96mini-stock.jpg)
 <br>
 [Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/x96mini-stock.jpg)
 
