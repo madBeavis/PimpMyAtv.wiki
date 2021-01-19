@@ -58,7 +58,7 @@ The Numato relay board found a home on the backside of where the motherboard wou
 I had the epiphany of using one of those thin cutting boards while wandering around the kitchen section when I was drug to Kohls during post black friday sales and killing time while wife was shopping.  So I cut it to the size of the board and began drilling holes through the Numato board and into the cutting board.  I used the cutting board as a template and began drilling holes into the case - if i messed it up I had spares from the 3 pack I bought.  Once I was happy how things lined up, I secured it all with 4in zip ties.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Plain.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-Plain.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/Numato-Plain.jpg)
 
 ***
 
@@ -88,13 +88,13 @@ A few notes on the pictures are as follows:
 * Picture 2 and 3 show the spot where the second bank of ATVs ended up.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Power01.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Power01.jpg)<br>
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/Power01.jpg)<br>
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Power02.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Power02.jpg)<br>
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/Power02.jpg)<br>
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Power03.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Power03.jpg)<br>
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/Power03.jpg)<br>
 
 ***
 
@@ -110,7 +110,7 @@ This is a picture of a fuse block pulled out so that I could wire it up and snap
 The fuse blocks are secured to the 3.5" drive caddies with velcro.  I left extra wire so that they could be removed and worked on.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/PowerBlock-In35Bays.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/PowerBlock-In35Bays.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/PowerBlock-In35Bays.jpg)
 
 ***
 
@@ -127,7 +127,7 @@ For sanity's sake, I purchased some [wiring labels](https://www.amazon.com/3M-Sc
 The results of using these products can be seen in the below picture:
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Finished.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-Finished.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/Numato-Finished.jpg)
 
 ***
 
@@ -136,7 +136,7 @@ The results of using these products can be seen in the below picture:
 For routing power from the power supplies to the fuse blocks, I used some [8 gauge power wire from Amazon](https://www.amazon.com/gp/product/B01MG20RSS/), which would typically be used in car stereo installations.  The connectors I used are from a generic multiple gauge [connector set on Amazon](https://www.amazon.com/gp/product/B01E5V5GMG/), again typically used to automotive applications.  The conductor portion of the wire did fit in to be crimped properly, but I did have to trim the insulation portion to fit into the connectors.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/PowerBlock01.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/PowerBlock01.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/PowerBlock01.jpg)
 
 ***
 
@@ -151,7 +151,7 @@ I had originally ordered these [connectors from Amazon](https://www.amazon.com/g
 I ended up using [right angle plugs from eBay](https://www.ebay.com/itm/10x-DC-5-5x2-1mm-Male-Plug-Right-Angle-22AWG-Power-Connector-Cord-Cable-1-5M-T2/153595284890).  I ran the wires together from the plug to just to the upper right of the relay board, where the power and ground wires were split to run in their respective direction.  They wires are then hooked into the "NO" connection on the respective relay.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Finished.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-Finished.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/Numato-Finished.jpg)
 
 ***
 
@@ -166,22 +166,22 @@ I ran the ground wire from the plug alongside the power wire from the ATV to a l
 As broken out prior, I wired up the Numato board in stages.  I started out hooking up power feed wires at the right middle relays and working my way counter clockwise.  This yielded the below picture, consisting of all the power feed wires that are to be run on the top side of the board.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-PowerHalf.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-PowerHalf.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/Numato-PowerHalf.jpg)
 
 The next set of wires hooked up were the power feed wires for the lower and lower right relays.  I had to get a little creative in routing of the lower left portion due to cable feed through slots on the case.  This picture is all the power feed wires hooked up.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-PowerFull.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-PowerFull.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/Numato-PowerFull.jpg)
 
 The next step was to begin wiring up the ATV feeds to the "NO" hookup on the relays.  The following picture is of the first two sets of four hooked up.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-AtvPartWired01.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-AtvPartWired01.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/Numato-AtvPartWired01.jpg)
 
 The following pic is 12 Atv power leads hooked up to the top row of relays and 8 on the bottom row.  It looks like wires all over the place but things are actually coming together.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-AtvPartWired02.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-AtvPartWired02.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/Numato-AtvPartWired02.jpg)
 
 The following two pictures of all the power wires and ground in their near final positions and a close up view of the board.  I may trim a few of the wires a few mm or so, but that will be at a later date.
 
@@ -191,7 +191,7 @@ The following two pictures of all the power wires and ground in their near final
 The completed picture of the wiring.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Numato-Finished.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Numato-Finished.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/Numato-Finished.jpg)
 
 ***
 
@@ -208,7 +208,7 @@ I had ordered some smaller [8.8mm heatsink from Amazon](https://www.amazon.com/g
 The result of heatsinks applied to the x96 mini is shown in the below picture:
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/x96mini-heatsinks.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/x96mini-heatsinks.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/x96mini-heatsinks.jpg)
 
 ***
 
@@ -227,7 +227,7 @@ In the end, I ended up putting some risers on the x96 mini and using it as a tem
 Before I put in the ATVs, I needed to install the fans.  The container was not big enough to hold standard sized 120mm computer fans, biggest ones that would fit were 100mm.  There aren't many options, so I settled on a [100mm fan from Amazon](https://www.amazon.com/gp/product/B0781Y87ZT) and also purchased [fan covers from Amazon](https://www.amazon.com/Silver-Metal-Cooling-Finger-Computer/dp/B00NQCNVU0/) to make it less likely other cables to get bound up in the fan.  Install was use the fan as a template, sharpie to mark where cuts were needed and doing the cuts with the Dremel.  I suppose one could try a hole saw, but hard to say how well one would work on plastic.  Fans were installed as seen below.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/AtvStorage-Fans.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/AtvStorage-Fans.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/AtvStorage-Fans.jpg)
 
 With all the fabrication work out of the way, I got to assembling the ATVs into their new home.  M2 risers are the size needed to stack the x96, so I ordered a [variety set from Amazon](https://www.amazon.com/HVAZI-240pcs-Standoffs-Assortment-Male-Female/dp/B07JYSFMRY/).  Playing around with the M2 items, I didn't like the phillips screws provided, as they always felt like they were going to strip, so I purchased some [M2 hex cap screws from Amazon](https://www.amazon.com/gp/product/B07197MQM4/).
 
@@ -238,13 +238,13 @@ Do note that I only used the top two holes on the board.  I don't think I could 
 As I was going to run 32 ATVs, I repeated the process for a second container.  The end product is shown from a few angles.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/AtvStorage01.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/AtvStorage01.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/AtvStorage01.jpg)
 <br><br>
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/AtvStorage02.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/AtvStorage02.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/AtvStorage02.jpg)
 <br><br>
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/AtvStorage03.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/AtvStorage03.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/AtvStorage03.jpg)
 <br><br>
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/AtvStorage04.jpg)
 <br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/AtvStorage04.jpg)
@@ -266,7 +266,7 @@ I made sure everything was going to fit and then secured with some velcro strips
 For a router, I had a Nighthawk X6 laying around the house so I used it.  It was already flashed with Tomato.  As I brought more devices online, I began to have network issues.  I upgraded to an [Asus GT-AC3200](https://www.amazon.com/gp/product/B071DPCKQ6/) and most of the problems went away.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/525DriveBay.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/525DriveBay.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/525DriveBay.jpg)
 
 ***
 
@@ -283,7 +283,7 @@ For the top, I decided to replace the top 230mm fan with 2x [140mm fans from Ama
 For the side, I decided to replace the 230mm fan with 4x [120mm fans from Amazon](https://www.amazon.com/gp/product/B0026ZPFDE/) in order to increase air flow.  I later added [covers from Amazon](https://www.amazon.com/gp/product/B0043SIX4A/) for safety.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/CaseSide.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/CaseSide.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/CaseSide.jpg)
 
 ***
 
@@ -302,17 +302,17 @@ Network cables were all [flat cables from Amazon](https://www.amazon.com/gp/prod
 Before installing the network cables, I tied them together 4in zip ties, as it was easier to do before installation than doing when hooked up.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/NetworkCables01.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/NetworkCables01.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/NetworkCables01.jpg)
 
 The following picture shows what things look like once installed on the top bank of ATVs.  The 3x 140mm fans used as exhaust fans at the top and top back of the case can be observed.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/AtvWiring.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/AtvWiring01.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/AtvWiring01.jpg)
 
 The following picture shows a portion of the network cables hooked into switches.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/Switches01.jpg)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/Switches01.jpg)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/Switches01.jpg)
 
 ***
 
@@ -339,7 +339,7 @@ One hope of this build is that thermals would be improved over stock ATV configu
 The following is a picture to show the numbering of ATVs in the enclosure.  The top bank is 1-16 and the lower bank is 17-32.
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/resized/AtvOrientation.png)
-<br>[Fullsize Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild/fullsize/AtvOrientation.png)
+<br>[Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild/fullsize/AtvOrientation.png)
 
 ***
 
