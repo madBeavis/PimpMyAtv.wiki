@@ -11,6 +11,12 @@ Never forget the axiom of "happy spouse, happy life".  Many tolerate our various
 
 ***
 
+# Videos
+
+There will be no videos on this wiki.  If you desire or need videos, you should reconsider your desire to build a scanner.  This and related wikis have proven wholly sufficient to get people up and running for years now.  They are literally copy and paste of the commands you need to build the scanner.  Can't manage copy and paste, one shouldn't be building a scanner.
+
+***
+
 # Disclaimer
 
 Before you purchase parts for you use, verify that they do fit or will work.  If something is a generic link, for instance the POE adapters, verify what you are buying fits your ATV.  A concerted effort has been made, but there is a wide variety of information.  We thought we knew all ATV barrel connectors used 5v, but were wrong as a majority of them have a 12v power brick.  You are the last line of defense before you press order on your cart.
