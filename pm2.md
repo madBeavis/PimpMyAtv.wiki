@@ -29,7 +29,7 @@ There is a lot you can do with pm2.  Once you have got things running, refer to 
 
 # Controlling logs
 
-pm2 has a modules that can be added to it.  I use [logrotate](https://github.com/keymetrics/pm2-logrotate) to control log files.  I followed the instructions to setup on the prior page.
+pm2 has a modules that can be added to it.  I use [logrotate](https://github.com/keymetrics/pm2-logrotate) to control log files.  I followed the instructions to setup on the prior page.  Install logrotate with `pm2 install pm2-logrotate` command.
 
 I wondered why my VPS disk space used was growing, so I googled and found that pm2 will keep many logs.  It doesn't make much sense to keep many logs in pm2 as I would only be interested in the ones in the respective program.  I used the command `pm2 set pm2-logrotate:max_size 1M` to limit their size and `pm2 set pm2-logrotate:retain 2` to limit their count to 2.
 
