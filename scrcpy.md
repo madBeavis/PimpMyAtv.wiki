@@ -4,6 +4,8 @@ Scrcpy is a program used to monitor and interact with ATVs.  [TeamViewer](www.te
 
 For folks that are on the newer side and setting up ATVs, I have been told to recommended that you use a keyboard, mouse and monitor.  You will also find that a regular mouse connected to the ATV will not interact with pogo, so you need scrcpy anyways.
 
+I only outline the method I use, which is connecting to one ATV at a time.  This is the KISS (keep it simple stupid) approach, if you want to connect to and monitor multiple devices at a time, I will leave it to you to exercise some googlefoo to accomplish such.
+
 # Get the program
 
 The program can be found at their [github](https://github.com/Genymobile/scrcpy).  Scroll down and find the appropriate version for your computer OS, i.e. windows, mac or linux.  You may or may not have to install adb depending on your OS.
@@ -13,8 +15,6 @@ This is one program I generally recommend keeping updated, new versions typicall
 # Usage
 
 The most basic usage is one ATV at a time.  For that I use batch files on my windows laptop and bash files on the mint laptop i run MAD on.  FYI, the program doesn't run well without any options.
-
-You can monitor multiple ATVs at once, but that is a more advanced subject and won't be covered here.
 
 You will need to use adb to connect to the ATV.  The roms come configured for it already, so you just need to issue the appropriate command.
 
