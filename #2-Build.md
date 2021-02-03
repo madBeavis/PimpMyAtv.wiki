@@ -16,10 +16,12 @@ I went with the same Numato 32 channel ethernet relay that I utilized on my firs
 
 Confused on relays?  Refer to [this section](https://github.com/madBeavis/PimpMyAtv/wiki/%231-Build#brains-of-it-all) on my first build description.
 
-# Power Supply & Distribution
+# Power supply & distribution to relay board
 
 As said prior, this build is only tx9s.  Due to this fact, I only utilized a [12v 40a power supply](https://www.amazon.com/gp/product/B077N22T6L/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) for the build.  Given that a tx9s uses about 1a @ 12v, a 40a psu gave me a safety factor of ~1.25 (ignoring fans, relay board and switches) to cover for higher current draw at startup.  I never fire them all up at once anyways, I always stage them up as my internet won't tolerate such shenanigans.
 
 On the power strip/block I used, there is a couple of extra plug receptacles and 2x usb-a ports for power.  This way I can power random 5v atvs or other accessories.
 
 For the fusing/distribution of power, I used the same [fuse blocks](https://www.amazon.com/gp/product/B07HDYQMB5/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) that I did in my prior build.  They work and are reasonably priced.  I utilized a total of 3 blocks for 36 fused power points, so using one each on atv, one for the relay, one for fans and one for switches the total worked out perfectly.
+
+I used 8ga wire to run between the fuse blocks and psu.  From the fuse block to the relay I used 18ga wire for the runs.  Ground wire from the fuse block to atv was also 18ga wire.
