@@ -34,4 +34,10 @@ For the run from relay to atv plug is 18ga wire.  The [plug](https://www.amazon.
 
 I utilized two [24 port Netis switches](https://www.amazon.com/gp/product/B00GNUEBC4/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1), as they are actually more compact than other 16 port switches.  To power these, I used leftover 5.5x2.1 barrel pigtails that I had leftover from my prior build.
 
-I used cat6 flat 2ft ethernet cables to connect the switches to atv and switch.  10ft ethernet is used to connect to my [Asus GT-AC5300](https://www.amazon.com/gp/product/B071DPCKQ6/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) router.
+I used cat6 flat 2ft ethernet cables to connect the switches to atvs and switch.  10ft ethernet is used to connect to my [Asus GT-AC5300](https://www.amazon.com/gp/product/B071DPCKQ6/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) router.
+
+# Layout
+
+So I opened the box from ebay that I got the Corsair case and began laying out parts.  I quickly realized that the drive bays would not work in the same manner as my first build, i.e. placing fuse blocks in 3.5in bays and switches in 5.25in bays.  This left me with putting the relay in the glass compartment of the case.  The fuse blocks, psu and power strip on the closed back side of the case.
+
+In stock form, the area below the motherboard is open.  This wouldn't work, so I ordered a 12in by 12in by 1/8in chunk of plastic to mount the relay upon.  I test fit thing and got things situated how I thought would work.  I then drilled through the holes in the relay board and made another just outside the relay board to facilitate mounting it with 4in zip ties.  With the relay mounted safely to the plastic, I set it in the case and started drilling holes so that I could mount the setup utilizing 4in zip ties.
