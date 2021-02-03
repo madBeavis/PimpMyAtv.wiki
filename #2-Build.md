@@ -36,7 +36,7 @@ I utilized two [24 port Netis switches](https://www.amazon.com/gp/product/B00GNU
 
 I used cat6 flat 2ft ethernet cables to connect the switches to atvs and switch.  10ft ethernet is used to connect to my [Asus GT-AC5300](https://www.amazon.com/gp/product/B071DPCKQ6/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) router.
 
-# Layout
+# Layout of parts
 
 So I opened the box from ebay that I got the Corsair case and began laying out parts.  I quickly realized that the drive bays would not work in the same manner as my first build, i.e. placing fuse blocks in 3.5in bays and switches in 5.25in bays.  This left me with putting the relay in the glass compartment of the case.  The fuse blocks, psu and power strip on the closed back side of the case.
 
