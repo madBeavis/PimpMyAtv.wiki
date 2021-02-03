@@ -7,3 +7,4 @@ As with anything, do your research and verify parts are fit for purpose.  Not mu
 Example items are listed below:
 * [POE switch](https://www.amazon.com/TP-Link-Compliant-Shielded-Optimization-TL-SG1005P/dp/B076HZFY3F/)
 * [POE adapter 5v](https://www.amazon.com/DSLRKIT-Splitter-Ethernet-Compliant-IEEE802-3af/dp/B01DOSOCEE/)
+* [Passive POE adapter](https://www.aliexpress.com/item/4000575451173.html)
