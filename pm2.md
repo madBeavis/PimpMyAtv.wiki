@@ -84,6 +84,10 @@ The following are commands I used to add various programs I run under the manage
 `pm2 start runserver.py --name="rm" --interpreter="python3"`
 1. Poracle
 `pm2 start src/app.js --name poracle`
+1. namefetcher as a cron type job
+`pm2 start name_fetcher.js --name="namefetcher" --cron="0 6 * * *"`
+1. stopwatcher as a cron type job
+`pm2 start stop_watcher.py --name="stopwatcher" --cron="15 6 * * *" --interpreter="python3"`
 
 # Command line parameters
 
