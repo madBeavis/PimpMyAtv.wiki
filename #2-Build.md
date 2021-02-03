@@ -24,4 +24,8 @@ On the power strip/block I used, there is a couple of extra plug receptacles and
 
 For the fusing/distribution of power, I used the same [fuse blocks](https://www.amazon.com/gp/product/B07HDYQMB5/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) that I did in my prior build.  They work and are reasonably priced.  I utilized a total of 3 blocks for 36 fused power points, so using one each on atv, one for the relay, one for fans and one for switches the total worked out perfectly.
 
-I used 8ga wire to run between the fuse blocks and psu.  From the fuse block to the relay I used 18ga wire for the runs.  Ground wire from the fuse block to atv was also 18ga wire.
+I used 8ga wire to run between the fuse blocks and psu.  From the fuse block to the relay I used 18ga wire for the runs.  Ground wire from the fuse block to atv was also 18ga wire and is a single run from fuse block to atv plug.
+
+# Relay board to atvs
+
+For the run from relay to atv plug is 18ga wire.  The [plug](https://www.amazon.com/gp/product/B08DFLHQDY/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) is standard one designed for security cameras.  I used these plugs as they allowed lower guage wire versus the 28ga or so that comes with standard barrel pigtails.
