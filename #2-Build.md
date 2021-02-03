@@ -8,3 +8,18 @@ My scanning desires outgrew the area provided by my [prior build](https://github
 
 I wanted to be able to transport the build to work, so another computer case made sense.  The Rosewill Thor v2 was a decent case, but it encloses everything, so no way to display anything.  I shopped around, found a used [Corsair 680x](https://www.corsair.com/us/en/Categories/Products/Cases/Crystal-Series-680X-RGB-High-Airflow-Tempered-Glass-ATX-Smart-Case/p/CC-9011169-WW) case used on ebay for $150 shipped (minus the rgb garbage) and made an offer for $135 and the gentleman accepted it.
 
+# Relays
+
+Living with atvs not on relays is no way to live.  Before I started this build I had 23 tx9s, some cooled and some not.  I had one that refused to run for more than an hour and a few other problem children that might run for a day.  I got tired of getting up to manually power cycle them.  My prior build only requires manual intervention when the google account shits the bucket or a device fails.
+
+I went with the same Numato 32 channel ethernet relay that I utilized on my first build.  It may be more expensive per relay but it is rock solid and I like the form factor.
+
+Confused on relays?  Refer to [this section](https://github.com/madBeavis/PimpMyAtv/wiki/%231-Build#brains-of-it-all) on my first build description.
+
+# Power Supply & Distribution
+
+As said prior, this build is only tx9s.  Due to this fact, I only utilized a [12v 40a power supply](https://www.amazon.com/gp/product/B077N22T6L/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) for the build.  Given that a tx9s uses about 1a @ 12v, a 40a psu gave me a safety factor of 1.25 to cover for higher current draw at startup.
+
+On the power strip/block I used, there is a couple of extra plug receptacles and 2x usb-a ports for power.  This way I can power random 5v atvs or other accessories.
+
+For the fusing/distribution of power, I used the same [fuse blocks](https://www.amazon.com/gp/product/B07HDYQMB5/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) that I did in my prior build.  They work and are reasonably priced.  I utilized a total of 3 blocks for 36 fused power points, so using one each on atv, one for the relay, one for fans and one for switches the total worked out perfectly.
