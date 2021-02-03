@@ -18,7 +18,7 @@ Confused on relays?  Refer to [this section](https://github.com/madBeavis/PimpMy
 
 # Power Supply & Distribution
 
-As said prior, this build is only tx9s.  Due to this fact, I only utilized a [12v 40a power supply](https://www.amazon.com/gp/product/B077N22T6L/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) for the build.  Given that a tx9s uses about 1a @ 12v, a 40a psu gave me a safety factor of 1.25 to cover for higher current draw at startup.
+As said prior, this build is only tx9s.  Due to this fact, I only utilized a [12v 40a power supply](https://www.amazon.com/gp/product/B077N22T6L/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) for the build.  Given that a tx9s uses about 1a @ 12v, a 40a psu gave me a safety factor of ~1.25 (ignoring fans, relay board and switches) to cover for higher current draw at startup.  I never fire them all up at once anyways, I always stage them up as my internet won't tolerate such shenanigans.
 
 On the power strip/block I used, there is a couple of extra plug receptacles and 2x usb-a ports for power.  This way I can power random 5v atvs or other accessories.
 
