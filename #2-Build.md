@@ -28,4 +28,10 @@ I used 8ga wire to run between the fuse blocks and psu.  From the fuse block to 
 
 # Relay board to atvs
 
-For the run from relay to atv plug is 18ga wire.  The [plug](https://www.amazon.com/gp/product/B08DFLHQDY/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) is standard one designed for security cameras.  I used these plugs as they allowed lower guage wire versus the 28ga or so that comes with standard barrel pigtails.
+For the run from relay to atv plug is 18ga wire.  The [plug](https://www.amazon.com/gp/product/B08DFLHQDY/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) is standard 5.5x2.1 one designed for security cameras.  I used these plugs as they allowed lower guage wire versus the 28ga or so that comes with standard barrel pigtails.
+
+# Networking
+
+I utilized two [24 port Netis switches](https://www.amazon.com/gp/product/B00GNUEBC4/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1), as they are actually more compact than other 16 port switches.  To power these, I used leftover 5.5x2.1 barrel pigtails that I had leftover from my prior build.
+
+I used cat6 flat 2ft ethernet cables to connect the switches to atv and switch.  10ft ethernet is used to connect to my [Asus GT-AC5300](https://www.amazon.com/gp/product/B071DPCKQ6/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) router.
