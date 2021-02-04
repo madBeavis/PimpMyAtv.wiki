@@ -2,7 +2,7 @@ WIP 2021-02-02
 
 # Foreward
 
-My scanning desires outgrew the area provided by my [prior build](https://github.com/madBeavis/PimpMyAtv/wiki/#1-Build).  I had been procuring tx9s s912 atv when the first madrom came out for them and liked their performance.  During early 2020, it became difficult to obtain x96 minis and f1 atvs for a reasonable price. The only logical conclusion was to do the next build with consisting of only tx9s atvs.
+My scanning desires outgrew the area provided by my [prior build](https://github.com/madBeavis/PimpMyAtv/wiki/#1-Build) that utilized x96 mini atvs.  I had been procuring tx9s s912 atv when the first madrom came out for them and liked their performance.  During early 2020, it became difficult to obtain x96 minis and f1 atvs for a reasonable price. The only logical conclusion was to do the next build with consisting of only tx9s atvs.
 
 # Parts - The case
 
