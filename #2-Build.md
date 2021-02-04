@@ -54,3 +54,5 @@ Not much to say here, so I will use pictures to show the progression.
 
 For mounting of cables to case, I used [3/4in cable tie mounts](https://www.amazon.com/gp/product/B07Z79LHJC/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1) and some leftover 1/2 in versions I had from my first build.  Wire and wire bundles secured with 4in zip ties.
 
+For the fan wires, 18ga was used.  I popped off the plastic panel on front of case and mounted a terminal block.  This gave me a hidden spot to have a junction for all the miscellaneous wires and to provide a clean run to the fuse blocks.
+
