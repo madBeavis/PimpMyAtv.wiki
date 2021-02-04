@@ -18,17 +18,17 @@ Confused on relays?  Refer to [this section](https://github.com/madBeavis/PimpMy
 
 # Parts - Power supply & distribution to relay board
 
-As said prior, this build contains only tx9s atvs.  Due to this fact, I only utilized a [12v 40a power supply](https://www.amazon.com/gp/product/B077N22T6L/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) for the build.  Some have used 5v to power the tx9s, but I wanted to provide them with the "as designed" voltage.  Given that a tx9s uses about 1a @ 12v, a 40a psu gave me a safety factor of ~1.25 (ignoring fans, relay board and switches) to cover for higher current draw at startup.  I never fire them all up at once anyways, I always stage them up as my internet won't tolerate such shenanigans.
+As said prior, this build contains only tx9s atvs that came with 12v bricks.  Due to this fact, I utilized a [12v 40a power supply](https://www.amazon.com/gp/product/B077N22T6L/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) for the build.  Some have used 5v to power the tx9s, but I wanted to provide them with the "as designed" voltage.  Given that a tx9s uses about 1a @ 12v, a 40a psu gave me a safety factor of ~1.25 (ignoring fans, relay board and switches) to cover for higher current draw at startup.  I never fire them all up at once anyways, I always stage them up as my internet won't tolerate such shenanigans.
 
-On the power strip/block I used, there is a couple of extra plug receptacles and 2x usb-a ports for power.  This way I can power random 5v atvs or other accessories.
+On the [power strip/block](https://www.amazon.com/gp/product/B08BRFGZVB/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) I used, there are a couple of extra plug receptacles and 3x 2.4a usb-a ports for power.  This way I can power random 5v atvs or other accessories if necessary.
 
-For the fusing/distribution of power, I used the same [fuse blocks](https://www.amazon.com/gp/product/B07HDYQMB5/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) that I did in my prior build.  They work and are reasonably priced.  I utilized a total of 3 blocks for 36 fused power points, so using one each on atv, one for the relay, one for fans and one for switches the total worked out perfectly.
+For the fusing/distribution of power, I used the same [fuse blocks](https://www.amazon.com/gp/product/B07HDYQMB5/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) that I did in my prior build.  They work and are reasonably priced.  I utilized a total of 3 blocks for 36 fused power points, so using one each on atv, one for the relay, one for fans and one for switches the total worked out perfectly.  I used 2a fuses for all besides the board, where I used 3a.
 
-I used 8ga wire to run between the fuse blocks and psu.  From the fuse block to the relay I used 18ga wire for the runs.  Ground wire from the fuse block to atv was also 18ga wire and is a single run from fuse block to atv plug.
+I used 8ga wire to run between the fuse blocks and psu.
 
 # Parts - Relay board to atvs
 
-For the run from relay to atv plug is 18ga wire.  The [plug](https://www.amazon.com/gp/product/B08DFLHQDY/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) is standard 5.5x2.1 one designed for security cameras.  I used these plugs as they allowed lower guage wire versus the 28ga or so that comes with standard barrel pigtails.
+For the run from relay to atv plug is 18ga wire.  The [plug](https://www.amazon.com/gp/product/B08DFLHQDY/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) is standard 5.5x2.1 one designed for security cameras.  I used these plugs as they allowed lower guage wire to minimize voltage drop on the run versus the 28ga or so that comes with standard barrel pigtails.
 
 # Parts - Fan and misc wiring
 
@@ -36,7 +36,7 @@ For the fan wires, 18ga was used.  I popped off the plastic panel on front of ca
 
 # Parts - Networking
 
-I utilized two [24 port Netis switches](https://www.amazon.com/gp/product/B00GNUEBC4/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1), as they are actually more compact than other 16 port switches.  To power these, I used leftover 5.5x2.1 barrel pigtails that I had leftover from my prior build.
+I utilized two [24 port Netis switches](https://www.amazon.com/gp/product/B00GNUEBC4/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1), as they are actually more compact than other 16 port switches.  To power these, I used leftover 5.5x2.1 right angle barrel pigtails that I had leftover from my prior build.
 
 I used cat6 flat 2ft ethernet cables to connect the switches to atvs and switch.  10ft ethernet is used to connect to my [Asus GT-AC5300](https://www.amazon.com/gp/product/B071DPCKQ6/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) router.
 
@@ -46,7 +46,7 @@ So I opened the box from ebay that I got the Corsair case and began laying out p
 
 In stock form, the area below the motherboard is open between the two compartments.  This wouldn't work, so I ordered a 12in by 12in by 1/8in chunk of plastic to mount the relay upon.  I test fit thing and got things situated how I thought would work.  I then drilled through the holes in the relay board and made another just outside the relay board to facilitate mounting it with 4in zip ties.  With the relay mounted safely to the plastic, I set it in the case and started drilling holes so that I could mount the setup utilizing 4in zip ties.
 
-For the fuse blocks, psu and other equipment, I just started putting parts in the closed portion of cabinet and seeing what fit where.  It is as simple as using small amounts of velcro to parts and case, then seeing what fits.  Nothing scientific or fancy, just be sure to give yourself enough room to run wires.
+For the fuse blocks, psu and other equipment, I just started putting parts in the back compartment of cabinet and seeing what fit where.  It is as simple as using small amounts of velcro to parts and case, then seeing what fits.  Nothing scientific or fancy, just be sure to give yourself enough room to run wires.  Once a home is found for a part, use full size chunks of velcro.
 
 Due to the lack of cubby holes in the case (as in case of Thor v2 for first build), there was limited space for placing switches.  They ended up on the back side of motherboard compartment with ports facing to the back.  The added benefit of this position was that I could have something to hide the junction / merger area of the cable runs to atvs.
 
@@ -54,7 +54,7 @@ Due to the lack of cubby holes in the case (as in case of Thor v2 for first buil
 
 Not much to say here, so I will use pictures to show the progression.
 
-18ga wire for the runs from beyond fuse blocks to atvs, with wires groups and contained by [braided sleeves](https://www.amazon.com/gp/product/B07C3HM2PH/ref=ppx_yo_dt_b_asin_title_o05_s02?ie=UTF8&psc=1).  8ga wire from psu to fuse blocks.  PSU to 120v is a cut up old computer cable.
+18ga wire for the runs from beyond fuse blocks to atvs, with wires groups contained by [braided sleeves](https://www.amazon.com/gp/product/B07C3HM2PH/ref=ppx_yo_dt_b_asin_title_o05_s02?ie=UTF8&psc=1).  8ga wire from psu to fuse blocks.  PSU to 120v is a cut up old computer cable.
 
 For mounting of cables to case, I used [3/4in cable tie mounts](https://www.amazon.com/gp/product/B07Z79LHJC/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1) and some leftover 1/2 in versions I had from my first build.  Wire and wire bundles secured with 4in zip ties.
 
