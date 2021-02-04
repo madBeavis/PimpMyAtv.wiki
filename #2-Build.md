@@ -14,7 +14,7 @@ Living with atvs not on relays is no way to live.  Before I started this build I
 
 I went with the same Numato 32 channel ethernet relay that I utilized on my first build.  It may be more expensive per relay but it is rock solid and I like the form factor.
 
-Confused on relays?  Refer to [this section](https://github.com/madBeavis/PimpMyAtv/wiki/%231-Build#brains-of-it-all) on my first build description.
+Confused on relays?  Refer to [this section](https://github.com/madBeavis/PimpMyAtv/wiki/%231-Build#brains-of-it-all) on my first build and my [Standalone Power Relay](https://github.com/madBeavis/PimpMyAtv/wiki/Standalone-Power-Relays) wiki page.
 
 # Parts - Power supply & distribution to relay board
 
