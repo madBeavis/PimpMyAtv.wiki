@@ -179,3 +179,57 @@ Wires hooked up to fuse block #3 (blue to relay, yellow from terminal block)
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210114_214534.jpg)
 <br>
 [fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210114_214534.jpg)
+
+Wires from fuse block #3 to relay
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210114_214548.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210114_214548.jpg)
+
+Wires from fuse block #3 hooked to relay
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210118_143635.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210118_143635.jpg)
+
+Power wires completed in back compartment
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210118_143649.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210118_143649.jpg)
+
+Hooking up some wires for run from relay to atv
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210118_204610.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210118_204610.jpg)
+
+Hooked up all wires for run from relay to atv
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210119_001838.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210119_001838.jpg)
+
+All power and ground wires piled up and ready to run to atvs
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210125_201803.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210125_201803.jpg)
+
+The mess all cleaned up
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210128_020109.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210128_020109.jpg)
+
+Switch #1 installed
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210128_020141.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210128_020141.jpg)
+
+Its alive!
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210129_013423.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210129_013423.jpg)
