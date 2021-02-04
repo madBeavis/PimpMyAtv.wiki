@@ -4,11 +4,11 @@ WIP 2021-02-02
 
 My scanning desires outgrew the area provided by my [prior build](https://github.com/madBeavis/PimpMyAtv/wiki/#1-Build).  I had been procuring tx9s s912 atv when the first madrom came out for them and liked their performance.  During early 2020, it became difficult to obtain x96 minis and f1 atvs for a reasonable price. The only logical conclusion was to do the next build with consisting of only tx9s atvs.
 
-# The case
+# Parts - The case
 
 I wanted to be able to transport the build to work, so another computer case made sense.  The Rosewill Thor v2 was a decent case, but it encloses everything, so no way to display anything.  I shopped around, found a used [Corsair 680x](https://www.corsair.com/us/en/Categories/Products/Cases/Crystal-Series-680X-RGB-High-Airflow-Tempered-Glass-ATX-Smart-Case/p/CC-9011169-WW) case used on ebay for $150 shipped (minus the rgb garbage) and made an offer for $135 and the gentleman accepted it.
 
-# Relays
+# Parts - Relays
 
 Living with atvs not on relays is no way to live.  Before I started this build I had 23 tx9s, some cooled and some not.  I had one that refused to run for more than an hour and a few other problem children that might run for a day.  I got tired of getting up to manually power cycle them.  My prior build only requires manual intervention when the google account shits the bucket or a device fails.
 
@@ -16,7 +16,7 @@ I went with the same Numato 32 channel ethernet relay that I utilized on my firs
 
 Confused on relays?  Refer to [this section](https://github.com/madBeavis/PimpMyAtv/wiki/%231-Build#brains-of-it-all) on my first build description.
 
-# Power supply & distribution to relay board
+# Parts - Power supply & distribution to relay board
 
 As said prior, this build contains only tx9s atvs.  Due to this fact, I only utilized a [12v 40a power supply](https://www.amazon.com/gp/product/B077N22T6L/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) for the build.  Some have used 5v to power the tx9s, but I wanted to provide them with the "as designed" voltage.  Given that a tx9s uses about 1a @ 12v, a 40a psu gave me a safety factor of ~1.25 (ignoring fans, relay board and switches) to cover for higher current draw at startup.  I never fire them all up at once anyways, I always stage them up as my internet won't tolerate such shenanigans.
 
@@ -26,11 +26,11 @@ For the fusing/distribution of power, I used the same [fuse blocks](https://www.
 
 I used 8ga wire to run between the fuse blocks and psu.  From the fuse block to the relay I used 18ga wire for the runs.  Ground wire from the fuse block to atv was also 18ga wire and is a single run from fuse block to atv plug.
 
-# Relay board to atvs
+# Parts - Relay board to atvs
 
 For the run from relay to atv plug is 18ga wire.  The [plug](https://www.amazon.com/gp/product/B08DFLHQDY/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) is standard 5.5x2.1 one designed for security cameras.  I used these plugs as they allowed lower guage wire versus the 28ga or so that comes with standard barrel pigtails.
 
-# Networking
+# Parts - Networking
 
 I utilized two [24 port Netis switches](https://www.amazon.com/gp/product/B00GNUEBC4/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1), as they are actually more compact than other 16 port switches.  To power these, I used leftover 5.5x2.1 barrel pigtails that I had leftover from my prior build.
 
@@ -43,3 +43,14 @@ So I opened the box from ebay that I got the Corsair case and began laying out p
 In stock form, the area below the motherboard is open between the two compartments.  This wouldn't work, so I ordered a 12in by 12in by 1/8in chunk of plastic to mount the relay upon.  I test fit thing and got things situated how I thought would work.  I then drilled through the holes in the relay board and made another just outside the relay board to facilitate mounting it with 4in zip ties.  With the relay mounted safely to the plastic, I set it in the case and started drilling holes so that I could mount the setup utilizing 4in zip ties.
 
 For the fuse blocks, psu and other equipment, I just started putting parts in the closed portion of cabinet and seeing what fit where.  It is as simple as using small amounts of velcro to parts and case, then seeing what fits.  Nothing scientific or fancy, just be sure to give yourself enough room to run wires.
+
+Due to the lack of cubby holes in the case (as in case of Thor v2 for first build), there was limited space for placing switches.  They ended up on the back side of motherboard compartment with ports facing to the back.  The added benefit of this position was that I could have something to hide the junction / merger area of the cable runs to atvs.
+
+# Running wires
+
+Not much to say here, so I will use pictures.  18ga wire for the runs from beyond fuse blocks to atvs, with wires groups and contained by [braided sleeves](https://www.amazon.com/gp/product/B07C3HM2PH/ref=ppx_yo_dt_b_asin_title_o05_s02?ie=UTF8&psc=1).  8ga wire from psu to fuse blocks.  PSU to 120v is a cut up old computer cable.
+
+For mounting of cables to case, I used [3/4in cable tie mounts](https://www.amazon.com/gp/product/B07Z79LHJC/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1) and some leftover 1/2 in versions I had from my first build.
+
+
+
