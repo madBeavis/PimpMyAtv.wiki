@@ -125,3 +125,57 @@ Closeup of psu wiring
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210110_114430.jpg)
 <br>
 [fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210110_114430.jpg)
+
+Hookup wires to feed power from fuse block #1 to relay
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210110_150555.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210110_150555.jpg)
+
+Wires from fuse block #1, from relay compartment side
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210110_150623.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210110_150623.jpg)
+
+The ex-stray kitten named Bubba inspecting my work
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210110_152439.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210110_152439.jpg)
+
+Wires from fuse block #1 connected to relay
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210110_173446.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210110_173446.jpg)
+
+Fan wires run
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210111_192741.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210111_192741.jpg)
+
+Fan wires at terminal block
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210111_192725.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210111_192725.jpg)
+
+Wires from fuse block #2
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210114_191516.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210114_191516.jpg)
+
+Wires from fuse block #2 hooked up to relay
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210114_194650.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210114_194650.jpg)
+
+Wires hooked up to fuse block #3 (blue to relay, yellow from terminal block)
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210114_214534.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210114_214534.jpg)
