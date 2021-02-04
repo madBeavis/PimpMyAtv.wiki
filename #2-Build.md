@@ -71,3 +71,9 @@ Backside compartment of the case
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201021_212820.jpg)
 <br>
 [fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201021_212820.jpg)
+
+The power supply position
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201021_213559.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201021_213559.jpg)
