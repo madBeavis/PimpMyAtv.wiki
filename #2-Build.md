@@ -48,9 +48,9 @@ Due to the lack of cubby holes in the case (as in case of Thor v2 for first buil
 
 # Running wires
 
-Not much to say here, so I will use pictures.  18ga wire for the runs from beyond fuse blocks to atvs, with wires groups and contained by [braided sleeves](https://www.amazon.com/gp/product/B07C3HM2PH/ref=ppx_yo_dt_b_asin_title_o05_s02?ie=UTF8&psc=1).  8ga wire from psu to fuse blocks.  PSU to 120v is a cut up old computer cable.
+Not much to say here, so I will use pictures to show the progression.
 
-For mounting of cables to case, I used [3/4in cable tie mounts](https://www.amazon.com/gp/product/B07Z79LHJC/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1) and some leftover 1/2 in versions I had from my first build.
+18ga wire for the runs from beyond fuse blocks to atvs, with wires groups and contained by [braided sleeves](https://www.amazon.com/gp/product/B07C3HM2PH/ref=ppx_yo_dt_b_asin_title_o05_s02?ie=UTF8&psc=1).  8ga wire from psu to fuse blocks.  PSU to 120v is a cut up old computer cable.
 
-
+For mounting of cables to case, I used [3/4in cable tie mounts](https://www.amazon.com/gp/product/B07Z79LHJC/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1) and some leftover 1/2 in versions I had from my first build.  Wire and wire bundles secured with 4in zip ties.
 
