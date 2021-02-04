@@ -60,8 +60,14 @@ For mounting of cables to case, I used [3/4in cable tie mounts](https://www.amaz
 
 # Pictures
 
-Motherboard side of case which has a glass door
+Motherboard compartment of case which has a glass door
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201021_194440.jpg)
 <br>
 [fullsize](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/TheBuild#2/20201113_215807.jpg)
+
+Backside compartment of the case
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201021_212820.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201021_212820.jpg)
