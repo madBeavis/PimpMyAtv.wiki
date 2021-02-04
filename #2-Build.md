@@ -30,6 +30,10 @@ I used 8ga wire to run between the fuse blocks and psu.  From the fuse block to 
 
 For the run from relay to atv plug is 18ga wire.  The [plug](https://www.amazon.com/gp/product/B08DFLHQDY/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) is standard 5.5x2.1 one designed for security cameras.  I used these plugs as they allowed lower guage wire versus the 28ga or so that comes with standard barrel pigtails.
 
+# Parts - Fan and misc wiring
+
+For the fan wires, 18ga was used.  I popped off the plastic panel on front of case and mounted a terminal block.  This gave me a hidden spot to have a junction for all the miscellaneous wires and to provide a clean run to the fuse blocks.
+
 # Parts - Networking
 
 I utilized two [24 port Netis switches](https://www.amazon.com/gp/product/B00GNUEBC4/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1), as they are actually more compact than other 16 port switches.  To power these, I used leftover 5.5x2.1 barrel pigtails that I had leftover from my prior build.
@@ -54,5 +58,5 @@ Not much to say here, so I will use pictures to show the progression.
 
 For mounting of cables to case, I used [3/4in cable tie mounts](https://www.amazon.com/gp/product/B07Z79LHJC/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1) and some leftover 1/2 in versions I had from my first build.  Wire and wire bundles secured with 4in zip ties.
 
-For the fan wires, 18ga was used.  I popped off the plastic panel on front of case and mounted a terminal block.  This gave me a hidden spot to have a junction for all the miscellaneous wires and to provide a clean run to the fuse blocks.
+
 
