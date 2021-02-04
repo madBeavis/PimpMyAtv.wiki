@@ -77,3 +77,51 @@ The power supply position
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201021_213559.jpg)
 <br>
 [fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201021_213559.jpg)
+
+Positioned fuse block #2
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201021_214220.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201021_214220.jpg)
+
+Positioned fuse block #3
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201021_214224.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201021_214224.jpg)
+
+Fans mounted in relay/mobo compartment
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201113_213713.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201113_213713.jpg)
+
+Position plastic board in relay/mobo compartment
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201113_213743.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201113_213743.jpg)
+
+Position relay onto plastic board in relay/mobo compartment
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201113_215617.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201113_215617.jpg)
+
+Relay mounted on plastic board and secured in relay/mobo compartment
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201114_172139.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201114_172139.jpg)
+
+Roughed in 8ga wires from psu to fuse blocks
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210110_114424.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210110_114424.jpg)
+
+Closeup of psu wiring
+
+![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210110_114430.jpg)
+<br>
+[fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20210110_114430.jpg)
