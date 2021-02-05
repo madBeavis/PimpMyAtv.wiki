@@ -72,7 +72,7 @@ Backside compartment of the case
 <br>
 [fullsize](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201021_212820.jpg)
 
-The power supply position
+The power supply position (only noticed the "ears" were bent after return period, don't care as works and is hidden)
 
 ![](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/TheBuild2/resized/20201021_213559.jpg)
 <br>
