@@ -34,7 +34,7 @@ The link to one of my batch files is [here](https://github.com/madBeavis/PimpMyA
 
 # Problems / Troubleshooting
 
-ATVs aren't exactly highend devices, particularly the s905w based ones.  You will have disconnects and the display will stutter.  Don't be surprised scrcpy gets worse when pogo is in the foreground.  A device may struggle with scrcpy right after flashing, but tends to clear up in time.
+ATVs aren't exactly highend devices, particularly the s905w based ones.  You will have disconnects and the display may stutter or freeze.  Don't be surprised scrcpy gets worse when pogo is in the foreground.  A device may struggle with scrcpy right after flashing, but tends to clear up in time.
 
 If things get wonky and the prior hasn't helped enough, don't be afraid try some of the following troubleshooting steps:
 * `adb kill-server` to restart the adb server on your computer
@@ -44,4 +44,4 @@ If things get wonky and the prior hasn't helped enough, don't be afraid try some
 * Verify your video drivers are up to date
 * Try a different version of scrcpy
 * Did you fix the ip address for your devices?  Hard to connect to something that can change, silly to look at router and if it can't connect to MAD you can't run a job to get ip.  Just fix your ip addresses.
-* if you did not specify -m followed by a value, things won't work.  set a value and try again.
+* if you did not specify -m followed by a value, things won't work.  Set a reasonable value and try again.
