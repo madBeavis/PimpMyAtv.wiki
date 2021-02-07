@@ -4,7 +4,7 @@ Walkers are the orders you give a device on how to operate.  They can do many th
 
 Ever see the movie 50 First Dates?  As much as I hate to admit watching a chickflick, I liked it.  Walkers are best to be treated like someone with zero recall of what happened the day prior once time crosses midnite.  If you haven't seen the movie, treat them like your stupidest cousin when setting out their day, keep the orders simple, in order of time while being concise and explicit.
 
-There are probably other ways to accomplish what I have set forth here.  I like the KISS principle to get data obtained I want/need with the least amount of work on my end in the long run.  If you find yourself thinking about doing anything that violates the KISS principle for walkers, it is probably time to think about more devices or utilizing the MAD addon to increase the quests per hour a worker can accomplish.  I don't use the addon as I use just 10 workers for quests for my ~600 pokestops I scan.  I have 53 ATVs, so 47 mon scanners available to do quest work and 6 strictly on another instance.
+There are probably other ways to accomplish what I have set forth here.  I like the KISS principle to get data obtained I want/need with the least amount of work on my end in the long run.  If you find yourself thinking about doing anything that violates the KISS principle for walkers, it is probably time to think about more devices or utilizing the MAD addon to increase the quests per hour a worker can accomplish.  I don't use the addon as I use just 10 workers for quests for my ~600 pokestops I scan.  I have 56 ATVs, one leveling accts, 47 mon scanners available to do quest work and 8 strictly on another instance.
 
 My thinking may evolve over time and I will keep things up to date.
 
