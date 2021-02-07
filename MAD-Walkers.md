@@ -12,15 +12,15 @@ My thinking may evolve over time and I will keep things up to date.
 
 There are a few things that trip up people repeatedly and generally should be avoided.  The following are some examples and general guidelines for how I choose to setup walkers:
 1. Do not cross midnite, such as have a period of 23:00-01:00.  This is one things that many people having issues with walkers insist on doing.  Just like chubby chasers.  You have a friend that chooses to do it, even though it flies in the face of reason and common sense.  They only make good wingmen, don't be that guy.
-1. A busy worker is a happy worker, make sure they always have something to do
+1. A busy worker is a happy worker, make sure they always have something to do at all times
 1. Start your walker's day at 00:00
 1. End you walker's day at 23:59
-1. Avoid the explicit idle mode, historically sometimes it works, sometimes it doesn't.  Better to just have them do invasions or mons.
+1. Avoid the explicit idle mode, historically sometimes it works, sometimes it doesn't.  Better to just have them do invasions, raids or mons.
 1. Basically, treat them like your retarded cousin.  Outsmarting him doesn't work if there isn't something to outsmart, so keep things simple.
 1. I don't repeat areas in same walker.  I make up dummy ones that are exact copies for areas if you need to do such.
 1. Build in redundancy to questing, which is outlined further
-1. Stay aware of quest rewards.  Some will come up once in a while that get completed before MAD will clean on the usual spin 3 stops and cleanup quests.  I got bit by that in Oct 2020 and had to cleanup my workers manually, so I just left my quest areas on cleanup after every spin.  I lose efficiency, but I don't have to worry about troublesome quests.
-
+1. As of 2021, PD will clean out your quests for you.
+1. Historic Note: Stay aware of quest rewards.  Some will come up once in a while that get completed before MAD will clean on the usual spin 3 stops and cleanup quests.  I got bit by that in Oct 2020 and had to cleanup my workers manually, so I just left my quest areas on cleanup after every spin.  I lose efficiency, but I don't have to worry about troublesome quests.  
 # An example walker scenario
 
 It is probably easiest to start with an example from my quest scanning walkers.  Let's just say I run 10 walkers to scan quests, starting with suburb/outer areas for an hour starting at 1am, move to inner areas until quests starting at 2am and monsters the remainder of the day.
