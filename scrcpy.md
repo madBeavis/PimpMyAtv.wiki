@@ -1,6 +1,8 @@
 # Foreward
 
-Scrcpy is a program used to monitor and interact with ATVs.  [TeamViewer](www.teamviewer.com) is an alternative that has been discussed, but I don't use it so can't comment or advise further.  The same goes for [AirDroid](https://www.airdroid.com).
+Scrcpy is a program used to monitor and interact with ATVs.  It is a program you run on your PC.  Beyond having ADB setup on your device (madroms for ATVs come with this on), nothing else is required or installed on the device.
+
+[TeamViewer](www.teamviewer.com) is an alternative that has been discussed, but I have never used it so can't comment or advise further.  The same goes for [AirDroid](https://www.airdroid.com).
 
 For folks that are on the newer side and setting up ATVs, I have been told to recommended that you use a keyboard, mouse and monitor.  You will also find that a regular mouse connected to the ATV will not interact with pogo, so you need scrcpy anyways.
 
