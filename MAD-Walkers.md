@@ -25,6 +25,13 @@ There are a few things that trip up people repeatedly and generally should be av
 
 It is probably easiest to start with an example from my quest scanning walkers.  Let's just say I run 10 walkers to scan quests, starting with suburb/outer areas for an hour starting at 1am, move to inner areas until quests starting at 2am and monsters the remainder of the day.
 
+Notes on quests:
+1. Not all stops reset at the same time
+1. Daylight savings time will change when they reset
+1. The latest quests reset for stops is 2am
+1. Only scan areas you care about starting at 2am
+1. Have a "scan poi" in your worker quest stack and have end users of data do the same
+
 Workers:
 1. 10 workers for quests
 
