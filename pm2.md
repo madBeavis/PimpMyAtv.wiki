@@ -89,7 +89,7 @@ The following are commands I used to add various programs I run under the manage
    * for this example, only stopwatcher will be covered for the sake of brevity
    * setup stopwatcher to run on pm2
      * `pm2 start stop_watcher.py --name="stopwatcher" --interpreter="python3"`
-   * make a bash file to restart the pm2 for stopwatcher, i.e. `pm2 start stopwatcher`
+   * make a bash file to restart the pm2 for stopwatcher, i.e. executes the command `pm2 start stopwatcher`
    * make a crontab to run the bash file on the interval you desire
 
 # Command line parameters
