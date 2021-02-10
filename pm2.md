@@ -84,6 +84,8 @@ The following are commands I used to add various programs I run under the manage
 `pm2 start runserver.py --name="rm" --interpreter="python3"`
 1. Poracle
 `pm2 start src/app.js --name poracle`
+1. namefetcher and stopwatcher
+  *. ata
 
 # Command line parameters
 
