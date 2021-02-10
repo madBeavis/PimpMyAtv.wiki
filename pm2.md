@@ -85,7 +85,12 @@ The following are commands I used to add various programs I run under the manage
 1. Poracle
 `pm2 start src/app.js --name poracle`
 1. namefetcher and stopwatcher
-  *. ata
+   * pm2 does not handle programs that exit on completion very well, so you have to take alternative methods
+   * for this example, only stopwatcher will be covered for the sake of brevity
+   * setup stopwatcher to run on pm2
+     * `pm2 start stop_watcher.py --name="stopwatcher" --interpreter="python3"`
+   * make a bash file to restart the pm2 for stopwatcher, i.e. `pm2 start stopwatcher`
+   * make a crontab to run the bash file on the interval you desire
 
 # Command line parameters
 
