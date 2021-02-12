@@ -64,12 +64,18 @@ The following are tips/tricks/commands that I use often:
 
 Before I add programs to pm2, I always run them as normal to verify they are operational.
 
-The following are commands I used to add various programs I run under the management umbrella of pm2.  All programs are started from their appropriate directories.  The commands are as follows:
+The following are commands I used to add various programs I run under the management umbrella of pm2.  All programs are started from their appropriate directories.  For what I have done on mine, there is no need to do complicated paths and cd commands to setup the pm2 task, i.e. `pm2 start --name MADMIN "cd /path/to/mad/ && /path/to/venv/bin/python3 /path/to/mad/start.py" -u mad --hp /home/mad/`.  Simply `cd MAD` and to the below command for adding mad there.
 
-1. MAD
+Don't know what a virtual environment is?  Exercise some googlefu and thou shall find plenty of answers.  Some examples are using venv and some not just to spice things up, mix and match as necessary.  One may ask why my RocketMAD doesn't use a venv.  It is on my vps, not on scanner and the pa instance there uses a venv, so not technically needed.
+
+The examples are as follows:
+
+1. MAD without venv
 `pm2 start start.py --name="mad" --interpreter="python3"`
 1. MAD using venv
 `pm2 start start.py --name="mad-venv" --interpreter="/path/to/your_mad_venv/bin/python3"`
+1. hypothetical instance of MAD that gets restarted at midnite (do note that it only restarts a running app)
+`pm2 start start.py --name="mad-special" --interpreter="/path/to/your_mad-special_venv/bin/python3" --cron="0 0 * * *"`
 1. Pokealarm
    * Python2.7 `pm2 start start_pokealarm.py --name="pa" --interpreter="python"`
    * Python3 `pm2 start start_pokealarm.py --name="pa" --interpreter="/path/to/your_pa_venv/bin/python3"`
@@ -84,14 +90,13 @@ The following are commands I used to add various programs I run under the manage
 `pm2 start runserver.py --name="rm" --interpreter="python3"`
 1. Poracle
 `pm2 start src/app.js --name poracle`
-1. namefetcher and stopwatcher
-   * pm2 does not handle programs that exit on completion very well, so you have to take alternative methods
-   * for this example, only stopwatcher will be covered for the sake of brevity
+1. namefetcher and stopwatcher using pm2, mostly as an academic exercise.  you could do the same with just cron by itself, so i will give the example here and let you make the decision.
+   * pm2 does not handle programs that exit on completion, so you have to take alternative methods.  neither are programs that run continuously like mad/pa/rocketmad.
+   * for this example, only stopwatcher will be covered for the sake of brevity.
    * setup stopwatcher to run on pm2
      * `pm2 start stop_watcher.py --name="stopwatcher" --interpreter="python3"`
    * make a bash file to restart the pm2 for stopwatcher, i.e. executes the command `pm2 start stopwatcher`
    * make a crontab to run the bash file on the interval you desire
-
-# Command line parameters
-
+   * do the same for namefetcher
+1. Command line parameters
 `pm2 start start.py -v` will not work.  You must add debug option by adding the parameter to the above command: `pm2 start start.py -node-args="-v"`
