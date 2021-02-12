@@ -2,7 +2,7 @@ WIP - Work in progress
 
 # Foreward
 
-Running MAD and its associated apps 24/7/365 is a challenge, so why not use some software to make your life easier.  I run it on my local MAD scanning laptop and on my VPS.  Things just run, get restarted as needed and startup on boot.  None of this "my map doens't work" because I didn't remember to get RocketMAD going, but I tell them "I will look when I get home and see you next Tuesday" while I grumble to myself they should just do their own scanner if they weren't such a bish.
+Running MAD and its associated apps 24/7/365 is a challenge, so why not use some software to make your life easier.  I run it on my local MAD scanning laptop and on my VPS.  Things just run, get restarted as needed and startup on boot.  None of this "my map doens't work" because I didn't remember to get RocketMAD going, but I tell them "I will look when I get home and btw see you next Tuesday" while I grumble to myself they should just do their own scanner if they weren't such a whinging bish.
 
 You can run MAD as a service, but that seems overly complicated compared to alternatives.  I have to go through major hoops just to find and remember, let alone restart my daemon that runs my SSH tunnel.  If something goes wrong, I usually just reboot as it is quicker instead of finding/starting/stopping/troubleshooting the daemon.
 
@@ -17,15 +17,16 @@ Advantages:
 1. Programs can be setup to restart with the operating system
 1. Updates to programs follow a familiar and simple workflow
 1. When processes crash, they get restarted
+1. Far more reliable than using ssh to run programs such as MAD.  Using ssh from home to VPS to operate MAD dies when the connection dies.  Don't be that guy/girl/whatever. 
 
 Disadvantages:
-1.  I often type pms instead of pm2.  As in real life, linux gets angry and spits back at me to express its displeasure with my insolence.
+1.  On occasion I type pms instead of pm2.  Edits - I have been directed that the first rule of a club is to not talk about said club.  Probably not worth figuring out if it is psychological projection or something freudian...
 
 # Installation of pm2
 
-Installation of pm2 is easy, done with the following [directions](https://www.npmjs.com/package/pm2).  I will assume that you have npm already, since it is required for programs associated with MAD.
+Installation of pm2 is easy, done with the following [directions](https://www.npmjs.com/package/pm2).  I will assume that you have an appropriate version of npm already, since it is required for programs associated with MAD.
 
-There is a lot you can do with pm2.  Once you have got things running, refer to the [pm2 page](https://www.npmjs.com/package/pm2) and/or the following [quick start](https://pm2.keymetrics.io/docs/usage/quick-start/) for anything beyond the basics described here.
+There is a lot you can do with pm2.  Once you have got things installed, one can refer to the [pm2 page](https://www.npmjs.com/package/pm2) and/or the following [quick start](https://pm2.keymetrics.io/docs/usage/quick-start/) for anything beyond the basics described here.
 
 # Controlling logs
 
@@ -62,7 +63,7 @@ The following are tips/tricks/commands that I use often:
 
 # Various programs associated with MAD
 
-Before I add programs to pm2, I always run them as normal to verify they are operational.
+Before I add programs to pm2, I always run them as normal to verify they are operational and functioning as intended.
 
 The following are commands I used to add various programs I run under the management umbrella of pm2.  All programs are started from their appropriate directories.  For what I have done on mine, there is no need to do complicated paths and cd commands to setup the pm2 task, i.e. `pm2 start --name MADMIN "cd /path/to/mad/ && /path/to/venv/bin/python3 /path/to/mad/start.py" -u mad --hp /home/mad/`.  Simply `cd MAD` and to the below command for adding mad there.
 
@@ -99,4 +100,4 @@ The examples are as follows:
    * make a crontab to run the bash file on the interval you desire
    * do the same for namefetcher
 1. Command line parameters
-`pm2 start start.py -v` will not work.  You must add debug option by adding the parameter to the above command: `pm2 start start.py -node-args="-v"`
+For example, `pm2 start start.py -v` will not work.  You must add debug option by adding the parameter to the above command: `pm2 start start.py -node-args="-v"`.  Admittedly this is a silly command to do with pm2 and mad, but at least one most should recognize the command.
