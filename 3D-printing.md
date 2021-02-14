@@ -6,6 +6,8 @@ When you get to the stl files on github, right click on the "download" button an
 
 The preferred method for you to present your designs is Thingiverse, which allows you more ability to document and store files.  Then I will link into your page from this wiki.  Message me with details when you have them.
 
+If feel you have a design that should be here, send me a Discord message.
+
 The following is what has been posted regarding models that have been shared on Discord, Thingiverse or by direct message:
 
 tx9s:
