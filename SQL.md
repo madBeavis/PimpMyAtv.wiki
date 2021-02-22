@@ -1,12 +1,12 @@
 # Foreward
 
-WORK-IN-PROGRESS
+The [MAD wiki](https://mad-docs.readthedocs.io/en/latest/) says to use MariaDB, so please do such.  MariaDB is a fork of mysql that shares many similarities, but there are some differences you may encounter once you dig deeper into things.
 
-Interacting with the command line MySql (or MariaDB) database through the command line is not for everyone.  Some experienced folks may like it, but it is definitely not ideal for newcomers or the lazy folks like me.
+Interacting with the database through the command line is not for everyone.  Some experienced folks may like it, but it is definitely not ideal for newcomers or the lazy folks like me.
 
 This write up is not about specifics, but will point you in the right direction via some googling to get things running efficiently for you.
 
-You should know which database server that you use to run MAD on, i.e. MySql or MariaDB.  Your google searches will have to be adjusted accordingly.  I will assume you have a running database.  I will refer to MySql throughout the remainder of the document.
+You should know which database server that you use to run MAD on, i.e.MariaDB.  Your google searches will have to be adjusted accordingly.  I will assume you have a running database.
 
 # Setups
 
