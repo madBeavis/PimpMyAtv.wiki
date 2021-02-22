@@ -32,7 +32,7 @@ I will also assume that you have looked into a firewall, whether it be iptables,
 
 Out of the box, MySql only allows connections from localhost.  Get it setup by googling something along the lines of `allow remote mysql connections`.  You will need to edit some config files and setup your usernames properly.
 
-Take your time reading how to harden your setup, you never know who will try to hack your VPS.  Leaving your standard mysql port of 3306 open to the public would not be a good idea.  You can setup users in mysql to only work from certain ip addresses, which is fine if you are accessing your vps from a static ip address.  For a dirty workaround on using a floating ip is as follows: normally use ufw to block 3306, disable it to do your edits and then enable ufw.
+Take your time reading how to harden your setup, you never know who will try to hack your VPS.  Leaving your standard mysql port of 3306 open to the public while allowing the user 'root' access from any ip would not be a good idea.  You can setup users in mysql to only work from certain ip addresses, which is fine if you are accessing your vps from a static ip address.  For a dirty workaround on using a floating ip is as follows: normally use ufw to block 3306, disable it to do your edits and then enable ufw.
 
 # Using HeidiSQL examples
 
