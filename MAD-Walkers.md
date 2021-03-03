@@ -46,7 +46,7 @@ Walker areas:
 The general entries and rational are as follows:
 
 1. 00:00-01:00  I stage up my workers with a raid/invasion area in the suburb that they will scan stops in the next walkerarea.
-   1. I was having trouble with quests not getting done before 2am when starting transitting to area at 1am.  I determined from watching the worker that they were wasting much time with cooldowns (wait time before interaction to spin stop) when going to the area.
+   1. I was having trouble with quests not getting done before 2am when starting transiting to area at 1am.  I determined from watching the worker that they were wasting much time with cooldowns (wait time before interaction to spin first stop) when going to the area.
    1. I don't give two shits about the data coming from this entry and the cooldown must be respected, so I choose to waste the time doing nothing that harms the data procurement
    1. Set them to raid mode with stops to just collect invasion info due to being in the night
 1. 01:00-02:00  Workers 1, 2 & 3 are assigned to area S1.  Workers 4, 5 & 6 are assigned to area S2.  Workers 7 & 8 are assigned to S3.  Workers 9 & 10 are assigned to S4.  I assigned 3 workers to the two biggest areas and 2 workers to the smaller areas.
