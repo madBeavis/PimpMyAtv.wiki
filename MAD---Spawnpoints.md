@@ -181,3 +181,5 @@ The following are random scanning things that come up for newer users but don't 
    * Shutdown MAD
    * Empty table trs_status
    * Restart MAD
+1. Monster times left values are about 3 minutes when they are found
+   * You obviously didn't read this and you don't know the tth for the spawnspot(s)
