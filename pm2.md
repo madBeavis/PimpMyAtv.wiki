@@ -95,7 +95,7 @@ The examples are as follows:
    * pm2 does not handle programs that exit on completion, so you have to take alternative methods.  neither are programs that run continuously like mad/pa/rocketmad.
    * for this example, only stopwatcher will be covered for the sake of brevity.
    * setup stopwatcher to run on pm2
-     * `pm2 start stop_watcher.py --name="stopwatcher" --interpreter="python3"`
+     * `pm2 start stop_watcher.py --name="stopwatcher" --interpreter="python3"  --no-autorestart`
    * make a bash file to restart the pm2 for stopwatcher, i.e. executes the command `pm2 start stopwatcher`
    * make a crontab to run the bash file on the interval you desire
    * do the same for namefetcher
