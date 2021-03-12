@@ -100,4 +100,4 @@ The examples are as follows:
    * make a crontab to run the bash file on the interval you desire
    * do the same for namefetcher
 1. Command line parameters
-For example, `pm2 start start.py -v` will not work.  You must add debug option by adding the parameter to the above command: `pm2 start start.py -node-args="-v"`.  Admittedly this is a silly command to do with pm2 and mad, but at least one most should recognize the command.
+For example, `pm2 start start.py -v` will not work.  You must add debug option by adding the parameter to the above command: `pm2 start start.py -node-args="-v" --interpreter="python3"`.  Admittedly this is a silly command to do with pm2 and mad, but at least one most should recognize the command.
