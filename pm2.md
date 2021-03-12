@@ -30,17 +30,17 @@ There is a lot you can do with pm2.  Once you have got things installed, one can
 
 # Controlling logs
 
-pm2 has a modules that can be added to it.  I use [logrotate](https://github.com/keymetrics/pm2-logrotate) to control log files.  I followed the instructions to setup on the prior page.  Install logrotate with `pm2 install pm2-logrotate` command.
+pm2 has a few modules that can be added to it.  I use [logrotate](https://github.com/keymetrics/pm2-logrotate) to control log files.  I followed the instructions to setup on the prior page.
 
 I wondered why my VPS disk space used was growing, so I googled and found that pm2 will keep many logs.  It doesn't make much sense to keep many logs in pm2 as I would only be interested in the ones in the respective program.  I used the command `pm2 set pm2-logrotate:max_size 1M` to limit their size and `pm2 set pm2-logrotate:retain 2` to limit their count to 2.
 
 # Setting up MAD
 
-Switch to your MAD directory.  Go ahead a git pull and update requirements.  Add MAD to pm2 by issing the following command: `pm2 start start.py --name="mad" --interpreter="python3"`
+Switch to your MAD directory.  Go ahead a git pull and update requirements.  Add MAD to pm2 by issuing the following command: `pm2 start start.py --name="mad" --interpreter="python3"`
 
 # Persisting settings
 
-You must do a few things to get pm2 to persist processes across reboots.  One you get things the way you like, go ahead and do `pm2 save` to save your process list.  To get things working at startup, use the command `pm2 startup` to generate a startup script and follow the directions.  Use some googlefoo if you run into further issues.  If you update processes, don't forget to save them.
+You must do a few things to get pm2 to persist processes across reboots.  Once you get things the way you like, go ahead and do `pm2 save` to save your process list.  To get things working at startup, use the command `pm2 startup` to generate a startup script and follow the directions.  Use some googlefoo if you run into further issues.  If you update processes, don't forget to save them.
 
 # Updating MAD
 
