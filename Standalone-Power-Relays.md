@@ -38,8 +38,8 @@ Do your homework prior to purchasing as these are entering the realm of advanced
 * Expansion beyond standard GPIO count for Pi, things get more complicated.  One can do 200+ ATV setup off of a Hi-Link or Numato setup with multiple board, things would get interesting fast on a Pi setup.
 
 # Home Automation Relays
-* Theoretically it is possible to use whatever relays you want, as long as you can figure it out.  Plenty of options, but many lack reasonably useful documentation, that is if you can find it.  If you love tinkering and willing to put in the work yourself, by all means try it.  If you are looking for more of an out of the box solution, consider other options, as  you will likely be on your own.
-* Example products used by MAD users:
+* Theoretically it is possible to use whatever relays you want, as long as you can figure it out.  Plenty of options, but many lack reasonably useful documentation, that is if you can find it.  If you love tinkering and willing to put in the work yourself, by all means try it.  If you are looking for more of an out of the box solution, consider other options, as  you will likely be on your own.  So do your homework.
+* Example products that could be considered:
   * https://www.amazon.com/gp/product/B08J6KHXNM/
   * https://www.amazon.com/dp/B07QM546BC/
 
