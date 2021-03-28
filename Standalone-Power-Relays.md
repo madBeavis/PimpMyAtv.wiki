@@ -41,6 +41,7 @@ Do your homework prior to purchasing as these are entering the realm of advanced
 * Theoretically it is possible to use whatever relays you want, as long as you can figure it out.  Plenty of options, but many lack reasonably useful documentation, that is if you can find it.  If you love tinkering and willing to put in the work yourself, by all means try it.  If you are looking for more of an out of the box solution, consider other options, as  you will likely be on your own.
 * Example products used by MAD users:
   * https://www.amazon.com/gp/product/B08J6KHXNM/
+  * https://www.amazon.com/dp/B07QM546BC/
 
 # APC Rack PDU
 While not a relay, the [APC PDU](https://www.apc.com/shop/us/en/products/Rack-PDU-Switched-2U-30A-120V-16-5-20/P-AP7902) can individually control power to the outlets.  They are available in 8, [16](https://www.ebay.com/itm/APC-AP7902-Switched-Rack-PDU-120VAC-24A-50-60-Hz-16A-Max-per-Outlet-/373410677505) and [24](https://www.ebay.com/itm/APC-AP7932-24-Outlet-Rack-PDU-Power-Distribution-Unit-120V-30A-/274628820644) port configurations and while discontinued by the manufacturer, they can be found on [ebay](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2334524.m570.l1313&_nkw=apc+pdu).
