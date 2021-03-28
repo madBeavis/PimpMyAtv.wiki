@@ -36,6 +36,11 @@ Do your homework prior to purchasing as these are entering the realm of advanced
 * Plenty of other examples found via googling.  Seems like a lot of tinkering from my perspective compared to near plug and play you get from the Numato and Hi-Link setups, but if that is your thing I can't stop you.
 * Expansion beyond standard GPIO count for Pi, things get more complicated.  One can do 200+ ATV setup off of a Hi-Link or Numato setup with multiple board, things would get interesting fast on a Pi setup.
 
+# Home Automation Relays
+* Theoretically it is possible to use whatever relays you want, as long as you can figure it out.  Plenty of options, but many lack reasonable documentation.  If you love tinkering, by all means try it.  If you are looking for more of an out of the box solution, consider other options, as  you will likely be on your own.
+* Example products used by MAD users:
+  * https://www.amazon.com/gp/product/B08J6KHXNM/
+
 # APC Rack PDU
 While not a relay, the [APC PDU](https://www.apc.com/shop/us/en/products/Rack-PDU-Switched-2U-30A-120V-16-5-20/P-AP7902) can individually control power to the outlets.  They are available in 8, [16](https://www.ebay.com/itm/APC-AP7902-Switched-Rack-PDU-120VAC-24A-50-60-Hz-16A-Max-per-Outlet-/373410677505) and [24](https://www.ebay.com/itm/APC-AP7932-24-Outlet-Rack-PDU-Power-Distribution-Unit-120V-30A-/274628820644) port configurations and while discontinued by the manufacturer, they can be found on [ebay](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2334524.m570.l1313&_nkw=apc+pdu).
 ***
