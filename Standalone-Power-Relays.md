@@ -32,12 +32,13 @@ Do your homework prior to purchasing as these are entering the realm of advanced
 * Could replicate with a similar setup using Raspberry Pi
 
 # Raspberry Pi
+* Several folks have used for their MAD setups, ask in the appropriate Discord channels
 * Using GPIO - Not an ATV example, but one could easily adapt [this](https://www.electronicshub.org/control-a-relay-using-raspberry-pi/) to work for ATV
 * Plenty of other examples found via googling.  Seems like a lot of tinkering from my perspective compared to near plug and play you get from the Numato and Hi-Link setups, but if that is your thing I can't stop you.
 * Expansion beyond standard GPIO count for Pi, things get more complicated.  One can do 200+ ATV setup off of a Hi-Link or Numato setup with multiple board, things would get interesting fast on a Pi setup.
 
 # Home Automation Relays
-* Theoretically it is possible to use whatever relays you want, as long as you can figure it out.  Plenty of options, but many lack reasonable documentation.  If you love tinkering, by all means try it.  If you are looking for more of an out of the box solution, consider other options, as  you will likely be on your own.
+* Theoretically it is possible to use whatever relays you want, as long as you can figure it out.  Plenty of options, but many lack reasonably useful documentation, that is if you can find it.  If you love tinkering and willing to put in the work yourself, by all means try it.  If you are looking for more of an out of the box solution, consider other options, as  you will likely be on your own.
 * Example products used by MAD users:
   * https://www.amazon.com/gp/product/B08J6KHXNM/
 
