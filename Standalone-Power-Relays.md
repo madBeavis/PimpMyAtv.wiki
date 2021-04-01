@@ -69,7 +69,7 @@ For those of you that run a VPS solution and house ATVs at other locations, the 
 
 If you are new to relays or don't quite understand how one would wire the parts up for a MAD setup, this section is for you.  Read along while referencing the picture.
 
-![Very Basic Relay Wiring](https://github.com/madBeavis/PimpMyAtv/blob/Pictures/Atv/BasicRelaySetup12v-01.jpg)
+![Very Basic Relay Wiring](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Atv/BasicRelaySetup12v-01.jpg)
 <br>
 [Fullsize Picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Atv/BasicRelaySetup12v-01.jpg)
 
