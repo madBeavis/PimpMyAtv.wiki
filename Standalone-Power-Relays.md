@@ -76,20 +76,20 @@ If you are new to relays or don't quite understand how one would wire the parts 
 The picture is a basic 12v only relay setup one could use for say a tx9s setup with minimal wiring.  Hopefully this illustrate how things are hooked up with as few components as possible with the goal to make things simple to comprehend.  A fellow member of MAD had wanted to get some relays for his ATVs, so I whipped this physical demo setup up to show him how it was done in about 30 minutes in the hope that it would also help others in the future.  It is not production ready, but is done for illustrative purposes to show folks how a relay setup can be done.  The components are as follows:
 
 1. Upper right shiny box - 12v 40a power supply unit aka PSU
-2. Middle upper - Hi-Link 12v ethernet relay board with 16 relays
+2. Middle upper - Hi-Link clone 12v ethernet relay board with 16 relays
    * I did not put the ethernet add-on board on it to keep things simpler
    * 12v refers to what voltage you feed into the logic and/or relay activation
-   * For this example, I would also be using 12v to feed power to the ATV.  You can put a range into the relays within board specs.
+   * For this example, I would also be using 12v to feed power to the ATV.  You can put a range of voltages into the relays, of course within board specifications defined in the manual.
 3. Middle lower - 12 hookup fuse/distribution block
 4. Left - tx9s atv
 
 The wiring of how things are hooked up as follows, going from the PSU to the ATV.  I did not have enough colors of wires as I figured, but I think the quantity I had available will suffice.  I would also not use such small gauge wiring from the PSU to fuse block, but I think the 18 gauge I used will suffice for the purpose of this exercise.  The wiring description is as follows:
 
-1. 120v (or local wall power) to PSU - black wire that feeds into the PSU, right 3 terminals
+1. 120v (or local wall power) to PSU - black wire that feeds into the PSU
    * Standard computer power cord with female end cut off
-   * These PSU don't come with manuals, but there are small diagrams on the end of the PSU above the terminal strip that outline what their individual functions are
+   * These PSU don't come with manuals, but there are small diagrams on the end of the PSU above the terminal strip that outline what their individual functions are.  Check and double check prior to providing the PSU power.
    * for the USA 120v = ground - green / neutral - white / hot - black
-   * refer to directions on the internet how to hook up to your local power standard
+   * refer to directions on the internet how to hook up to your specific local power standard
 2. PSU to fuse block
    * red is positive 12v - this PSU has 3x positive hookups, which are the left ones on the PSU terminal strip
    * black is ground - this PSU has 3x ground hookups, the middle ones on the terminal strip
@@ -103,7 +103,7 @@ The wiring of how things are hooked up as follows, going from the PSU to the ATV
 4. Fuse block to individual relay feed
    * White wire provides 12v to the relay we are using
 5. Relay to ATV
-   * Blue wire is hooked to NC on the relay and positive input on the barrel connector (inside portion of barrel)
+   * Blue wire is hooked to NO (normally open) on the relay and positive input on the barrel connector (inside portion of barrel)
 6. Fuse block to ATV
    * Yellow wire is hooked to negative on the fuse block and negative on the barrel connector (outside portion of barrel)
-7. Barrel connector plugs into ATV
+7. Barrel connector plugs into ATV, with positive on the inside of barrel and negative on the outside
