@@ -7,7 +7,7 @@ Do your homework prior to purchasing as these are entering the realm of advanced
 # Namuto
 * Build outline of my [build](https://github.com/madBeavis/PimpMyAtv/wiki/The-Build)
 * [32 channel ethernet relay](https://numato.com/product/32-channel-ethernet-relay-module)
-  * The one I used operates through telnet over TCP/IP, Numato makes other options
+  * The one I used operates through telnet over TCP/IP, Numato makes other options for interface with board
   * Programming examples in several languages.  Look through others as the python one seems lacking compared to others.
   * Numato has its own program that is a basic home control type one, called Rhea, basic on/off functionality.
 * [Python scripts](https://github.com/madBeavis/PimpMyAtv/blob/master/numato/)
