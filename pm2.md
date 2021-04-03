@@ -91,6 +91,8 @@ The examples are as follows:
 `pm2 start runserver.py --name="rm" --interpreter="python3"`
 1. Poracle
 `pm2 start src/app.js --name poracle`
+1. MADevice
+`pm2 start main.py --name="MADevice" --interpreter="/path/to/your_pa-pvp_venv/bin/python3"`
 1. namefetcher and stopwatcher using pm2, mostly as an academic exercise.  you could do the same with just cron by itself, so i will give the example here and let you make the decision.
    * pm2 does not handle programs that exit on completion, so you have to take alternative methods.  neither are programs that run continuously like mad/pa/rocketmad.
    * for this example, only stopwatcher will be covered for the sake of brevity.
