@@ -30,7 +30,8 @@ x96 mini:
 * DexterKo
   * 6x x96 mini side stand - [Discord pics](https://discordapp.com/channels/465247740553592832/590787129458688000/759500009724313650) / [Discord stl](https://discordapp.com/channels/465247740553592832/590787129458688000/759502798768963594)
   * [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/DexterKo%20--%20AshMap_Toolkit_v24_x96mini_6x-sidestand.stl)
-
+* Snoopy
+  * [Thingiverse](https://www.thingiverse.com/thing:4600242)
 a95x f1:
 * RagingRectangle
   * Stand for tx9s & a95x f1 - [Thingiverse](https://www.thingiverse.com/thing:4629713)
