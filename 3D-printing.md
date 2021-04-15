@@ -25,6 +25,7 @@ tx9s:
 
 x96 mini:
 * G3neral
+  * Holder - [Discord](https://discord.com/channels/465247740553592832/590787129458688000/832312191561498687) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/G3neral%20--%20x96_holder.stl)
   * Two x96 mini designs - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/680120433131126828) / [Wiki](https://github.com/madBeavis/PimpMyAtv/tree/master/Files)
     * relay add-on - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/733628078864990278)
 * DexterKo
