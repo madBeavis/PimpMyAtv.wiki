@@ -7,6 +7,7 @@ isdor posted how he unbricked his device [here](https://discordapp.com/channels/
 # x96 mini
 
 https://blog.danman.eu/bricking-and-unbricking-vontar-x96-mini/
+https://forum.xda-developers.com/t/need-help-with-soft-bricked-x96-2gb-16gb-version.3817102/
 
 # h96 pro+
 
