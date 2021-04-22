@@ -26,3 +26,9 @@ Suspect/avoid:
 Versions not working:
 1. Q9M V1.8 18112
 
+# State of x96mini April 2021
+1. MOTOBenz purchased an ATV sold as an x96mini [Discord](https://discord.com/channels/465247740553592832/590787129458688000/834845973183594546)
+1. He has been unable to flash the device as of 2021-04-20
+1. Pictures of the board can be found on the above discord link
+1. Do your homework, best to avoid this version until someone gets a successful flash and integration into a working MAD setup
+1. If not confident enough to purchase based on your own inspection, ask for help in the ATV discord
