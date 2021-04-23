@@ -18,7 +18,7 @@ dkmur (well organized cabinet, Jay Pritchett would be proud)
 * [picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Setups/dkmur02.jpg)
 
 ExaltedAngel
-* Current setup
+* Current setup 2021-04-23
   * [Discord](https://discord.com/channels/465247740553592832/590787129458688000/835212687213723689)
 * Prior setup
   * [Discord](https://discord.com/channels/465247740553592832/590787129458688000/775813383005011968)
