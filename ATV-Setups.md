@@ -10,7 +10,7 @@ The following pictures are all from the MAD discord or provided by the user them
 ***
 
 LiquidArrogance aka "Private Particleboard"
-* [wiki wip build](https://github.com/LiquidArrogance/iwantmyatv/wiki/cabinet_fans)
+* [wiki wip build](https://github.com/LiquidArrogance/iwantmyatv/wiki)
 * [original setup](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Setups/LiquidArrogance01.jpg)
 
 dkmur (well organized cabinet, Jay Pritchett would be proud)
