@@ -13,6 +13,9 @@ LiquidArrogance aka "Private Particleboard"
 * [wiki wip build](https://github.com/LiquidArrogance/iwantmyatv/wiki)
 * [original setup](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Setups/LiquidArrogance01.jpg)
 
+And1 - x96 mini build in computer case
+* [Discord](https://discord.com/channels/465247740553592832/590787129458688000/837568705491632128)
+
 dkmur (well organized cabinet, Jay Pritchett would be proud)
 * [discord](https://discord.com/channels/465247740553592832/590787129458688000/795370535633682443) - [temp data](https://snapshot.raintank.io/dashboard/snapshot/zPBhG8axL0H9Lmm15hJZ9Ab3kHP2DJt1?orgId=2)
 * [picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Setups/dkmur02.jpg)
