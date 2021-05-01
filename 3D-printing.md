@@ -33,15 +33,14 @@ x96 mini:
   * [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/DexterKo%20--%20AshMap_Toolkit_v24_x96mini_6x-sidestand.stl)
 * Snoopy
   * [Thingiverse](https://www.thingiverse.com/thing:4600242)
+
 a95x f1:
-* RagingRectangle
-  * Stand for tx9s & a95x f1 - [Thingiverse](https://www.thingiverse.com/thing:4629713)
 * rjgeyer
   * 16x a95xf1 (build information & stl) - [Github](https://github.com/rgeyer/MapADroid/)
 * HydroBooster
-  * 25x a95xf1 holder - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/662291866636779551) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/ATV_A95X_F1_25.STL)
+  * 25x a95xf1 holder - [Discord](https://discord.com/channels/465247740553592832/590787129458688000/662291866636779551) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/ATV_A95X_F1_25.STL)
 * Harambe1387
-  * 12x a95xf1 holder - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/700891251935019058) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/ATV_A95X_F1_25.STL)
+  * 12x a95xf1 holder - [Discord](https://discord.com/channels/465247740553592832/590787129458688000/700891251935019058) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/Harambe1387%20--%20ATV_A95X_F1_12.stl)
 * ColdShadow  
   * 8x a95xf1 holder - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/701093776873095200) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/A95x_F1-stand_8_boards_v2%20--%20ColdShadow.stl)
 
