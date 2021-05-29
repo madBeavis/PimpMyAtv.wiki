@@ -34,6 +34,11 @@ pm2 has a few modules that can be added to it.  I use [logrotate](https://github
 
 I wondered why my VPS disk space used was growing, so I googled and found that pm2 will keep many logs.  It doesn't make much sense to keep many logs in pm2 as I would only be interested in the ones in the respective program.  I used the command `pm2 set pm2-logrotate:max_size 1M` to limit their size and `pm2 set pm2-logrotate:retain 2` to limit their count to 2.
 
+# pm2 watchdog
+
+There is another module for pm2 called watchdog.  It can be found on its [github](https://github.com/ma-zal/pm2-watchdog).
+  According to the readme, it `Module is continuously checking the health of PM2 NodeJS processes by calling the specified HTTP(s) endpoint. If the HTTP server is unavailable or response is not 2xx, the PM2 process will be restarted.`  I have not used, just putting it out there so that others may utilize if they find a use case for it.
+
 # Setting up MAD
 
 Switch to your MAD directory.  Go ahead a git pull and update requirements.  Add MAD to pm2 by issuing the following command: `pm2 start start.py --name="mad" --interpreter="python3"`
