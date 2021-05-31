@@ -8,6 +8,12 @@ Expl0dingBanana was kind enough to post a quick test with wall meter to determin
 
 Isdor did some testing on 2x a95x f1, with one running raids and one mon_mitm, in the [post](https://discordapp.com/channels/465247740553592832/590787129458688000/699361261367853086).  The pair pulled 1.4 amps at a voltage of 5.1v.
 
+StefNotThatSnop collected some data for current draw which was posted in [discord](https://discord.com/channels/465247740553592832/590787129458688000/849055707873673216)
+
+***
+# x96 mini
+
+StefNotThatSnop collected some data for current draw which was posted in [discord](https://discord.com/channels/465247740553592832/590787129458688000/849049409164542002)
 
 ***
 # Tannix tx9s
@@ -20,6 +26,8 @@ Expl0dingBanana did further tests on tx9s in this [post](https://discordapp.com/
   * Peaks: 7.5W
 
 JabLuszko did a quick test on a tx9s utilizing a USB power meter in the [post](https://discordapp.com/channels/465247740553592832/590787129458688000/717383386775289987), showing it used 0.95A @ 4.9v.
+
+StefNotThatSnop collected some data for current draw which was posted in discord for [5v](https://discord.com/channels/465247740553592832/590787129458688000/849050676448329838) and [12v](https://discord.com/channels/465247740553592832/590787129458688000/849040735894110268)
 
 ***
 
