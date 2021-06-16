@@ -46,7 +46,7 @@ Make sure you are on the correct database in the gui and switch to the "Query" t
 
 # Backing up your database
 
-Always backup your database, you don't want to lose all your hard work.  Monster spawns and quests will be found again, but all your settings are there so do backups unless you like starting from scratch.  Google `backup mysql database using mysqldump` and find one you like.  You can do manual backups or utilize cron jobs to help automate the tasks, again, google is your friend.  HeidiSQL does offer the ability to export the database, but it doesn't work as cleanly as mysql's built in tools.
+Always backup your database, you don't want to lose all your hard work.  Monster spawns and quests will be found again, but all your settings are there so do backups unless you like starting from scratch.  Google `backup mysql database using mysqldump` and find one you like.  [linuxize](https://linuxize.com/post/how-to-back-up-and-restore-mysql-databases-with-mysqldump/) appears to have a good set of example usages.  You can do manual backups or utilize cron jobs to help automate the tasks, again, google is your friend.  HeidiSQL does offer the ability to export the database, but it doesn't work as cleanly as mysql's built in tools.
 
 # Optimizing your database
 
