@@ -52,7 +52,7 @@ Always backup your database, you don't want to lose all your hard work.  Monster
 
 I can't cover all the issues of how it happens (google!), but after large deletes or if queries and/or inserts have slowed down (for instance due to indexes), you should optimize your database.  Google `optimize mysql database mysqlcheck` to find examples on how to accomplish it.  You can also use HeidiSQL to do it, from the menu "Tools -> Maintenance" and then select the db or tables you want to optimize.  Either way, shutdown your MAD instance while you do it to avoid mitm backups.
 
-# MITM falling behind
+# MITM falling behind aka I need to tune my database
 
 MAD is simply taking in more data than you can write to the database.  If you are running raw stats, turn it off and see if the workers still keep falling behind.  Next question you will probably be asked on Discord is "when was the last time you cleaned your pokemon table", which is very reasonable as one should do that along with optimizing the db prior to asking the question publicly.
 
@@ -61,6 +61,8 @@ Make sure you have an SSD on your scanning, not a spinning drive.  A quick and d
 There is a couple options you can change in MAD config file, `mitmreceiver_data_workers` and `db_poolsize`, with both defaulting to 2.  [Per snoopy](https://discord.com/channels/465247740553592832/467318166620471296/628143418698104833), set your `mitmreceiver_data_workers` to your count of workers.  The rule of thumb for `db_poolsize` used to be one less than data worker, but there has been discussion for an ideal value, so play with it.
 
 The simplest way to tune your SQL is to run MySQLTuner script, which can be found on their [github](https://github.com/major/MySQLTuner-perl).  Run your db for a few days, run the script and repeat.
+
+MYSQL makes a tool to hook into your db and do some monitoring.  It is call [MySQL Workbench](https://www.mysql.com/products/workbench/).  Download it and do some googling on how to interpret the data.
 
 Beyond that, google and learn how to tune your db.  A basic primer to start can be found on [Percona's](https://www.percona.com/blog/2014/01/28/10-mysql-performance-tuning-settings-after-installation/) site.  It is an advanced subject that you can really bugger up your database with if you just start changing values without finding out the implications and ramifications of said changes.  Procede with caution, don't make wholesale changes and record what you changed so you can revert if things go fubar'd.
 
