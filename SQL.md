@@ -54,7 +54,11 @@ I can't cover all the issues of how it happens (google!), but after large delete
 
 # MITM falling behind
 
-MAD is simply taking in more data than can be written to the database.  The first question you might be asked is do you have Redis up and running.  If not, start with this [post](https://discord.com/channels/465247740553592832/523602714244939787/798694403563847681).  The second question you will probably be asked on Discord is "when was the last time you cleaned your pokemon table", which is very reasonable as one should do that along with optimizing the db prior to asking the question publicly.  If you are running raw stats, turn it off and see if the workers still keep falling behind.  Try disabling regular stats.  With the introduction of nearby mons in June of 2021, more data is being written also.
+MAD is simply taking in more data than can be written to the database.  I don't see this problem as my scanning is not done in a data dense area and my system is on real hardware.  The following is collected from discord and the web to at least provide a more cohesive source of data than searching discord or hoping one of the database wizards is online when you need help.
+
+The first question you might be asked is do you have Redis up and running.  Redis acts as a cache between MAD and the database to minimize writes to the database.   If not, start with this [post](https://discord.com/channels/465247740553592832/523602714244939787/798694403563847681).
+
+The second question you will probably be asked on Discord is "when was the last time you cleaned your pokemon table", which is very reasonable as one should do that along with optimizing the db prior to asking the question publicly.  If you are running raw stats, turn it off and see if the workers still keep falling behind.  Try disabling regular stats.  With the introduction of nearby mons in June of 2021, more data is being written also.
 
 Make sure you have an SSD on your scanning, not a spinning drive.  A quick and dirty benchmark can be found [here](http://www.servermom.org/check-disk-performance-io-speed-server/910/).  After the run, do delete the test file generated as it is 1gig in size.  For reference, my cheap VPS used for RocketMAD does 500mb/sec and my NVME WD Black on my scanning machine does 1.5GB/sec.
 
