@@ -142,6 +142,8 @@ The second is called PrioQ.  This MAD analyzes the spawn times in the area and m
 * delay_after_prio_event -- how long after the event, whether it is a raid hatch or monster spawn, that MAD sends a worker to collect the data.  This is in seconds.
 * priority_queue_clustering_timedelta -- what time window will MAD use to cluster events.  Say a monster spawns at 00:01 and one right next to it at 00:04, you would have to have a cluster of ~180 seconds so that MAD will make just one trip to the spot to get both monster spawns at once instead of making two jumps to get the two spawns.
 
+Which one is for you?  I can't answer that.  Run it both ways, see what data you like the best from benchmarks.
+
 # Setting up your mon scanning
 
 There is no definitive answer on how many spawnpoints a worker will be able to cover.  A suburban area will have less density per area for than a good park or downtown area, so a worker will be able to cover more area.  Assume you have two areas both 1/2 mi^2, a square one vs a rectangle one, the square will be covered better due to less transit times.
