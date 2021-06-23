@@ -67,3 +67,9 @@ MySQL makes a tool to hook into your db and do some monitoring.  It is call [MyS
 Beyond that, google and learn how to tune your db.  A basic primer to start can be found on [Percona's](https://www.percona.com/blog/2014/01/28/10-mysql-performance-tuning-settings-after-installation/) site.  It is an advanced subject that you can really bugger up your database with if you just start changing values without finding out the reasoning, implications and ramifications of said changes.  Proceed with caution, don't make wholesale changes and record what you changed so you can revert if things go fubar'd.
 
 There are a few values that you can readily change without minimal to no downside if you choose sane values.  `innodb_io_capacity` and `innodb_io_capacity_max` are set very low for SSD drives as outlined in the following [Percona](https://www.percona.com/blog/2019/12/18/give-love-to-your-ssds-reduce-innodb_io_capacity_max/) article, so bump them up a it, say 500 and 1000 to start.
+
+If you do decide to run stats, you should index the tables as outlined on [here](```alter table trs_stats_detect add index timestamp_scan (timestamp_scan);
+alter table trs_stats_detect_mon_raw add index timestamp_scan (timestamp_scan);
+alter table trs_stats_detect_fort_raw add index timestamp_scan (timestamp_scan);
+alter table trs_stats_location add index timestamp_scan (timestamp_scan);
+alter table trs_stats_location_raw add index period (period);```).
