@@ -68,4 +68,4 @@ Beyond that, google and learn how to tune your db.  A basic primer to start can 
 
 There are a few values that you can readily change without minimal to no downside if you choose sane values.  `innodb_io_capacity` and `innodb_io_capacity_max` are set very low for SSD drives as outlined in the following [Percona](https://www.percona.com/blog/2019/12/18/give-love-to-your-ssds-reduce-innodb_io_capacity_max/) article, so bump them up a it, say 500 and 1000 to start.
 
-If you do decide to run stats, you should index the tables as outlined on [here](https://discord.com/channels/465247740553592832/523602714244939787/857402440639184916).
+If you do decide to run stats, you should index the tables as outlined on [discord](https://discord.com/channels/465247740553592832/523602714244939787/857402440639184916).
