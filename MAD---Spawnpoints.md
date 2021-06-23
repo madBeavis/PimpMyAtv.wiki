@@ -156,7 +156,7 @@ As always, accept defaults until you have reached the points where you know the 
 * Initialization
   * coords_spawns_known to false
   * init to true
-  * init_mode_rounds to at least 10 - I use 20 for overnight work
+  * init_mode_rounds to at least 10 - I use 20 and just let things run overnight.  When I wake up there is no doubt the area is initialized properly and workers have begun to narrow down TTH.  Is it the most efficient way?  Probably not, but I don't have the time to sit and watch things run.
 * Finding TTH
   * coords_spawns_known to false
   * init to false
