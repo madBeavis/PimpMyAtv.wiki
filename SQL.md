@@ -10,7 +10,7 @@ You should know which database server that you use to run MAD on, i.e.MariaDB.  
 
 # Setups
 
-I use MAD locally on a laptop running Mint as an operating system and replicate data up to a VPS.  Most running MAD utilize a VPS for scanning.  I don't worry about security on my laptop, I have big dogs and toys that go boom, so my scanning laptop is probably the safest one in existence.
+I use MAD locally on a laptop running Mint as an operating system and replicate data up to a VPS.  Most running MAD utilize a VPS for scanning.  I don't worry about security on my laptop, I have big dogs and toys that go boom, so my scanning laptop is probably the safest MAD scanning machine.
 
 For your database, you will want to have it setup on a SSD whether it be on a VPS or locally.  The classic sign of a slow database is seeing "MITM workers falling behind" in the MAD session log.
 
@@ -22,7 +22,7 @@ I mainly use a windows 10 laptop to manage my MAD laptop.  I connect to the db o
 
 Since I do some management on my MAD laptop, researched free options but settled on running HeidiSQL utilizing wine.  Depending on your distro, wine may come with it.  I didn't have much luck with old wine that came with my distro, so I had to upgrade to latest.  Due to the variances in distros, you will have to google `install latest wine ubuntu 20.04` (substitute your distro name accordingly).
 
-For fancier queries utilizing joins, I have to use another program besides HeidiSQL as it doesn't do visual design for queries.  I use Microsoft Access as I already own it.  I setup the odbc connection, link the tables and start designing queries (that will likely end up as views in the db).  There are other paid options such as NaviCat (I use the sqlite version and it is nice).  If you don't own anything suitable, you can investigate openoffice or equiavalent.
+For fancier queries utilizing joins, I have to use another program besides HeidiSQL as it doesn't do visual design for queries.  I use Microsoft Access as I already own it.  I setup the odbc connection, link the tables and start designing queries (that will likely end up as views in the db).  There are other paid options such as NaviCat (I use the sqlite version and it is nice).  If you don't own anything suitable, you can investigate openoffice or equivalent.
 
 # Security
 
@@ -30,9 +30,9 @@ I am going to assume that you have run the `mysql_secure_installation` command p
 
 I will also assume that you have looked into a firewall, whether it be iptables, ufw or and equivalent.  UFW is easy to use and there is plenty of help on google for getting things setup properly.
 
-Out of the box, MySql only allows connections from localhost.  Get it setup by googling something along the lines of `allow remote mysql connections`.  You will need to edit some config files and setup your usernames properly.
+Out of the box, MySql only allows connections from localhost.  Get it setup by googling something along the lines of `allow remote mysql connections`.  You will need to edit some config files and setup your username permissions properly.
 
-Take your time reading how to harden your setup, you never know who will try to hack your VPS.  Leaving your standard mysql port of 3306 open to the public while allowing the user 'root' access from any ip would not be a good idea.  You can setup users in mysql to only work from certain ip addresses, which is fine if you are accessing your vps from a static ip address.  For a dirty workaround on using a floating ip is as follows: normally use ufw to block 3306, disable it to do your edits and then enable ufw.
+Take your time reading how to harden your setup, you never know who will try to hack your VPS.  Leaving your standard mysql port of 3306 open to the public while allowing the user 'root' access from any ip would not be a good idea.  You can setup users in mysql to only work from certain ip addresses, which is fine if you are accessing your vps from a static ip address at home or work.  For a dirty workaround on using a floating ip is as follows: normally use ufw to block 3306, disable it to do your edits and then enable ufw.
 
 # Using HeidiSQL examples
 
@@ -58,18 +58,18 @@ MAD is simply taking in more data than can be written to the database.  I don't 
 
 The first question you might be asked is do you have Redis up and running.  Redis acts as a cache between MAD and the database to minimize writes to the database.   If you do not have it running the process is very simple and begin with this [post](https://discord.com/channels/465247740553592832/523602714244939787/798694403563847681).
 
-The second question you will probably be asked on Discord is "when was the last time you cleaned your pokemon table".  If you are running raw stats, turn it off and see if the workers still keep falling behind.  Try disabling regular stats.  With the introduction of nearby mons in June of 2021, more data is being written also.
+The second question you will probably be asked on Discord is "when was the last time you cleaned your pokemon table".  If you are running raw stats, turn it off and see if the workers still keep falling behind.  Try disabling regular stats.  With the introduction of nearby mons in June of 2021, more data is being written also.  RocketMAD has some helper functionality that you can enable to clean up your database.
 
 Make sure you have an SSD on your scanning machine (real, vm or vps), not a spinning drive.  A quick and dirty benchmark can be found [here](http://www.servermom.org/check-disk-performance-io-speed-server/910/).  After the run, do delete the test file generated as it is 1gig in size.  For reference, my cheap VPS used for RocketMAD does 500mb/sec and my NVME WD Black on my scanning machine does 1.5GB/sec.
 
 There is a couple options you can change in MAD config file, `mitmreceiver_data_workers` and `db_poolsize`, with both defaulting to 2.  [Per snoopy](https://discord.com/channels/465247740553592832/467318166620471296/628143418698104833), set your `mitmreceiver_data_workers` to your count of workers.  The rule of thumb for `db_poolsize` used to be one less than data worker, but there has been discussion for an ideal value, so play with it.  You can also uncomment `mitm_ignore_pre_boot` to have mad discard data they have prior to the start of MAD.
 
-The simplest way to tune your SQL is to run MySQLTuner script, which can be found on their [github](https://github.com/major/MySQLTuner-perl).  Run your db for a few days, run the script and repeat.
+The simplest way to tune your SQL is to run MySQLTuner script, which can be found on their [github](https://github.com/major/MySQLTuner-perl).  Run your db for a few days, run the script, adjust settings and repeat.
 
 MySQL makes a tool to hook into your db and do some monitoring.  It is call [MySQL Workbench](https://www.mysql.com/products/workbench/).  Download it and do some googling on how to interpret the data.
 
 Beyond that, google and learn how to tune your db.  A basic primer to start can be found on [Percona's](https://www.percona.com/blog/2014/01/28/10-mysql-performance-tuning-settings-after-installation/) site.  It is an advanced subject that you can really bugger up your database with if you just start changing values without finding out the reasoning, implications and ramifications of said changes.  Proceed with caution, don't make wholesale changes and record what you changed so you can revert if things go fubar'd.
 
-There are a few values that you can readily change without minimal to no downside if you choose sane values.  `innodb_io_capacity` and `innodb_io_capacity_max` are set very low for SSD drives as outlined in the following [Percona](https://www.percona.com/blog/2019/12/18/give-love-to-your-ssds-reduce-innodb_io_capacity_max/) article, so bump them up a it, say 500 and 1000 to start.
+There are a few values that you can readily change without minimal downside if you choose sane values.  `innodb_io_capacity` and `innodb_io_capacity_max` are set very low for SSD drives as outlined in the following [Percona](https://www.percona.com/blog/2019/12/18/give-love-to-your-ssds-reduce-innodb_io_capacity_max/) article, so bump them up a it, say 500 and 1000 to start.
 
 If you do decide to run stats, you should index the tables as outlined on [discord](https://discord.com/channels/465247740553592832/523602714244939787/857402440639184916).
