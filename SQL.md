@@ -68,7 +68,11 @@ The simplest way to tune your SQL is to run MySQLTuner script, which can be foun
 
 MySQL makes a tool to hook into your db and do some monitoring.  It is call [MySQL Workbench](https://www.mysql.com/products/workbench/).  Download it and do some googling on how to interpret the data.
 
-Beyond that, google and learn how to tune your db.  A basic primer to start can be found on [Percona's](https://www.percona.com/blog/2014/01/28/10-mysql-performance-tuning-settings-after-installation/) site.  It is an advanced subject that you can really bugger up your database with if you just start changing values without finding out the reasoning, implications and ramifications of said changes.  Proceed with caution, don't make wholesale changes and record what you changed so you can revert if things go fubar'd.
+Beyond that, google and learn how to tune your db.  A few links are given below.  It is an advanced subject that you can really bugger up your database with if you just start changing values without finding out the reasoning, implications and ramifications of said changes.  Proceed with caution, don't make wholesale changes and record what you changed so you can revert if things go fubar'd.
+
+* https://dev.mysql.com/doc/refman/5.6/en/optimizing-innodb-diskio.html
+* https://www.percona.com/blog/2014/01/28/10-mysql-performance-tuning-settings-after-installation/
+* https://severalnines.com/database-blog/mysql-performance-cheat-sheet
 
 There are a few values that you can readily change without minimal downside if you choose sane values.  `innodb_io_capacity` and `innodb_io_capacity_max` are set very low for SSD drives as outlined in the following [Percona](https://www.percona.com/blog/2019/12/18/give-love-to-your-ssds-reduce-innodb_io_capacity_max/) article, so bump them up a it, say 1000 and 4000 to start.
 
