@@ -56,9 +56,15 @@ I can't cover all the issues of how it happens (google!), but after large delete
 
 MAD is simply taking in more data than can be written to the database.  I don't see this problem as my scanning is not done in a data dense area and my system is on real hardware.  The following is collected from discord and the web to at least provide a more cohesive source of data than searching discord or hoping one of the database wizards is online when you need help.
 
-The first question you might be asked is do you have Redis up and running.  Redis acts as a cache between MAD and the database to minimize writes to the database.   If you do not have it running the process is very simple and begin with this [post](https://discord.com/channels/465247740553592832/523602714244939787/798694403563847681).
+The first question you might be asked is do you have Redis up and running.  Redis acts as a cache between MAD and the database to minimize writes to the database.   If you do not have it running the process is very simple. So begin with this [post](https://discord.com/channels/465247740553592832/523602714244939787/798694403563847681).
 
-The second question you will probably be asked on Discord is "when was the last time you cleaned your pokemon table".  If you are running raw stats, turn it off and see if the workers still keep falling behind.  Try disabling regular stats.  With the introduction of nearby mons in June of 2021, more data is being written also.  RocketMAD has some helper functionality that you can enable to clean up your database.
+The second question you will probably be asked on Discord is "when was the last time you cleaned your pokemon table".  Without maintenance, this table invariably collects a lot of data.  It will eventually slow down your system if left unattended.  So delete out what you don't need/want to keep and optimize your database.
+
+With the introduction of nearby mons in June of 2021, more data is being written also.  There appears to be one record for each mon seen, so it has the potential to bog down your database in the same manner as the pokemon table.  So keep this one cleaned up also.
+
+If you are running raw stats, turn it off and see if the workers still keep falling behind.  Try disabling regular stats.  See if the problem goes away and adjust accordingly.  If you do decide to run stats, you should index the tables as outlined on [discord](https://discord.com/channels/465247740553592832/523602714244939787/857402440639184916).
+
+RocketMAD has some helper functionality that you can enable to clean up your database.  Your call on whether to utilize or not.
 
 Make sure you have an SSD on your scanning machine (real, vm or vps), not a spinning drive.  A quick and dirty benchmark can be found [here](http://www.servermom.org/check-disk-performance-io-speed-server/910/).  After the run, do delete the test file generated as it is 1gig in size.  For reference, my cheap VPS used for RocketMAD does 500mb/sec and my NVME WD Black on my scanning machine does 1.5GB/sec.
 
@@ -66,7 +72,7 @@ There is a couple options you can change in MAD config file, `mitmreceiver_data_
 
 The simplest way to tune your SQL is to run MySQLTuner script, which can be found on their [github](https://github.com/major/MySQLTuner-perl).  Run your db for a few days, run the script, adjust settings and repeat.
 
-MySQL makes a tool to hook into your db and do some monitoring.  It is call [MySQL Workbench](https://www.mysql.com/products/workbench/).  Download it and do some googling on how to interpret the data.
+MySQL makes a tool to hook into your db and do some monitoring.  It is call [MySQL Workbench](https://www.mysql.com/products/workbench/).  Download it and do some googling on how to interpret the data.  However, it doesn't give many optimization tips or suggestions, just data.
 
 Beyond that, google and learn how to tune your db.  A few links are given below.  It is an advanced subject that you can really bugger up your database with if you just start changing values without finding out the reasoning, implications and ramifications of said changes.  Proceed with caution, don't make wholesale changes and record what you changed so you can revert if things go fubar'd.
 
@@ -74,6 +80,4 @@ Beyond that, google and learn how to tune your db.  A few links are given below.
 * https://www.percona.com/blog/2014/01/28/10-mysql-performance-tuning-settings-after-installation/
 * https://severalnines.com/database-blog/mysql-performance-cheat-sheet
 
-There are a few values that you can readily change without minimal downside if you choose sane values.  `innodb_io_capacity` and `innodb_io_capacity_max` are set very low for SSD drives as outlined in the following [Percona](https://www.percona.com/blog/2019/12/18/give-love-to-your-ssds-reduce-innodb_io_capacity_max/) article, so bump them up a it, say 1000 and 4000 to start.
-
-If you do decide to run stats, you should index the tables as outlined on [discord](https://discord.com/channels/465247740553592832/523602714244939787/857402440639184916).
+There are a few values that you can readily change without minimal downside if you choose sane values.  `innodb_io_capacity` and `innodb_io_capacity_max` are set very low for SSD drives as outlined in the following [Percona](https://www.percona.com/blog/2019/12/18/give-love-to-your-ssds-reduce-innodb_io_capacity_max/) article.  Try bumping them up a it, say 1000 and 4000 to start.
