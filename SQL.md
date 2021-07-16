@@ -81,3 +81,5 @@ Beyond that, google and learn how to tune your db.  A few links are given below.
 * https://severalnines.com/database-blog/mysql-performance-cheat-sheet
 
 There are a few values that you can readily change without minimal downside if you choose sane values.  `innodb_io_capacity` and `innodb_io_capacity_max` are set very low for SSD drives as outlined in the following [Percona](https://www.percona.com/blog/2019/12/18/give-love-to-your-ssds-reduce-innodb_io_capacity_max/) article.  Try bumping them up a it, say 1000 and 4000 to start.
+
+Another value to consider modifying is `skip-name-resolve`.  Read more [here](https://nixcp.com/skip-name-resolve/).
