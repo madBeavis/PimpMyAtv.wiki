@@ -60,6 +60,8 @@ The first question you might be asked is do you have Redis up and running.  Redi
 
 The second question you will probably be asked on Discord is "when was the last time you cleaned your pokemon table".  Without maintenance, this table invariably collects a lot of data.  It will eventually slow down your system if left unattended.  So delete out what you don't need/want to keep and optimize your database.
 
+Another question you should answer affirmatively is have you updated mad recently.  In June of 2021, some work was done to eliminate some connection interaction issues that slowed down inserts.  Don't sweat the details, just do it.
+
 With the introduction of nearby mons in June of 2021, more data is being written also.  There appears to be one record for each mon seen, so it has the potential to bog down your database in the same manner as the pokemon table.  So keep this one cleaned up also.
 
 If you are running raw stats, turn it off and see if the workers still keep falling behind.  Try disabling regular stats.  See if the problem goes away and adjust accordingly.  If you do decide to run stats, you should index the tables as outlined on [discord](https://discord.com/channels/465247740553592832/523602714244939787/857402440639184916).
