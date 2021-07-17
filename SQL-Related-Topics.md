@@ -78,11 +78,13 @@ The simplest way to tune your SQL is to run MySQLTuner script, which can be foun
 
 MySQL makes a tool to hook into your db and do some monitoring.  It is called [MySQL Workbench](https://www.mysql.com/products/workbench/).  Download it and do some googling on how to interpret the data.  However, it doesn't give many optimization tips or suggestions, just data.  Look under 'Performance -> Dashboard' for the goods.
 
-Google and learn how to tune your db.  Backup you my.cnf file before changing values.  A few links on basic tuning are given below.  I don't know crap, but tuning your db is an advanced subject that you can really bugger up your database with if you just start changing values without finding out the reasoning, implications and ramifications of said changes.  Proceed with caution, don't make wholesale changes and record what you changed so you can revert if things go fubar'd.  If you are the got to tinker with everything they touch then come asking for help, just quit it and get things running well enough - you can always revisit the tuning topic later to satisfy your urges.
+Google and learn how to tune your db.  Backup you my.cnf file before changing values.  A few links on basic tuning are given below.  I don't know crap, but tuning your db is an advanced subject that you can really bugger up your database with if you just start changing values without finding out the reasoning, implications and ramifications of said changes.  Proceed with caution, don't make wholesale changes and record what you changed so you can revert if things go fubar'd.
 
 * https://dev.mysql.com/doc/refman/5.6/en/optimizing-innodb-diskio.html
 * https://www.percona.com/blog/2014/01/28/10-mysql-performance-tuning-settings-after-installation/
 * https://severalnines.com/database-blog/mysql-performance-cheat-sheet
+
+If you are the got to tinker with everything they touch then come asking for help, please stop.  Go find a 12 step program for such.  Just quit it and get things running well enough - you can always revisit the tuning topic later to satisfy your urges.
 
 There are a few values that you can readily change without minimal downside if you choose sane values.  `innodb_io_capacity` and `innodb_io_capacity_max` are set very low for SSD drives as outlined in the following [Percona](https://www.percona.com/blog/2019/12/18/give-love-to-your-ssds-reduce-innodb_io_capacity_max/) article.  Try bumping them up a it, say 1000 and 4000 to start.
 
