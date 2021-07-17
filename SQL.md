@@ -58,7 +58,9 @@ MAD is simply taking in more data than can be written to the database.  I don't 
 
 The first question you might be asked is do you have Redis up and running.  Redis acts as a cache between MAD and the database to minimize writes to the database.   If you do not have it running the process is very simple. So begin with this [post](https://discord.com/channels/465247740553592832/523602714244939787/798694403563847681).
 
-The second question you will probably be asked on Discord is "when was the last time you cleaned your pokemon table".  Without maintenance, this table invariably collects a lot of data.  It will eventually slow down your system if left unattended.  So delete out what you don't need/want to keep and optimize your database.
+The second question you will probably be asked on Discord is "when was the last time you cleaned your pokemon table".  Without maintenance, this table invariably collects a lot of data.  It will eventually slow down your system if left unattended.  So delete out what you don't need/want to keep and optimize your database afterwards.
+
+Have you rebooted your server lately?  Even my kids aren't allowed to ask for tech support if they haven't...
 
 Another question you should answer affirmatively is have you updated mad recently.  In June of 2021, some work was done to eliminate some connection interaction issues that slowed down inserts.  Don't sweat the details, just do it.
 
