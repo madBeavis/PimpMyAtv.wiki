@@ -10,19 +10,19 @@ You should know which database server that you use to run MAD on, i.e. MariaDB. 
 
 # Setups
 
-I use MAD locally on a laptop running Mint as an operating system and replicate data up to a VPS.  Most running MAD utilize a VPS for scanning.  I don't worry about security on my laptop, I have big dogs and toys that go boom, so my scanning laptop is probably the safest MAD scanning machine.
+Most running MAD utilize a VPS for scanning.  I use MAD locally on a laptop running Mint as an operating system and replicate data up to a VPS for maps.  I don't worry about security on my laptop, I have big dogs and proficient with toys that go boom, so my scanning laptop is probably the safest MAD scanning machine.
 
-For your database, you will want to have it setup on a SSD whether it be on a VPS or locally.  The classic sign of a slow database is seeing "MITM workers falling behind" in the MAD session log.
+For your database, you will want to have it setup on a SSD whether it be on a VPS or locally.  The classic sign of a slow database is seeing "MITM workers falling behind" in the MAD session log.  Read the section at the bottom of this page for some pointers on how to remedy your setup.
 
 Replication is an advanced topic that took me many months to get running in a reliable manner.  There were many issues to address combined with me learning along the way.  It is not something you want to do unless you can't avoid it.  I do it only because I have crappy internet that won't allow a VPS based MAD setup with the amount of devices I wanted to run.
 
 # Programs
 
-I mainly use a windows 10 laptop to manage my MAD laptop.  I connect to the db on my MAD laptop with a program called HeidiSQL.  Get it off the [website](https://www.heidisql.com).  It works rather well and who doesn't appreciate someone that writes programs in Delphi.
+I mainly use a Windows 10 laptop to manage my MAD laptop.  I connect to the db on my MAD laptop with a program called HeidiSQL.  Get it off their [website](https://www.heidisql.com).  It works rather well and who doesn't appreciate someone that writes programs in Delphi.
 
 Since I do some management on my MAD laptop, researched free options but settled on running HeidiSQL utilizing wine.  Depending on your distro, wine may come with it.  I didn't have much luck with old wine that came with my distro, so I had to upgrade to latest.  Due to the variances in distros, you will have to google `install latest wine ubuntu 20.04` (substitute your distro name accordingly).
 
-For fancier queries utilizing joins, I have to use another program besides HeidiSQL as it doesn't do visual design for queries.  I use Microsoft Access as I already own it.  I setup the odbc connection, link the tables and start designing queries (that will likely end up as views in the db).  There are other paid options such as NaviCat (I use the sqlite version and it is nice).  If you don't own anything suitable, you can investigate openoffice or equivalent.
+For fancier queries utilizing joins, I have to use another program besides HeidiSQL as it doesn't do visual design for queries.  I use Microsoft Access as I already own it.  I setup the odbc connection, link the tables and start designing queries.  There are other paid options such as NaviCat (I use the sqlite version and it is nice).  If you don't own anything suitable, you can investigate openoffice or equivalent.
 
 # Security
 
@@ -32,13 +32,13 @@ I will also assume that you have looked into a firewall, whether it be iptables,
 
 Out of the box, MySql only allows connections from localhost.  Get it setup by googling something along the lines of `allow remote mysql connections`.  You will need to edit some config files and setup your username permissions properly.
 
-Take your time reading how to harden your setup, you never know who will try to hack your VPS.  Leaving your standard mysql port of 3306 open to the public while allowing the user 'root' access from any ip would not be a good idea.  You can setup users in mysql to only work from certain ip addresses, which is fine if you are accessing your vps from a static ip address at home or work.  For a dirty workaround on using a floating ip is as follows: normally use ufw to block 3306, disable it to do your edits and then enable ufw.
+Take your time reading how to harden your setup, you never know who will try to hack your VPS.  Leaving your standard mysql port of 3306 open to the public while allowing the user 'root' access from any ip would not be a good idea.  You can setup users in mysql to only work from certain ip addresses, which is fine if you are accessing your vps from a static ip address at home or work.  For a dirty workaround on using a floating ip is as follows: normally use ufw to block 3306, disable it to do your edits and then re-enable ufw.
 
 # Using HeidiSQL examples
 
-Being a gui, things are simpler than command line.  Do take into consideration that HeidiSQL will allow you to do some stupid and tragic things that will cause harm to your database, such as dropping tables.  I will assume that you have researched something before typing them by hand in the MySQL console.  Look at what you are intending to do and subsequently click prior to doing it.
+Being a GUI, things are simpler to accomplish than through the command line.  Do take into consideration that HeidiSQL will allow you to do some stupid and tragic things that will cause harm to your database, such as dropping tables.  I will assume that you have researched something before typing them by hand in the MySQL console.  Look at what you are intending to do and subsequently click prior to doing it.
 
-Lets start with a simple example.  Say you want to clear quests for a rescan after an event starts.  One will assume that your walkers are setup to handle rescan at this time, i.e. the end time for quests isn't something like 0600.  Stop MAD.  Navigate to the trs_quest table, right click on it and choose "Empty Table(s)" to delete all the records in it.  I also do the same for trs_status table, which will force MAD to go through the walkers.  Restart MAD.
+Lets start with a simple example.  Say you want to clear quests for a rescan after an event starts.  One will assume that your walkers are setup to handle rescan at this time, i.e. the end time for quests isn't something like 0600.  Stop MAD.  Navigate to the trs_quest table, right click on it and choose "Empty Table(s)" to delete all the records in it.  I also do the same for trs_status table, which will force MAD to go through the walkers.  Restart MAD and you get the new quests.
 
 You will still have to write some sql for MAD tasks, but things are simpler.  Say you want to clean up your pokemon table and delete all pokemon older than a day.  For those new to sql, I would recommend using a select query first to inspect the data and then deleting from the grid even though it will be slower than a straight delete query.  It makes sense to build up to delete queries, with select first you can view the data and make sure the data is indeed what you want to delete prior to committing to the deleting of data.
 
@@ -46,11 +46,11 @@ Make sure you are on the correct database in the gui and switch to the "Query" t
 
 # Backing up your database
 
-Always backup your database, you don't want to lose all your hard work.  Monster spawns and quests will be found again, but all your settings are there so do backups unless you like starting from scratch.  Google `backup mysql database using mysqldump` and find one you like.  [linuxize](https://linuxize.com/post/how-to-back-up-and-restore-mysql-databases-with-mysqldump/) appears to have a good set of example usages.  You can do manual backups or utilize cron jobs to help automate the tasks, again, google is your friend.  HeidiSQL does offer the ability to export the database, but it doesn't work as cleanly as mysql's built in tools.
+Always backup your database, you don't want to lose all your hard work.  Monster spawns and quests will be found again, but all your settings are there so do backups unless you like starting from scratch.  Google `backup mysql database using mysqldump` and find one you like.  [linuxize](https://linuxize.com/post/how-to-back-up-and-restore-mysql-databases-with-mysqldump/) appears to have a good set of example usages.  You can do manual backups or utilize cron jobs to help automate the tasks, again, google is your friend.  HeidiSQL does offer the ability to export the database, but I have not had much luck doing full db restores with it, so stick with mysqldump for that task.
 
 # Optimizing your database
 
-I can't cover all the issues of how it happens (google!), but after large deletes or if queries and/or inserts have slowed down (for instance due to indexes), you should optimize your database.  Google `optimize mysql database mysqlcheck` to find examples on how to accomplish it.  You can also use HeidiSQL to do it, from the menu "Tools -> Maintenance" and then select the db or tables you want to optimize.  Either way, shutdown your MAD instance while you do it to avoid mitm backups.
+I can't cover all the issues of how it happens (google!), but after large deletes or if queries and/or inserts have slowed down (for instance due to indexes), you should optimize your database.  Google `optimize mysql database mysqlcheck` to find examples on how to accomplish it.  You can also use HeidiSQL to do it, from the menu "Tools -> Maintenance" and then select the db or tables you want to optimize.  Either way, shutdown your MAD instance(s) while you do it to avoid mitm backups.
 
 # MITM falling behind
 
