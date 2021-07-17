@@ -6,7 +6,7 @@ Interacting with the database through the command line is not for everyone.  Som
 
 This write up is not about specifics, but will point you in the right direction via some googling to get things running efficiently for you.
 
-You should know which database server that you use to run MAD on, i.e.MariaDB.  Your google searches will have to be adjusted accordingly.  I will assume you have a running database.
+You should know which database server that you use to run MAD on, i.e.MariaDB.  Your google searches will have to be adjusted accordingly.  I will assume you have a running database that MAD can communicate with.
 
 # Setups
 
