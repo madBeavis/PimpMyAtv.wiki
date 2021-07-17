@@ -56,15 +56,15 @@ I can't cover all the issues of how it happens (google!), but after large delete
 
 MAD is simply taking in more data than can be written to the database.  I don't see this problem as my scanning is not done in a data dense area and my system is on real hardware.  VM users, VPS users and those with spinning drives are the usual candidates asking for help, so I compiled this guide for reference.  The following is collected from discord and the web to at least provide a more cohesive source of data than searching discord or hoping one of the MAD wizards is online when you need help.
 
-Have you rebooted your server lately?  Even my kids and wife don't ask for tech support if they haven't rebooted their device...
+Have you rebooted your server lately?  Even my kids and wife generally know to not ask for tech support if they haven't rebooted their device...
 
 The first question you might be asked is do you have Redis up and running.  Redis acts as a cache between MAD and the database to minimize writes to the database.   If you do not have it running the process is very simple. So begin with this [post](https://discord.com/channels/465247740553592832/523602714244939787/798694403563847681) to get it going.  Read about how to set memory and key retention policies in this [post](https://joshtronic.com/2020/09/27/how-to-set-redis-max-memory-usage/) - as always, don't mess with stuff if you don't know the ramifications and consequences.  Once setup and running, you can verify that redis is indeed caching data by issuing the following command in terminal `redis-cli monitor` and watching the loads of caching goodness scroll by at a rapid pace.
 
-The second question you will probably be asked on Discord is "when was the last time you cleaned your pokemon table".  Without maintenance, this table invariably collects a lot of data.  It will eventually slow down your system if left unattended.  So delete out what you don't need/want to keep and optimize your database afterwards.
+The second question you will probably be asked on Discord is "when was the last time you cleaned your pokemon table".  Without maintenance, this table invariably collects a lot of data.  It will eventually slow down your system if left to its own devices.  So delete out what you don't need/want to keep and optimize your database afterwards.
 
-Another question you should answer affirmatively is have you updated mad recently.  In June of 2021, some work was done to eliminate some connection interaction issues that slowed down inserts.  Don't sweat the details, and to issue a quote of the woke, just do it.
+Another question you should answer affirmatively is have you updated mad recently.  In June of 2021, some work was done to eliminate some connection interaction issues that slowed down inserts.  Don't sweat the details, and to issue a quote of the now woke elite, just do it.
 
-With the introduction of nearby mons in June of 2021, more data is being written also.  There appears to be one record for each mon seen, so it has the potential to bog down your database in the same manner as the pokemon table.  So keep this one cleaned up also and is named 'trs_stats_detect_seen_type'.
+With the introduction of nearby mons in June of 2021, more stats data is being written.  There appears to be one record for each mon seen, so it has the potential to bog down your database in the same manner as the pokemon table.  So keep this one cleaned also.  In case you are blind and can't find the table, it is called 'trs_stats_detect_seen_type'.
 
 If you are running raw stats, turn it off and see if the workers still keep falling behind.  Try disabling regular stats.  See if the problem goes away and adjust accordingly.  If you do decide to run stats, you should index the tables as outlined on [discord](https://discord.com/channels/465247740553592832/523602714244939787/857402440639184916).
 
@@ -74,11 +74,11 @@ Make sure you have an SSD on your scanning machine (real, vm or vps), not a spin
 
 There is a couple options you can change in MAD config file, `mitmreceiver_data_workers` and `db_poolsize`, with both defaulting to 2.  [Per snoopy](https://discord.com/channels/465247740553592832/467318166620471296/628143418698104833), set your `mitmreceiver_data_workers` to your count of devices.  But of course there is some discussion if this is optimal, as all devices won't likely be writing data at the same time.  The rule of thumb for `db_poolsize` used to be one less than data worker, but there has been discussion for an ideal value, so play with it.  For both of the prior values in config, experiment and benchmark.  You can also uncomment `mitm_ignore_pre_boot` to have mad discard data they have prior to the start of MAD, in case your MITM gets backed up right away.
 
-The simplest way to tune your SQL is to run MySQLTuner script, which can be found on their [github](https://github.com/major/MySQLTuner-perl).  Run your db for a few days, run the script, adjust settings and repeat.
+The simplest way to tune your SQL is to run MySQLTuner script, which can be found on their [github](https://github.com/major/MySQLTuner-perl).  Run your db for a few days, run the script, adjust settings, restart the db and repeat.
 
-MySQL makes a tool to hook into your db and do some monitoring.  It is called [MySQL Workbench](https://www.mysql.com/products/workbench/).  Download it and do some googling on how to interpret the data.  However, it doesn't give many optimization tips or suggestions, just data.
+MySQL makes a tool to hook into your db and do some monitoring.  It is called [MySQL Workbench](https://www.mysql.com/products/workbench/).  Download it and do some googling on how to interpret the data.  However, it doesn't give many optimization tips or suggestions, just data.  Look under 'Performance -> Dashboard' for the goods.
 
-Beyond that, google and learn how to tune your db.  A few links are given below.  It is an advanced subject that you can really bugger up your database with if you just start changing values without finding out the reasoning, implications and ramifications of said changes.  Proceed with caution, don't make wholesale changes and record what you changed so you can revert if things go fubar'd.
+Google and learn how to tune your db.  Backup you my.cnf file before changing values.  A few links on basic tuning are given below.  Tuning is an advanced subject that you can really bugger up your database with if you just start changing values without finding out the reasoning, implications and ramifications of said changes.  Proceed with caution, don't make wholesale changes and record what you changed so you can revert if things go fubar'd.
 
 * https://dev.mysql.com/doc/refman/5.6/en/optimizing-innodb-diskio.html
 * https://www.percona.com/blog/2014/01/28/10-mysql-performance-tuning-settings-after-installation/
