@@ -78,7 +78,7 @@ The simplest way to tune your SQL is to run MySQLTuner script, which can be foun
 
 MySQL makes a tool to hook into your db and do some monitoring.  It is called [MySQL Workbench](https://www.mysql.com/products/workbench/).  Download it and do some googling on how to interpret the data.  However, it doesn't give many optimization tips or suggestions, just data.  Look under 'Performance -> Dashboard' for the goods.
 
-Google and learn how to tune your db.  Backup you my.cnf file before changing values.  A few links on basic tuning are given below.  Tuning is an advanced subject that you can really bugger up your database with if you just start changing values without finding out the reasoning, implications and ramifications of said changes.  Proceed with caution, don't make wholesale changes and record what you changed so you can revert if things go fubar'd.
+Google and learn how to tune your db.  Backup you my.cnf file before changing values.  A few links on basic tuning are given below.  I don't know crap, but tuning your db is an advanced subject that you can really bugger up your database with if you just start changing values without finding out the reasoning, implications and ramifications of said changes.  Proceed with caution, don't make wholesale changes and record what you changed so you can revert if things go fubar'd.  If you are the got to tinker with everything they touch then come asking for help, just quit it and get things running well enough - you can always revisit the tuning topic later to satisfy your urges.
 
 * https://dev.mysql.com/doc/refman/5.6/en/optimizing-innodb-diskio.html
 * https://www.percona.com/blog/2014/01/28/10-mysql-performance-tuning-settings-after-installation/
