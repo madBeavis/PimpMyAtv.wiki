@@ -42,11 +42,12 @@ For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb 
 
 # Exploring new boxes
 
+1. 32bit version of MADrom has a better chance at working on random boxes as the drivers are more generic
 1. you won't be able to benefit from MADrom goodness unless you port the files over
 1. success has only been had with ATVs that have AmLogic CPUs
 1. no one has had luck with allwinner or rockchip based ATV.  there are custom roms, but many of the forums tend to be in russian, which is hard to translate on websites. hopefully someone gets lucky, as these boxes are cheaper than amlogic based ones.
 2. if you want to try another ATV, here are some things to note:   
-1. start by googling `atvname custom rom`
+   1. start by googling `atvname custom rom`.  if no results show success, probably best to just avoid the box
    1. freaktab.com is a good place to look also
    2. do know you have to pass safetynet, there are some magisk modules that can help
       1. [link #1](https://forum.xda-developers.com/t/safety-net-fix-for-custom-roms.4255195/)
