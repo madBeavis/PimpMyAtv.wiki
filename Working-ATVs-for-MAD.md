@@ -1,4 +1,43 @@
-The following is a best faith effort to keep track of ATVs that work with either 32 or 64 bit version of MADrom.
+# Foreward
+
+The following is a best faith effort to keep track of ATVs that work with either 32 or 64 bit version of MADrom.  This list does not absolve you of doing your homework in Discord.  The landscape has changed drastically since the start of the 2020.  If there is an ATV that you know works or not, let me know by private message or tag in discord.
+
+For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb version of x96 mini and expect it to run well, if at all.
+
+# Known working
 
 1. x96 mini
-   1.  Please see its own [page]()
+   1. Please see its own [page](https://github.com/madBeavis/PimpMyAtv/wiki/x96-mini).  Only specific versions work.
+   2. s905w 2/16gb
+   3. works on 32 and 64 bit
+1. a95x f1
+   1. s905w 2/16gb
+   2. no known versions that are incompatible with MAD
+   3. works on 32 and 64 bit
+1. s10 mini
+   1. essentially an a95x f1 in a different shell
+1. tx9s
+   1. s912 2/8gb
+   2. works on 32 and 64 bit
+1. u2c turbo z and r box
+   1. s912 3/16gb
+   2. a couple of us have run these in 32 and 64 bit
+   3. impossible to find
+1, tx3 mini
+   1. there are a s905w version and s912 version
+   2. s912 version appeared to work on 32bit, but did not run well with 64bit
+
+***
+
+# Not working / partially working
+
+1. tx3 mini s912
+   1. works in 32bit
+   2. no beuno in 64bit
+1. w95
+   1. s905w 2/16gb
+   2. only confirmed to be working on 32bit [here](https://discord.com/channels/465247740553592832/590787129458688000/872133967275524116)
+
+***
+
+# Exploring new boxes
