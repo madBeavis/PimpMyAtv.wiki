@@ -14,8 +14,10 @@ For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb 
    1. s905w 2/16gb
    2. no known versions that are incompatible with MAD
    3. works on 32 and 64 bit
+   4. has mac address issues
 1. s10 mini
    1. essentially an a95x f1 in a different shell
+   2. may be subject to the mac address issues of a95x f1
 1. tx9s
    1. s912 2/8gb
    2. works on 32 and 64 bit
