@@ -55,3 +55,4 @@ For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb 
    3. most custom roms are 32bit, which is only as good as people with shit phones complain more than niantic wants folks to move over to 64bit
    1. 32bit madrom is based off ATV Experience
 3. the 64bit roms came from khadas.com to start.  the s905d3 variant has not been explored, could work since it is a s905y3 variant.
+4. building custom roms is not for the faint of heart, but there are guides on the internet on how to do such
