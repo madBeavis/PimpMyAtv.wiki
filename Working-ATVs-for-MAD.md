@@ -2,7 +2,7 @@
 
 The following is a best faith effort to keep track of ATVs that work with either 32 or 64 bit version of MADrom.  This list does not absolve you of doing your homework in Discord.  The landscape has changed drastically since the start of the 2020.  If there is an ATV that you know works or not, let me know by private message or tag in discord.
 
-For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb version of x96 mini and expect it to run well, if at all.
+For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb version of x96 mini and expect it to run well, if at all.  nfs may help, but just get a 2gb version, although merely mentioning nfs on discord triggers some!
 
 # Known working
 
@@ -42,11 +42,14 @@ For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb 
 
 # Exploring new boxes
 
-1. no one has had luck with allwinner or rockchip based ATV
-2. if you want to try another ATV, here are some things to note:
-   1. start by googling `atvname custom rom`
+1. you won't be able to benefit from MADrom goodness unless you port the files over
+1. success has only been had with ATVs that have AmLogic CPUs
+1. no one has had luck with allwinner or rockchip based ATV.  there are custom roms, but many of the forums tend to be in russian, which is hard to translate on websites. hopefully someone gets lucky, as these boxes are cheaper than amlogic based ones.
+2. if you want to try another ATV, here are some things to note:   
+1. start by googling `atvname custom rom`
    1. freaktab.com is a good place to look also
    2. do know you have to pass safetynet, there are some magisk modules that can help
       1. [link #1](https://forum.xda-developers.com/t/safety-net-fix-for-custom-roms.4255195/)
    3. most custom roms are 32bit, which is only as good as people with shit phones complain more than pogo wants folks to move over to 64bit
+   1. 32bit madrom is based off ATV Experience
 3. the 64bit roms came from khadas.com to start.  the s905d3 variant has not been explored, could work since it is a s905y3 variant.
