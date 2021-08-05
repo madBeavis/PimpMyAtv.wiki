@@ -23,7 +23,7 @@ For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb 
    1. s912 3/16gb
    2. a couple of us have run these in 32 and 64 bit
    3. impossible to find
-1, tx3 mini
+1. tx3 mini
    1. there are a s905w version and s912 version
    2. s912 version appeared to work on 32bit, but did not run well with 64bit
 
