@@ -36,6 +36,8 @@ Your environment can also impact your setup.  Animals can do all sorts of silly 
 
 # Devices
 
+Since early 2020, the landscape for availability of ATVs has changed.  One simply can't hop onto Amazon and order however many devices on wants.  In an attempt to help, a page of [compatible ATVs](https://github.com/madBeavis/PimpMyAtv/wiki/Working-ATVs-for-MAD) has been compiled.
+
 The information within covers the three most common ATVs used with MAD, the [x96 mini](https://github.com/madBeavis/PimpMyAtv/wiki/x96-mini),the a95x f1 and the s912 variant the Tx9s.  Some parts may interchange, some may not, please verify fitness for duty prior to purchasing parts.
 
 If you have other ATVs, the concepts within and selected parts may apply, but one should expect to do their own research when procuring parts on less common devices.  I can only buy so many devices, so if you have something esoteric and feel it would be worthwhile to have the information in an easily accessible format for others, bring it up on the ATV channel on the MAD discord.
