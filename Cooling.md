@@ -30,7 +30,7 @@ Picture:
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Heatsinks/mudpunk01.jpg
 
 # Stacking
-There appears to be minimal write-ups on the regarding stacking ATVs.  A basic and workable approach is using [M2 Plastic Risers](https://www.amazon.com/HVAZI-240pcs-Standoffs-Assortment-Male-Female/dp/B07JYSFMRY/).  
+There appears to be minimal write-ups on the regarding stacking ATVs.  A basic and workable approach is using [M2 Plastic Risers](https://www.amazon.com/HVAZI-240pcs-Standoffs-Assortment-Male-Female/dp/B07JYSFMRY/).  Metal M2.5 may work with threading through the board, as with any tight fit, best to spit on it first.
 
 A few examples are given below, along with the [ATV Setups](https://github.com/madBeavis/PimpMyAtv/wiki/ATV-Setups).  Further investigation will require some basic googlefoo.  It will be left up to you as the end user to verify worthiness for your specific situation.
 
@@ -41,7 +41,7 @@ A few examples for building your own are given below:
 * https://www.amazon.com/Raspberry-Pi-Complete-Stackable-Enclosure/dp/B01LVUVVOQ
 * Search for "stack raspberry pi" and choose images, there are many
 
-Complete kits for Pi exist, could be adapted to ATV boards:
+Complete kits for Pi exist, could be adapted to ATV boards, generally cost more that DIY approaches:
 * https://www.amazon.com/CLOUDLET-CASE-Raspberry-Single-Computers/dp/B07D5MRL2B/
 * https://www.amazon.com/GeauxRobot-Raspberry-Model-7-layer-Enclosure/dp/B01D916RNK/
 
@@ -56,7 +56,7 @@ Picture:
 
 # Fan on case
 
-If you want to keep the board in the case you may also utilize fans.  Buy a USB powered 40mm fan, disassemble the device, cut a hole with a Dremel or equivalent in the case, put it back together and attach it to the case by super glue and/or zip ties.  You can setup the fan to push air into the case or pull from it, I used push configuration.  I offset the fan relative to the center of the case, as there is a corner cutout on the board, as to force through as much of the case as possible.  Based off their description on Amazon, they use less than 100 milliamps current.
+If you want to keep the board in the case you may also utilize fans.  This was my first method to cool my ATVs, but I can't recommend it for anything other than to say it exists.  Buy a USB powered 40mm fan, disassemble the device, cut a hole with a Dremel or equivalent in the case, put it back together and attach it to the case by super glue and/or zip ties.  You can setup the fan to push air into the case or pull from it, I used push configuration.  I offset the fan relative to the center of the case, as there is a corner cutout on the board, as to force through as much of the case as possible.  Based off their description on Amazon, they use less than 100 milliamps current.
 
 Product Links:
 * [40mm fans x2 with 1x shared controller](https://www.amazon.com/gp/product/B07JK6WGYX/)
@@ -84,4 +84,4 @@ I wanted to see what effect cooling had on an ATV.  This was conducted on a x96m
 Link:
 * [x96mini temperature test](https://github.com/madBeavis/PimpMyAtv/blob/master/TestResults/MADmin%20-%20Temperature%20Testing%20-%20x96mini%20%26%2040mm%20fan.pdf)
 
-dkmur collected an extensive amount of temperature data on his setup, can see it here [discord](https://discord.com/channels/465247740553592832/590787129458688000/795370535633682443) - [temp data](https://snapshot.raintank.io/dashboard/snapshot/XPcH8go7l4cQ71OPjvHk9u1vverKBQLa)
+dkmur aka MrStats collected an extensive amount of temperature data on his setup, can see it here [discord](https://discord.com/channels/465247740553592832/590787129458688000/795370535633682443) - [temp data](https://snapshot.raintank.io/dashboard/snapshot/XPcH8go7l4cQ71OPjvHk9u1vverKBQLa)
