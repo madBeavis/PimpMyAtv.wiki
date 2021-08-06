@@ -31,12 +31,8 @@ StefNotThatSnop collected some data for current draw which was posted in discord
 
 ***
 
-Another thing to consider is startup current.  As with Expl0dingBanana's values, startup may be higher than power draw once the device is running.
+#Sizing a power supply
 
-When picking your power solutions, whether it be usb or power supply, leave yourself some headroom.  Don't buy a power supply with a 40a rating, put 40 ATVs on it, power them all on at once and wonder why things don't work right.
+Another thing to consider is startup current.  As with Expl0dingBanana's values, startup may be higher than power draw once the device is running. Assuming that these cheap chinese power bricks are not 100% efficiency, it is safe to say that the devices themselves pull less than 1amp.
 
-Assuming that these cheap chinese power bricks are not 100% efficiency, it is safe to say that the devices themselves pull less than 1amp.
-
-***
-
-If anyone is kind enough to get some data for a x96mini, that would be great.  Some data from a country or two that is on higher wall voltage would be good.
+When picking your power solutions, whether it be usb or power supply, leave yourself some headroom.  Don't buy a power supply with a 40a rating, put 40 ATVs on it, power them all on at once and wonder why things aren't perfect.  Pick a power supply that can feed all your devices assuming they boot at the same time, as that is the worst case scenario.  Feel free to go cheap and do what you want, but for the 40 atv setup, I would go with a 50 amp power supply.
