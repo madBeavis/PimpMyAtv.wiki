@@ -88,4 +88,6 @@ If you are the "got to tinker with everything they touch" then come asking for h
 
 There are a few values that you can readily change without minimal downside if you choose sane values.  `innodb_io_capacity` and `innodb_io_capacity_max` are set very low for SSD drives as outlined in the following [Percona](https://www.percona.com/blog/2019/12/18/give-love-to-your-ssds-reduce-innodb_io_capacity_max/) article.  Try bumping them up a it, say 1000 and 4000 to start.
 
+Another value that can be changed to a more reasonable value is `innodb_buffer_pool_size`.  By reading the [MySQL documentation](https://dev.mysql.com/doc/refman/8.0/en/innodb-buffer-pool.html), it is set to a very small default value.  While you are reading the documentation, visit the page of how [MySQL uses memory](https://dev.mysql.com/doc/refman/8.0/en/memory-use.html).  The rules of thumb outlined seem reasonable, just be sure to get a VPS or machine with enough RAM to be useful, i.e. don't cheap out with a stupid small 2gb machine if you are serious about doing things right.
+
 Another value to consider modifying is `skip-name-resolve`.  Read more [here](https://nixcp.com/skip-name-resolve/).
