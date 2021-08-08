@@ -21,22 +21,22 @@ The following list outlines the above with benefits and detractions.  This is fr
   * `-` More things to maintain
 * Same database
   * `+` Can share fences, areas, etc if setup on same instance ID in MAD
-  * `-` On maps, users can see other areas
+  * `+` or `-` Users can see other areas on maps
 * Different database
-  * `+` Limit data you have to query for maps
+  * `+` Limit data you have to query
   * `+` Completely isolated between instances
   * `-` More to maintain
   * `-` Can't share fences, areas, etc
 
 # Leveling Instance Overview
 
-My first multiple instance of MAD was to create a leveling instance.  I utilized a different directory and separate database.  At one point, I had 60k+ stops as I was leveling in different areas, didn't make sense to clutter up my main instance with all those stops.  My users didn't need to know all the stops in Paris and London, nor did the db need to cull through all the extra stops to query my 600 local stops to present the data for a map.  I also didn't want to see all the areas from around the world when editing my local stuff on my main instance.
+My first foray into multiple instance of MAD was to create a leveling instance.  I utilized a different directory and separate database.  At one point, I had 60k+ stops as I was leveling in different areas, didn't make sense to clutter up my main instance with all those stops.  My users didn't need to know all the stops in Paris and London, nor did the db need to cull through all the extra stops to query my 600 local stops to present the data for a map.  I also didn't want to see all the areas from around the world when editing my local stuff on my main instance.
 
-The enemy of fast leveling is backtracking.  It is faster to blow through the stops in order on the calculated route than to go back to pickup ones that were missed for whatever reason and waiting for cooldowns to spin stops that are spread out.  So it is up to us to just let the leveling instance do its own thing without being affected by your main instance.  Nor did I want my leveling instance to bother my main instance when I change walker settings.
+The enemy of efficient leveling is backtracking.  It is faster to blow through the stops in order on the calculated route than to go back to pickup ones that were missed for whatever reason and waiting for cooldowns to spin stops that are spread out.  So it is up to us to just let the leveling instance do its own thing without being affected by your main instance.  Nor did I want my leveling instance to bother my main instance when I change walker settings.
 
 # Leveling Instance Setup
 
-The following is a quick overview on setting up a second instance for leveling:
+The following is a quick overview on setting up a second instance for leveling.  If you need to copy and paste specific scans, you should have enough skills to figure out specifics yourself.
 
 1. Make a new database
 1. Git clone to a new mad directory, I used `MAD-Level`
