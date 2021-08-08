@@ -42,7 +42,7 @@ The following is a quick overview on setting up a second instance for leveling. 
 1. Git clone to a new mad directory, I used `MAD-Level`
 1. Setup your venv
 1. Install requirements using the venv
-1. Edit your config file for pd, rgc, db setup, madmin values, etc.
+1. Edit your config file for pd, rgc, db setup, madmin values, redis, etc.
 1. Start up mad, I use pm2
 1. Make your fences, areas, devices and walkers
 1. Fire up your device and do an init scan
