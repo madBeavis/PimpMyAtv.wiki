@@ -11,7 +11,7 @@ There is a variety of ways to setup a multiple instance.  You can run a second f
 The following list outlines the above with benefits and detractions.  This is from my perspective, so may not apply to you.
 
 * Same MAD directory and same config
-  * + Easy setup
+  * `+` Easy setup
   * - No isolation of setups
   * - Same values in config
 * Same MAD directory and different config
