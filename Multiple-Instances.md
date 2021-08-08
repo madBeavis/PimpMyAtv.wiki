@@ -6,7 +6,7 @@ Others often run a separate instance when they reach 50 or so devices they seem 
 
 # General Setup
 
-There is a variety of ways to setup a multiple instance.  You can run from the same directory with a different config file by specifying the config file from the command line.  You can run the same or different instance ID if you share the db.  You can run from a different MAD directory.  You can use the same or a different database.  Of course, don't forget venv fun however you choose to set things up.
+There are a variety of ways to setup multiple instances.  You can run from the same directory with a different config file by specifying the config file from the command line.  You can run the same or different instance ID if you share the db.  You can run from a different MAD directory.  You can use the same or a different database.  Of course, don't forget venv fun however you choose to set things up.
 
 The following list outlines the above with benefits and detractions.  This is from my perspective, so may not apply to you.
 
