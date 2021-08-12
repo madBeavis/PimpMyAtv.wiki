@@ -21,7 +21,7 @@ For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb 
 1. tx9s
    1. s912 2/8gb
    2. works on 32 and 64 bit
-1. u2c turbo z and r box
+1. u2c turbo x/z and r box
    1. s912 3/16gb
    2. a couple of us have run these in 32 and 64 bit
    3. impossible to find
@@ -40,6 +40,8 @@ For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb 
    1. s905w 2/16gb
    2. only confirmed to be working on 32bit [here](https://discord.com/channels/465247740553592832/590787129458688000/872133967275524116)
    3. could someone please try 64bit and let me know so i may update this information
+1. T95
+   1. a couple of folks have not had success with this box
 
 ***
 
