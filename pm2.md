@@ -20,7 +20,7 @@ Advantages:
 1. Far more reliable than using ssh to run programs such as MAD.  Using ssh from home to VPS to operate MAD dies when the connection dies or the terminal crashes.  Don't be that guy/girl/whatever. 
 
 Disadvantages:
-1.  On occasion I type pms instead of pm2.  Edits - I have been directed that the first rule of a club is to not talk about said club.  Probably not worth figuring out if it is psychological projection or something freudian...
+1.  On occasion I type pms instead of pm2.  Edits - I have been directed that the first rule of a club is to not talk about said club.  Probably not worth figuring out if it is psychological projection, trauma or something freudian...
 
 # Installation of pm2
 
