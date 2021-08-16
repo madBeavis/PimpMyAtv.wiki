@@ -8,6 +8,7 @@ isdor posted how he unbricked his device [here](https://discordapp.com/channels/
 
 https://blog.danman.eu/bricking-and-unbricking-vontar-x96-mini/
 https://forum.xda-developers.com/t/need-help-with-soft-bricked-x96-2gb-16gb-version.3817102/
+https://www.youtube.com/watch?v=wnfBGAiZtcY&t=144s
 
 # h96 pro+
 
@@ -18,6 +19,7 @@ https://discord.com/channels/465247740553592832/590787129458688000/8095972157430
 https://discord.com/channels/465247740553592832/720947041156464651/744293249740570726
 https://forum.freaktab.com/forum/main-category/main-forum/637675-nand-chip-mask-rom-mode-short-location/page34
 
-# general video
+# general information
 
 https://www.youtube.com/watch?v=OyZJVD5SbSY
+https://www.youtube.com/watch?v=CUfKNNgxb9E
