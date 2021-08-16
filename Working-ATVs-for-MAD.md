@@ -2,29 +2,30 @@
 
 The following is a best faith effort to keep track of ATVs that work with either 32 or 64 bit version of MADrom.  This list does not absolve you of doing your homework in Discord.  The landscape has changed drastically since the start of the 2020.  If there is an ATV that you know works or not, let me know by private message or tag in discord.
 
-For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb version of x96 mini and expect it to run well, if at all.  nfs may help, but just get a 2gb version, although merely mentioning nfs on discord triggers some!
+For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb version of x96 mini or a95x f1 and expect it to run well, if at all.  nfs may help, but just get a 2gb version.  Do be warned, merely mentioning nfs on discord triggers some!
 
 # Known working
 
 1. x96 mini
    1. Please see its own [page](https://github.com/madBeavis/PimpMyAtv/wiki/x96-mini).  Only specific versions work.
-   2. s905w 2/16gb
-   3. works on 32 and 64 bit
+   1. s905w 2/16gb
+   1. works on 32 and 64 bit
 1. a95x f1
    1. s905w 2/16gb
-   2. no known versions that are incompatible with MAD
-   3. works on 32 and 64 bit
-   4. has mac address issues
+   1. no known versions that are incompatible with MAD
+   1. works on 32 and 64 bit
+   1. has mac address issues, i.e. all have the same one.  search for 'unifykeys' in discord or figure out how to do it through MAD.
 1. s10 mini
    1. essentially an a95x f1 in a different shell
-   2. may be subject to the mac address issues of a95x f1
+   1. may be subject to the mac address issues of a95x f1
 1. tx9s
    1. s912 2/8gb
-   2. works on 32 and 64 bit
-1. u2c turbo x/z and r box
+   1. works on 32 and 64 bit
+1. u2c turbo x/z and r box pro
    1. s912 3/16gb
-   2. a couple of us have run these in 32 and 64 bit
-   3. impossible to find
+   1. a couple of us have run these in 32 and 64 bit
+   1. rbox does not work with autoconfig, so manual setup on 32 or 64 bit
+   1. impossible to find
 1. tx3 mini
    1. there are a s905w version and s912 version.  i ordered s905w version off amazon, got the s912.
       1. s905w version apparently [works](https://discord.com/channels/465247740553592832/590787129458688000/876083418134355989)   
@@ -36,11 +37,11 @@ For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb 
 
 1. tx3 mini s912
    1. works in 32bit
-   2. no beuno in 64bit
+   1. no beuno in 64bit
 1. w95
    1. s905w 2/16gb
-   2. only confirmed to be working on 32bit [here](https://discord.com/channels/465247740553592832/590787129458688000/872133967275524116)
-   3. could someone please try 64bit and let me know so i may update this information
+   1. only confirmed to be working on 32bit [here](https://discord.com/channels/465247740553592832/590787129458688000/872133967275524116)
+   1. could someone please try 64bit and let me know so i may update this information
 1. T95
    1. a couple of folks have not had success with this box
 
@@ -48,16 +49,15 @@ For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb 
 
 # Exploring new boxes
 
-1. 32bit version of MADrom has a better chance at working on random boxes as the drivers are more generic
-1. you won't be able to benefit from MADrom goodness unless you port the files over
+1. 32bit version of MADrom has a better chance at working on random boxes as the drivers are more generic than 64 bit
 1. success has only been had with ATVs that have AmLogic CPUs
-1. no one has had luck with allwinner or rockchip based ATV.  there are custom roms, but some of the forums tend to be in russian, which is hard to translate on websites. hopefully someone gets lucky, as these boxes are cheaper than amlogic based ones.
-2. if you want to try another ATV, here are some things to note:   
+1. no one has had luck with allwinner or rockchip based ATV.  there are custom roms, but some of the forums tend to be in russian, which is hard to translate on websites. hopefully someone gets lucky, as these boxes are cheaper than amlogic based ones and actually available.
+1. if you want to try another ATV, here are some things to note:   
    1. start by googling `atvname custom rom`.  if no results show success, probably best to just avoid the box
    1. freaktab.com is a good place to begin
-   2. do know you have to pass safetynet, there are some magisk modules that can help, but would consider them untested for our purpose unless someone experience with ATVs reports back
+   1. do know you have to pass safetynet, there are some magisk modules that can help, but would consider them untested for our purpose unless someone experience with MAD & ATVs reports back
       1. [link #1](https://forum.xda-developers.com/t/safety-net-fix-for-custom-roms.4255195/)
-   3. most custom roms are 32bit, which is only as good as people with shit phones complain more than niantic wants folks to move over to 64bit
+   1. most custom roms are 32bit, which is only as good as people with shit phones complain more than niantic wants folks to move over to 64bit
    1. 32bit madrom is based off ATV Experience
-3. the 64bit roms came from khadas.com to start.  the s905d3 variant has not been explored, could work since it is a s905y3 variant.
-4. building custom roms is not for the faint of heart, but there are guides on the internet on how to do such
+1. the 64bit roms came from khadas.com to start.  the s905d3 variant has not been explored, could work since it is a s905y3 variant.
+1. building custom roms is not for the faint of heart, but there are guides on the internet on how to do such
