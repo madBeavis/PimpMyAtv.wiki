@@ -30,6 +30,8 @@ For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb 
    1. there are a s905w version and s912 version.  i ordered s905w version off amazon, got the s912.
       1. s905w version apparently [works](https://discord.com/channels/465247740553592832/590787129458688000/876083418134355989)   
       1. s912 version appeared to work on 32bit, but did not run well with 64bit
+1. X96 Max 4g/32gb s905x2
+   1.  See pinned post in #ATV
 
 ***
 
