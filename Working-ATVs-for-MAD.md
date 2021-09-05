@@ -8,6 +8,9 @@ As long as it runs, boxes with the same chip will perform in a manner that is in
 
 # Known working
 
+1. Ihomelife HLQ Max
+   1. appears to be a tx9s clone, only tested on 64bit madrom by myself
+   1. https://offer.alibaba.com/cps/19u35fdo?bm=cps&src=saf&tp1=42qyuqmhhfepsb0rqam3quwcj7pd1291&url=https%3A%2F%2Fwww.alibaba.com%2Fproduct-detail%2Fall_1600074823199.html
 1. x96 mini
    1. Please see its own [page](https://github.com/madBeavis/PimpMyAtv/wiki/x96-mini).  Only specific versions work.
    1. s905w 2/16gb
@@ -48,9 +51,6 @@ As long as it runs, boxes with the same chip will perform in a manner that is in
    1. could someone please try 64bit and let me know so i may update this information
 1. T95
    1. a couple of folks have not had success with this box
-1. Ihomelife HLQ Max
-   1. appears to be a tx9s clone, only tested on 64bit madrom by myself
-   1. https://offer.alibaba.com/cps/19u35fdo?bm=cps&src=saf&tp1=42qyuqmhhfepsb0rqam3quwcj7pd1291&url=https%3A%2F%2Fwww.alibaba.com%2Fproduct-detail%2Fall_1600074823199.html
 
 ***
 
