@@ -23,6 +23,8 @@ The second and likely cheaper option is using a USB A to barrel connector.  The 
 
 Note: since these cables are cheap crap from China, it would be advised to at least continuity test them prior to use.  In addition, if they go bad, it has been demonstrated that they can at least stop power to other devices and possibly kill your whole power adapter.  How do you mitigate?  It may be extreme for some, but use a power supply and individually fuse the devices as shown in my [build](https://github.com/madBeavis/PimpMyAtv/wiki/The-Build).
 
+The polarity on the barrels is simply negative on the outside and positive inside.  But don't be afraid to test your stock bricks to verify.
+
 You always have the option of making use of the cable from the stock brick.  Cut and use as you see fit.
 
 # Voltage drop
