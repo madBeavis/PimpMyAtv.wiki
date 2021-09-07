@@ -24,6 +24,8 @@ tx9s:
   * [Part 3](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/%C6%A4%F0%9D%90%8E%E1%8E%B6%CF%8C%EF%BC%AC%C4%AE%E2%92%B7%E2%84%9D%E1%97%B4%20tx9s%20--%20Gitter.stl)
 
 x96 mini:
+* ExXtReMe86
+  * https://www.thingiverse.com/thing:4619878
 * G3neral
   * Holder - [Discord](https://discord.com/channels/465247740553592832/590787129458688000/832312191561498687) / [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/G3neral%20--%20x96_holder.stl)
   * Two x96 mini designs - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/680120433131126828) / [Wiki](https://github.com/madBeavis/PimpMyAtv/tree/master/Files)
