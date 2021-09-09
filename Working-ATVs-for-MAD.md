@@ -31,11 +31,6 @@ As long as it runs, boxes with the same chip will perform in a manner that is in
    1. a couple of us have run these in 32 and 64 bit
    1. rbox does not work with autoconfig, so manual setup on 32 or 64 bit
    1. impossible to find
-1. tx3 mini
-   1. there are a 3 versions.  i ordered s905w version off amazon, got the s912.
-      1. s905w version apparently [works](https://discord.com/channels/465247740553592832/590787129458688000/876083418134355989)   
-      1. s912 version appeared to work on 32bit for myself, but did not run well with 64bit
-      1. s905x version also exists, will have to see if someone can get it running [discord](https://discord.com/channels/465247740553592832/590787129458688000/885496328094908416)
 1. X96 Max 4g/32gb s905x2
    1.  See pinned post in #ATV to download this file https://cdn.discordapp.com/attachments/590787129458688000/592783327996674068/howto_install_X96_MAX.pdf
 
@@ -43,9 +38,11 @@ As long as it runs, boxes with the same chip will perform in a manner that is in
 
 # Not working / partially working
 
-1. tx3 mini s912
-   1. works in 32bit
-   1. no beuno in 64bit
+1. tx3 mini
+   1. there are a 3 versions.  i ordered s905w version off amazon, got the s912.
+      1. s905w version apparently [works](https://discord.com/channels/465247740553592832/590787129458688000/876083418134355989)   
+      1. s912 version appeared to work on 32bit for myself, but did not run well with 64bit
+      1. s905x version also exists, will have to see if someone can get it running [discord](https://discord.com/channels/465247740553592832/590787129458688000/885496328094908416)
 1. w95
    1. s905w 2/16gb
    1. only confirmed to be working on 32bit [here](https://discord.com/channels/465247740553592832/590787129458688000/872133967275524116)
