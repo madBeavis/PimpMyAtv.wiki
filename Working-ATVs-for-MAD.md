@@ -14,7 +14,7 @@ As long as it runs, boxes with the same chip will perform in a manner that is in
 1. tx3 mini
    1. there are a 4 versions now (2021-09-11), only s905w and s905x version has been proven to work, so avoid the others (discussed below)
       1. s905w version works according to Mag3sticL on [discord](https://discord.com/channels/465247740553592832/590787129458688000/876083418134355989)
-      1. StefNotThatSnop posted his procedure on [discord](https://discord.com/channels/465247740553592832/590787129458688000/886230060787445811)
+      1. StefNotThatSnop found one with s905x chip, posted his procedure on [discord](https://discord.com/channels/465247740553592832/590787129458688000/886230060787445811)
 1. x96 mini
    1. Please see its own [page](https://github.com/madBeavis/PimpMyAtv/wiki/x96-mini).  Only specific versions work.
    1. s905w 2/16gb
