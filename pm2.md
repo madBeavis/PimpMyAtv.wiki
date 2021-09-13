@@ -102,4 +102,4 @@ The examples are as follows:
    * do the same for namefetcher
      * `pm2 start name_fetcher.js --name="namefetcher" --interpreter="node" --cron="10 */2 * * *" --no-autorestart`
 1. Command line parameters
-There are many, google for them or check from some of the links provided above.  For example, `pm2 start start.py -v` will not work.  You must add debug option by adding the parameter to the above command: `pm2 start start.py --node-args="-v" --interpreter="python3"`.  Admittedly this is a silly command to do with pm2 and mad, but the principle applies to say you want mad to utilize a different config file.
+There are many, google for them or check from some of the links provided above.  For example, `pm2 start start.py -v` does not work as intended.  To do command line parameters, you must specify them as say 'pm2 start start.py -- -cf SomeCrazy2ndConfigRunningMadFromSameDirectory.ini` to start a second instance of mad from the same directory by specifying a different config file.
