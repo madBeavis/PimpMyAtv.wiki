@@ -12,6 +12,7 @@ Some knowns voltages/devices are as follows:
 The tannix tx9s has apparently come with 5v and 12v power bricks.
 
 * 12v
+  * ihomelife s912, verified by Beavis
   * tx9s s912 2/8, verified by Beavis, Stuck7Throttle, ExplodingBanana, krzthehunter and others
   * Several accomplished users have reported being able to run tx9s provided with 12v brick via barrel on 5v as it appears that there is internal voltage stepdown from 12v to 5 (note to those inclined, could run a few leveling tests, frequency checks and/or temperature checks)
 * 5v
