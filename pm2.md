@@ -96,10 +96,11 @@ The examples are as follows:
 `pm2 start main.py --name="MADevice" --interpreter="/path/to/your_pa-pvp_venv/bin/python3"`
 1. namefetcher and stopwatcher using pm2.
    * be sure to use the `--no-autorestart` flag so you don't hammer the backend.  this flag keeps pm2 from restarting the process when it stops.  it will be restarted by the cron flag
-   * i set my namefetcher to run before stopwatcher every 2 hours with minutes after the hour to work with my router reboot
+   * i set my namefetcher to run before stopwatcher every hour to get alerted to retrieve new names and then get alerts
+   * be sure to set the `no-autorestart` flag, as they will continually run otherwise
    * setup stopwatcher to run on pm2
-     * `pm2 start stop_watcher.py --name="stopwatcher" --interpreter="python3" --cron="15 */2 * * *" --no-autorestart`
+     * `pm2 start stop_watcher.py --interpreter="python3" --cron-restart  "0 */1 * * *" --name "stopwatcher"  --no-autorestart`
    * do the same for namefetcher
-     * `pm2 start name_fetcher.js --name="namefetcher" --interpreter="node" --cron="10 */2 * * *" --no-autorestart`
+     * `pm2 start name_fetcher.js --cron-restart "5 */1 * * *" --interpreter "node" --name "name_fetcher" --no-autorestart`
 1. Command line parameters
 There are many, google for them or check from some of the links provided above.  For example, `pm2 start start.py -v` does not work as intended.  To do command line parameters, you must specify them as say `pm2 start start.py -- -cf SomeCrazy2ndConfigRunningMadFromSameDirectory.ini` to start a second instance of mad from the same directory by specifying a different config file.
