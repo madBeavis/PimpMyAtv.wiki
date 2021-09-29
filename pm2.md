@@ -95,7 +95,7 @@ The examples are as follows:
 1. MADevice
 `pm2 start main.py --name="MADevice" --interpreter="/path/to/your_pa-pvp_venv/bin/python3"`
 1. namefetcher and stopwatcher using pm2.
-   * be sure to use the `--no-autorestart` flag so you don't hammer the backend.  this flag keeps pm2 from restarting the process when it stops.  it will be restarted by the cron flag
+   * be sure to use the `--no-autorestart` flag so you don't hammer the backend.  this flag keeps pm2 from restarting the process when it stops.  it will be restarted by the `--cron-restart` flag
    * i set my namefetcher to run before stopwatcher every hour to get alerted to retrieve new names and then get alerts
    * be sure to set the `no-autorestart` flag, as they will continually run otherwise
    * setup stopwatcher to run on pm2
