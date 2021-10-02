@@ -72,7 +72,7 @@ RocketMAD has some helper functionality that you can enable to clean up your dat
 
 Make sure you have an SSD on your scanning machine (real, vm or vps), not a spinning drive.  A quick and dirty benchmark can be found [here](http://www.servermom.org/check-disk-performance-io-speed-server/910/).  After the run, do delete the test file generated as it is 1gig in size.  For reference, my cheap VPS used for maps does ~500mb/sec, my NVME WD Black on my scanning machine did ~1.5GB/sec and my new mini computer for scanning does ~1.4GB/sec.
 
-If you have a shitty cheap vps, consider upgrading.  Slow is not good.
+If you have a shitty cheap vps, consider upgrading.  A small one may suffice when you start, but consider upgraded processors and ram as your setup increases in size.
 
 There are a couple options you can change in MAD config file, `mitmreceiver_data_workers` and `db_poolsize`, with both defaulting to 2.  [Per snoopy](https://discord.com/channels/465247740553592832/467318166620471296/628143418698104833), set your `mitmreceiver_data_workers` to your count of devices.  But of course there is some discussion if this is optimal, as all devices won't likely be writing data at the same time.  The rule of thumb for `db_poolsize` used to be one less than data worker, but there has been discussion for an ideal value, so play with it.  For both of the prior values in config, experiment and benchmark.  You can also uncomment `mitm_ignore_pre_boot` to have mad discard data they have prior to the start of MAD, in case your MITM gets backed up right away.
 
