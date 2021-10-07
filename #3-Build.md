@@ -4,15 +4,17 @@ WIP as of 2021-10-06
 
 For my third public build, I decided to go another direction from my usual Numato relay based setup, so I choose a POE build.  Overall, it accomplishes the same thing as my prior two build, keeps my atv setup running well and without intervention.
 
-Even though it is a simple build, I decided to document it as there is very little done in regards to accomplishing a POE build from start to finish with pertinent details covered.  I search the discord, didn't find many specifics but plenty of generalities.  For power cycling the devices, I found very little and in fact it took my allotment of googlefoo for the day to find a method that worked.
+Even though it is a simple build, I decided to document it as there is very little done in regards to accomplishing a POE build from start to finish with pertinent details covered in one easy to reference location.  I search the discord, didn't find many specifics but plenty of generalities that "poe just works".  For power cycling the devices, I found very little and in fact it took my allotment of googlefoo for a few days to find a method that worked.
 
 # ATVs
 
-The atvs used in the build are s912 based consisting of tx9s and ihomelife I found.  For the first two build, I got tired of the mess.  For this build, my wife got tired of the mess that results from just adding on atv upon atv outside of something specifically designed to house atv in a responsible manner.  Initially, I had planned on 28 ihomelife and 15 tx9s, but also decided to throw 3 of my rbox s912 in on a shelf to get them out of visible view.
+The atvs used in the build are s912 based consisting of tx9s and ihomelife I found.  For the first two build, I got tired of the mess, so did a build.  For this build, my wife got tired of the mess that results from just adding atv upon atv outside of something specifically designed to house atv in a responsible manner.  Initially, I had planned on 28 ihomelife and 15 tx9s, but also decided to throw 3 of my rbox s912 in on a shelf to get them out of visible view.  I then ordered 20 more ihomelife, so an expansion before it was even finished.
 
 # Storing ATVs
 
 Instead of doing some crazy custom machining like I did in my first build, I went with a 3d printed design.  Thanks for General for the original (x96 version)[G3neral] and Ƥ𝐎ᎶόＬĮⒷℝᗴ for the (tx9s version)[https://discord.com/channels/465247740553592832/590787129458688000/764200814100348928] for their work.  I went with the Arctic P12 fans recommended by Ƥ𝐎ᎶόＬĮⒷℝᗴ as they are solid fans at a reasonable price.
+
+I don't own a 3d printer.  If I did, it would probably be just used to make ATV parts and little phallus designs that I put magnets in to attach onto people's vehicles.  Or maybe small ones that attach to windshield wipers, can only imagine my friends discovering them when they it rains.  Probably even funnier than the chapstick trick one can do on vehicles, draw a design in chapstick, they don't see and drive around picking up dirt, which eventually yields a design from the dust.
 
 # Housing all of it
 
