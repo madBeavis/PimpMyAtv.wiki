@@ -40,7 +40,7 @@ After getting things running, I purchased 20 more ihomelife ATVs, so I will be a
 
 # Splitters
 
-For the build, I got the cheapest active ones that would work on [Amazon](https://www.amazon.com/gp/product/B07BP7MB48/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1).  Not much to them, just pick the right voltage and right connector.
+For the build, I got the cheapest active ones that would work on [Amazon](https://www.amazon.com/gp/product/B07BP7MB48/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1).  Not much to them, just pick the right voltage and right connector, which was 12v and 5.5x2.1mm for these s912 based ATVs.
 
 # RebootMadDevice
 
