@@ -32,3 +32,7 @@ The heart of the build is the POE switch.  Based on what information I could fin
 
 To keep things clean, I also purchased a Netgear 5 port gigabit switch.  I had initially figured on running 48 atv and filling all the ports.  Since I had planned to set my shiny new ryzen based scanning box on top of the case, I needed more ports.  So the Cisco uplink goes into the Netgear, which then uplinks to my Asus AC-GT5300 router.
 
+For cables, I went overkill with (CAT8)[https://www.amazon.com/gp/product/B08THY4RPN/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1] from Amazon.  If I can't do sexy wiring, at least I can buy sexy wires.  When I started ordering the, the limit was 10 @ $2.99.  The price went up to $3.99 and they dropped the limit to one per order by the time I was done.
+
+
+
