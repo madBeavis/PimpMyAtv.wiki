@@ -12,7 +12,7 @@ The atvs used in the build are s912 based consisting of tx9s and ihomelife I fou
 
 # Storing ATVs
 
-Instead of doing some crazy custom machining like I did in my first build, I went with a 3d printed design.  Thanks for General for the original (x96 version)[G3neral] and Ƥ𝐎ᎶόＬĮⒷℝᗴ for the (tx9s version)[https://discord.com/channels/465247740553592832/590787129458688000/764200814100348928] for their work.  I went with the Arctic P12 fans recommended by Ƥ𝐎ᎶόＬĮⒷℝᗴ as they are solid fans at a reasonable price.
+Instead of doing some crazy custom machining like I did in my first build, I went with a 3d printed design.  Thanks for G3neralfor the original [x96 version]() and Ƥ𝐎ᎶόＬĮⒷℝᗴ for the [tx9s version](https://discord.com/channels/465247740553592832/590787129458688000/764200814100348928) for their work.  I went with the Arctic P12 fans recommended by Ƥ𝐎ᎶόＬĮⒷℝᗴ as they are solid fans at a reasonable price.
 
 I don't own a 3d printer.  If I did, it would probably be just used to make ATV parts and little phallus designs that I put magnets in to attach onto people's vehicles.  Or maybe small ones that attach to windshield wipers, can only imagine my friends discovering them when they it rains.  Probably even funnier than the chapstick trick one can do on vehicles, draw a design in chapstick, they don't see and drive around picking up dirt, which eventually yields a design from the dust.
 
@@ -34,7 +34,7 @@ The heart of the build is the POE switch.  Based on what information I could fin
 
 To keep things clean, I also purchased a Netgear 5 port gigabit switch.  I had initially figured on running 48 atv and filling all the ports.  Since I had planned to set my shiny new ryzen based scanning box on top of the case, I needed more ports.  So the Cisco uplink goes into the Netgear, which then uplinks to my Asus AC-GT5300 router.
 
-For cables, I went overkill with (CAT8)[https://www.amazon.com/gp/product/B08THY4RPN/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1] from Amazon.  If I can't do sexy wiring, at least I can buy sexy wires.  When I started ordering the, the limit was 10 @ $2.99.  The price went up to $3.99 and they dropped the limit to one per order by the time I was done.
+For cables, I went overkill with [CAT8](https://www.amazon.com/gp/product/B08THY4RPN/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1) from Amazon.  If I can't do sexy wiring, at least I can buy sexy wires.  When I started ordering the, the limit was 10 @ $2.99.  The price went up to $3.99 and they dropped the limit to one per order by the time I was done.
 
 After getting things running, I purchased 20 more ihomelife ATVs, so I will be adding a second switch to accommodate the expansion.
 
