@@ -38,6 +38,10 @@ For cables, I went overkill with [CAT8](https://www.amazon.com/gp/product/B08THY
 
 After getting things running, I purchased 20 more ihomelife ATVs, so I will be adding a second switch to accommodate the expansion.
 
+# Splitters
+
+For the build, I got the cheapest active ones that would work on [Amazon](https://www.amazon.com/gp/product/B07BP7MB48/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1).  Not much to them, just pick the right voltage and right connector.
+
 # RebootMadDevice
 
 It took oddly high amount of googling to find how to control the POE on the switch.  Not much on discord either, but it has been done.
