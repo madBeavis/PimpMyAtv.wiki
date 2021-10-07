@@ -12,7 +12,7 @@ The atvs used in the build are s912 based consisting of tx9s and ihomelife I fou
 
 # Storing ATVs
 
-Instead of doing some crazy custom machining like I did in my first build, I went with a 3d printed design.  Thanks for General for the original (x96 version)[G3neral] and Ƥ𝐎ᎶόＬĮⒷℝᗴ for the (tx9s version)[https://discord.com/channels/465247740553592832/590787129458688000/764200814100348928] for their work.
+Instead of doing some crazy custom machining like I did in my first build, I went with a 3d printed design.  Thanks for General for the original (x96 version)[G3neral] and Ƥ𝐎ᎶόＬĮⒷℝᗴ for the (tx9s version)[https://discord.com/channels/465247740553592832/590787129458688000/764200814100348928] for their work.  I went with the Arctic P12 fans recommended by Ƥ𝐎ᎶόＬĮⒷℝᗴ as they are solid fans at a reasonable price.
 
 # Housing all of it
 
@@ -20,7 +20,7 @@ To house the setup, I got an (18u server rack)[https://www.amazon.com/gp/product
 
 # Cooling
 
-I will have to see what temperatuers are yielded for device operation once I get the 3d printed parts.  The rack does have a 120v discharge fan on top.  There is holes for a fan on the bottom that one could use for intake, but given the quantity of hair from 5 dogs and who knows how many cats, I will see how things go.  Instead of filling my build with pet hair, I will probably install a discharge fan even though it is on the bottom.
+I will have to see what temperatures are yielded for device operation once I get the 3d printed parts.  The rack does have a 120v discharge fan on top.  There is holes for a fan on the bottom that one could use for intake, but given the quantity of hair from 5 dogs and who knows how many cats, I will see how things go.  Instead of filling my build with pet hair, I will probably install a discharge fan even though it is on the bottom.
 
 # Miscellaneous power
 
@@ -34,5 +34,12 @@ To keep things clean, I also purchased a Netgear 5 port gigabit switch.  I had i
 
 For cables, I went overkill with (CAT8)[https://www.amazon.com/gp/product/B08THY4RPN/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1] from Amazon.  If I can't do sexy wiring, at least I can buy sexy wires.  When I started ordering the, the limit was 10 @ $2.99.  The price went up to $3.99 and they dropped the limit to one per order by the time I was done.
 
+# RebootMadDevice
 
+It took oddly high amount of googling to find how to control the POE on the switch.  Not much on discord either, but it has been done.
+
+I prefer to run RMD separate from MAD, so I am on version 1.  I will assume you are already familiar with how to setup the config portion of RMD.  The IP address for my switch is 192.168.8.4.  You will have to set your community string under `SNMP -> Communities`.  The ATV presented here is on port #12.  The following are the commands direct from my config file for controlling said device:
+
+* PowerON_Device_055: /usr/bin/snmpset -v2c -c CommunityString 192.168.8.4 1.3.6.1.2.1.105.1.1.1.3.1.12 i 1
+* PowerOFF_Device_055: /usr/bin/snmpset -v2c -c CommunityString 192.168.8.4 1.3.6.1.2.1.105.1.1.1.3.1.12 i 2
 
