@@ -18,7 +18,7 @@ I don't own a 3d printer.  If I did, it would probably be just used to make ATV 
 
 # Housing all of it
 
-To house the setup, I got an (18u server rack)[https://www.amazon.com/gp/product/B017GAVCI0/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1] from Amazon.  Not much to say, but I did get something to house further expansion versus the size that I needed at the current moment.  This rack did come with
+To house the setup, I got an [18u server rack](https://www.amazon.com/gp/product/B017GAVCI0/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1) from Amazon.  Not much to say, but I did get something to house further expansion versus the size that I needed at the current moment.  This rack did come with
 
 # Cooling
 
