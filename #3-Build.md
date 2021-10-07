@@ -2,9 +2,9 @@ WIP as of 2021-10-06
 
 # POE build
 
-For my third public build, I decided to go another direction from my usual Numato relay based setup, so I choose a POE build.  Overall, it accomplishes the same thing as my prior two build, keeps my atv setup running well and without intervention.
+For my third public build, I decided to go another direction from my usual Numato relay based setups, so I choose a POE build.  Overall, it accomplishes the same thing as my prior two build, keeps my atv setup running well and without intervention.
 
-Even though it is a simple build, I decided to document it as there is very little done in regards to accomplishing a POE build from start to finish with pertinent details covered in one easy to reference location.  I search the discord, didn't find many specifics but plenty of generalities that "poe just works".  For power cycling the devices, I found very little and in fact it took my allotment of googlefoo for a few days to find a method that worked.
+Even though it is a simple build, I decided to document it as there is very little done in regards to accomplishing a POE build from start to finish with details covered in one easy to reference location.  I searched the discord, but didn't find enough of the specifics to accomplish the task but plenty of generalities that "poe just works".  For power cycling the devices, I found very little and in fact it took my allotment of googlefoo for a few days to find a method that worked.
 
 # ATVs
 
