@@ -1,0 +1,34 @@
+WIP as of 2021-10-06
+
+# POE build
+
+For my third public build, I decided to go another direction from my usual Numato relay based setup, so I choose a POE build.  Overall, it accomplishes the same thing as my prior two build, keeps my atv setup running well and without intervention.
+
+Even though it is a simple build, I decided to document it as there is very little done in regards to accomplishing a POE build from start to finish with pertinent details covered.  I search the discord, didn't find many specifics but plenty of generalities.  For power cycling the devices, I found very little and in fact it took my allotment of googlefoo for the day to find a method that worked.
+
+# ATVs
+
+The atvs used in the build are s912 based consisting of tx9s and ihomelife I found.  For the first two build, I got tired of the mess.  For this build, my wife got tired of the mess that results from just adding on atv upon atv outside of something specifically designed to house atv in a responsible manner.  Initially, I had planned on 28 ihomelife and 15 tx9s, but also decided to throw 3 of my rbox s912 in on a shelf to get them out of visible view.
+
+# Storing ATVs
+
+Instead of doing some crazy custom machining like I did in my first build, I went with a 3d printed design.  Thanks for General for the original (x96 version)[G3neral] and Ƥ𝐎ᎶόＬĮⒷℝᗴ for the (tx9s version)[https://discord.com/channels/465247740553592832/590787129458688000/764200814100348928] for their work.
+
+# Housing all of it
+
+To house the setup, I got an (18u server rack)[https://www.amazon.com/gp/product/B017GAVCI0/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1] from Amazon.  Not much to say, but I did get something to house further expansion versus the size that I needed at the current moment.  This rack did come with
+
+# Cooling
+
+I will have to see what temperatuers are yielded for device operation once I get the 3d printed parts.  The rack does have a 120v discharge fan on top.  There is holes for a fan on the bottom that one could use for intake, but given the quantity of hair from 5 dogs and who knows how many cats, I will see how things go.  Instead of filling my build with pet hair, I will probably install a discharge fan even though it is on the bottom.
+
+# Miscellaneous power
+
+To power the fans on the 3d printed setup, I installed a standard 12v power supply and fuse block setup.  No need to cover such here as they are covered on my other builds.  I just slapped them on the back wall of the rack.
+
+# Networking
+
+The heart of the build is the POE switch.  Based on what information I could find and recommendation of some kind folks, I bought a `SF300-48PP 48-Port 10/100 PoE+ Managed Switch` off of ebay for $67 shipped to the house.  Remarkably cheap considering what it offers.  Powered it up, checked my router for DHCP assignment and pointed a web browser at it.  There is an extensive management console, even though I use SNMP from the command line to power cycle devices.  Do note that "cisco"/"cisco" is the default credentials for this device.
+
+To keep things clean, I also purchased a Netgear 5 port gigabit switch.  I had initially figured on running 48 atv and filling all the ports.  Since I had planned to set my shiny new ryzen based scanning box on top of the case, I needed more ports.  So the Cisco uplink goes into the Netgear, which then uplinks to my Asus AC-GT5300 router.
+
