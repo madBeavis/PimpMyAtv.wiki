@@ -12,7 +12,7 @@ As long as it runs, boxes with the same chip will perform in a manner that is in
    1. appears to be a tx9s clone, only tested on 64bit madrom by myself
    1. https://offer.alibaba.com/cps/19u35fdo?bm=cps&src=saf&tp1=42qyuqmhhfepsb0rqam3quwcj7pd1291&url=https%3A%2F%2Fwww.alibaba.com%2Fproduct-detail%2Fall_1600074823199.html
 1. tx3 mini
-   1. there are a 4 versions now (2021-09-11), only s905w and s905x version has been proven to work, so avoid the others (discussed below)
+   1. there are a 4 versions now (2021-11-01), only s905w and s905x versions have been proven to work, so avoid the others (discussed below)
       1. s905w version works according to Mag3sticL on [discord](https://discord.com/channels/465247740553592832/590787129458688000/876083418134355989)
       1. StefNotThatSnop found one with s905x chip, posted his procedure on [discord](https://discord.com/channels/465247740553592832/590787129458688000/886230060787445811)
 1. x96 mini
@@ -43,9 +43,9 @@ As long as it runs, boxes with the same chip will perform in a manner that is in
 # Not working / partially working
 
 1. tx3 mini
-   1. there are a 3 versions.
+   1. there are currently 2 versions that don't work, as of 2021-11-01
       1. s912 version appeared to work on 32bit for myself, but did not run well with 64bit
-      1. s905x version also exists, will have to see if someone can get it running [discord](https://discord.com/channels/465247740553592832/590787129458688000/885496328094908416)
+      1. apparently an allwinner h313 version [discord](https://discord.com/channels/465247740553592832/590787129458688000/904804396842516530)
 1. w95
    1. s905w 2/16gb
    1. only confirmed to be working on 32bit [here](https://discord.com/channels/465247740553592832/590787129458688000/872133967275524116)
