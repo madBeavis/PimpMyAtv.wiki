@@ -22,7 +22,7 @@ To house the setup, I got an [18u server rack](https://www.amazon.com/gp/product
 
 # Cooling
 
-I will have to see what temperatures are yielded for device operation once I get the 3d printed parts.  The rack does have a 120v discharge fan on top.  There are holes for a fan on the bottom that one could use for intake, but given the quantity of hair from 5 dogs and who knows how many cats, I will see how things go.  Instead of filling my build with pet hair, I will probably install a discharge fan even though it is on the bottom - not ideal, but will at least pull more air into the server rack.
+I utilized the stl files from Pogolore for tx9s, which were based on the original design by G3neral.  Typical temps hover around 50c for the devices housed in the 3D printed housings.
 
 # Miscellaneous power
 
