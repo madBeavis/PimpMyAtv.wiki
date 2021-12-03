@@ -46,8 +46,12 @@ For the build, I got the cheapest active ones that would work on [Amazon](https:
 
 It took oddly high amount of googling to find how to control the POE portion on the switch.  Not much on discord either, but it has been done, so I had expect more.
 
-I prefer to run RMD separate from MAD, so I am on version 1.  I will assume you are already familiar with how to setup the config portion of RMD.  The IP address for my switch is 192.168.8.4.  You will have to set your community string under `SNMP -> Communities`.  The ATV presented here is on port #12.  The following are the commands direct from my config file for controlling said device:
+I prefer to run RMD separate from MAD, so I am on version 1.  I will assume you are already familiar with how to setup the config portion of RMD.  The IP address for my first setup switch is 192.168.8.4 and the second is 192.168.8.3.  You will have to set your community string under `SNMP -> Communities` and change other options to allow power control over SNMP, so do some googlefoo.  .  The ATV presented here is on port #12 for both switches.
+
+The following are the commands direct from my config file for controlling said devices:
 
 * PowerON_Device_055: /usr/bin/snmpset -v2c -c CommunityString 192.168.8.4 1.3.6.1.2.1.105.1.1.1.3.1.12 i 1
 * PowerOFF_Device_055: /usr/bin/snmpset -v2c -c CommunityString 192.168.8.4 1.3.6.1.2.1.105.1.1.1.3.1.12 i 2
+* PowerON_Device_081: /usr/bin/snmpset -v2c -c CommunityString  192.168.8.3 1.3.6.1.2.1.105.1.1.1.3.1.12 i 1
+* PowerOFF_Device_081: /usr/bin/snmpset -v2c -c CommunityString  192.168.8.3 1.3.6.1.2.1.105.1.1.1.3.1.12 i 2
 
