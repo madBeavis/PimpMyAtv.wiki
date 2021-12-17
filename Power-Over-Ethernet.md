@@ -6,7 +6,7 @@ For my 3rd build, I went with the recommendation of folks on Discord and went wi
 
 For splitters, you have to use the active variety.  I got some from [Amazon](https://www.amazon.com/gp/product/B07BP7MB48/), as I didn't want to wait a long time to get parts from China via AliWhatever.  Do note that the 12v are cheaper than 5v versions.  Also verify you get the proper sized barrel connector to fit your atv or procure some adapters.
 
-For cables, I got some from where else but [Amazon](https://www.amazon.com/gp/product/B08THY4RPN/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1].  Although probably not necessary, I used Cat8 cables due to larger guage wire compared to lower specification cables.
+For cables, I got some from where else but [Amazon](https://www.amazon.com/gp/product/B08THY4RPN/).  Although probably not necessary, I used Cat8 cables due to larger guage wire compared to lower specification cables.
 
 As with anything, do your research and verify parts are fit for purpose.
 
