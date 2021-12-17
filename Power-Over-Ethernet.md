@@ -16,5 +16,4 @@ Example items are listed below:
 * [POE adapter 5v active - aliexpress](https://www.aliexpress.com/item/4000207537568.html?spm=a2g0s.9042311.0.0.5c184c4dqJ3AYg)
 * [POE adapter 5v active - amazon](https://www.amazon.com/DSLRKIT-Splitter-Ethernet-Compliant-IEEE802-3af/dp/B01DOSOCEE/)
 
-
-My third build is a POE build.  
+My [third build](https://github.com/madBeavis/PimpMyAtv/wiki/%233-Build) is a POE build.  
