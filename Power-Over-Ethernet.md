@@ -1,4 +1,6 @@
-Another method to power devices would be to use power over ethernet (POE) switch.  The setup consists of a POE switch, compatible cables and active splitters.  Compared to the relay setup, this method does cost more, but is less of the DIY aspect compared to a relay setup.  Then you can setup [RebootMadDevice](https://github.com/GhostTalker/RebootMadDevice) to power cycle devices when they lose their shit.
+Another method to power devices would be to use power over ethernet (POE) switch.  The setup consists of a POE switch, compatible cables and active splitters.  Compared to the relay setup, this method does cost more, but is less of the DIY aspect compared to a relay setup.
+
+You can setup [RebootMadDevice](https://github.com/GhostTalker/RebootMadDevice) or [RebootPoEDevice](https://github.com/muckelba/RebootPoEDevice) to power cycle devices when they lose their shit.  I run the old standalone RMD, as it was running and I have relays in the mix also.  For a new POE setup, I would look at RPD.
 
 For my 3rd build, I went with the recommendation of folks on Discord and went with an used `SF300-48PP 48-Port 10/100 PoE+ Managed Switch` that I got off ebay for $67 shipped.  Powered it up, it worked great.  FYI, the default login credentials are "cisco"/"cisco".  You will have to source a reasonably priced one, but if you go with the one I purchased, it the research has been done in respect to integrating it with MAD.
 
