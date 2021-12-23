@@ -37,6 +37,8 @@ ATV rom 1.2.7 (32 bit) with current PD 1.3.3.10 and RGC 1.10.1.  Pogo was 175.2.
 
 Walker setup was fairly standard.  It only takes 5 areas to reach 30 on my NYC setup.  Routes are quick calculated (this was prior to ortools upgrade).  I wanted to minimize backtracking for any missed stops, so i set each walkerarea to rounds of 1.  You can find the fences and pokestop data on the [code](https://github.com/madBeavis/PimpMyAtv/tree/master/Leveling/geofences) portion of this wiki.
 
+2021 setup.  I upgraded my pc to a mini pc that has a Ryzen 9 5900hx, 32gb ram and 1tb Samsung 980 ssd.  The only atvs I using for leveling is my two remaining U2C s912 variants since they exist outside of my main setup and as such, not utilized as daily drivers.  Since I am lazy, I am running 32 bit madrom on both.  Still on a separate instance for MAD.
+
 ***
 
 # Leveling area
