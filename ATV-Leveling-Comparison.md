@@ -2,6 +2,8 @@
 
 Not much hard data exists to quantify how well ATVs perform against each other, so I decided to at least make an attempt to quantify it.  I didn't need anything super scientific, so I didn't go too overboard, just enough to reach clear conclusions.
 
+The initial test was done in 2020, so xp per spin was 250.  It is currently at 300xp per spin now, so one should be able to get to level 30 xp of 2 million in under 40 hours if done in an optimal manner.  Do watch for events that increase the xp amount and make accounts then.
+
 For the comparison, I have the following ATVs:
 
 1. x96 mini
