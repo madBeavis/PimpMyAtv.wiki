@@ -36,7 +36,7 @@ As long as it runs, boxes with the same chip will perform in a manner that is in
    1. s912 3/16gb
    1. a couple of us have run these in 32 and 64 bit
    1. rbox does not work with autoconfig, so manual setup on 32 or 64 bit
-   1. impossible to find
+   1. impossible to find for both
 1. X96 Max 4g/32gb s905x2
    1.  See pinned post in #ATV to download this file https://cdn.discordapp.com/attachments/590787129458688000/592783327996674068/howto_install_X96_MAX.pdf
 
