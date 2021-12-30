@@ -9,8 +9,10 @@ As long as it runs, boxes with the same chip will perform in a manner that is in
 # Known working
 
 1. Ihomelife HLQ Max
-   1. appears to be a tx9s clone, only tested on 64bit madrom by myself
-   1. https://offer.alibaba.com/cps/19u35fdo?bm=cps&src=saf&tp1=42qyuqmhhfepsb0rqam3quwcj7pd1291&url=https%3A%2F%2Fwww.alibaba.com%2Fproduct-detail%2Fall_1600074823199.html
+   1. appears to be a tx9s clone, only tested on 64bit madrom by myself.
+   1. i am currently running 30+ of them, they work fine.
+   1. some have had problems flashing, but it is likely too long of cable and/or user error
+   1. limited supply, so order now! https://offer.alibaba.com/cps/19u35fdo?bm=cps&src=saf&tp1=42qyuqmhhfepsb0rqam3quwcj7pd1291&url=https%3A%2F%2Fwww.alibaba.com%2Fproduct-detail%2Fall_1600074823199.html
 1. tx3 mini
    1. there are a 4 versions now (2021-11-01), only s905w and s905x versions have been proven to work, so avoid the others (discussed below)
       1. s905w version works according to Mag3sticL on [discord](https://discord.com/channels/465247740553592832/590787129458688000/876083418134355989)
