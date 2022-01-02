@@ -2,9 +2,9 @@
 
 The following is a best faith effort to keep track of ATVs that work with either 32 or 64 bit version of MADrom.  This list does not absolve you of doing your homework in Discord.  The landscape has changed drastically since the start of the 2020.  If there is an ATV that you know works or not, let me know by private message or tag in discord.
 
-For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb version of x96 mini or a95x f1 and expect it to run well, if at all.  NFS may help, but just get a 2gb version.  Do be warned, merely mentioning nfs on discord triggers some!
+For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb version of x96 mini or a95x f1 and expect it to run well, if at all.
 
-As long as it runs, boxes with the same chip will perform in a manner that is indistinguishable from another box that has the same chip.
+As long as it runs, boxes with the same chip will perform in a manner that is indistinguishable from another box that has the same chip.  For example, we started with the tx9s 2/8 s912.  Another found some 3/16 s912 that worked.  I found another 3/16 that works well.  Then I found the ihomelife s912 2/8, which is a tx9s clone.  Moral of the story is to do some research, buy one box and test it.
 
 # Known working
 
