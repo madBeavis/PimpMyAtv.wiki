@@ -29,6 +29,9 @@ As long as it runs, boxes with the same chip will perform in a manner that is in
 1. s10 mini
    1. essentially an a95x f1 in a different shell
    1. may be subject to the mac address issues of a95x f1
+1. W95 s905w
+   1. likely discontinued
+   1. reported as working by TiMXL73 on [discord](https://discord.com/channels/465247740553592832/465247740553592835/927247374861078571) for 64 bit version of rom
 1. tx9s
    1. s912 2/8gb
    1. works on 32 and 64 bit
