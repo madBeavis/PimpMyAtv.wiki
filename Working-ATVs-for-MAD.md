@@ -64,7 +64,7 @@ As long as it runs, boxes with the same chip will perform in a manner that is in
 1. no one has had luck with allwinner or rockchip based ATV.  there are custom roms, but some of the forums tend to be in russian, which is hard to translate on websites. hopefully someone gets lucky, as these boxes are cheaper than amlogic based ones and actually available.
 1. if you want to try another ATV, here are some things to note:   
    1. start by googling `atvname custom rom`.  if no results show success, probably best to just avoid the box
-   1. freaktab.com is a good place to begin
+   1. freaktab.com was a good place to begin, but it has close 2021-12-31.
    1. do know you have to pass safetynet, there are some magisk modules that can help, but would consider them untested for our purpose unless someone experience with MAD & ATVs reports back
       1. [link #1](https://forum.xda-developers.com/t/safety-net-fix-for-custom-roms.4255195/)
    1. most custom roms are 32bit, which is only as good as people with shit phones complain more than niantic wants folks to move over to 64bit
