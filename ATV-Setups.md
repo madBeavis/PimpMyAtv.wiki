@@ -84,7 +84,7 @@ GhostTalker
   * [picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Setups/GhostTalker06.jpg)
 
 kamieniarz
-* [picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Setups/kamieniarz01.jpg
+* [picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Setups/kamieniarz01.jpg)
 
 montesuma
 * [picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Setups/montesuma01.jpg)
