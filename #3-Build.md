@@ -36,7 +36,7 @@ To keep things cleaner in the server rack, I also purchased a Netgear 5 port gig
 
 For cables, I went overkill with [CAT8](https://www.amazon.com/gp/product/B08THY4RPN/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1) from Amazon.  If I can't do sexy wiring, at least I can buy sexy wires.  When I started ordering the, the limit was 10 @ $2.99.  The price went up to $3.99 and they dropped the limit to one per order by the time I was done.
 
-After getting things running, I purchased 20 more ihomelife ATVs, so I will be adding a second switch to accommodate the expansion.
+After getting things running, I started buying more ATV.  Now running 2x of same switch and a mix of tx9s and ihomelife ATVs.
 
 # Splitters
 
