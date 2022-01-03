@@ -29,6 +29,10 @@ Product links
 Picture:
 * https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Heatsinks/mudpunk01.jpg
 
+# 3d printing
+
+Head on over to the [3d printing page](https://github.com/madBeavis/PimpMyAtv/wiki/3D-printing) to find more information.
+
 # Stacking
 There appears to be minimal write-ups on the regarding stacking ATVs.  A basic and workable approach is using [M2 Plastic Risers](https://www.amazon.com/HVAZI-240pcs-Standoffs-Assortment-Male-Female/dp/B07JYSFMRY/).  Metal M2.5 may work with threading through the board, as with any tight fit, best to spit on it first.
 
