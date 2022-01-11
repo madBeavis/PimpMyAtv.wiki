@@ -42,6 +42,8 @@ As long as it runs, boxes with the same chip will perform in a manner that is in
    1. impossible to find for both
 1. X96 Max 4g/32gb s905x2
    1.  See pinned post in #ATV to download this file https://cdn.discordapp.com/attachments/590787129458688000/592783327996674068/howto_install_X96_MAX.pdf
+1. a95x r2
+   1. verified as working by [SkOODat](https://discord.com/channels/465247740553592832/590787129458688000/809231848815329300)
 
 ***
 
@@ -57,7 +59,7 @@ As long as it runs, boxes with the same chip will perform in a manner that is in
    1. could someone please try 64bit and let me know so i may update this information
 1. T95
    1. a couple of folks have not had success with this box
-
+   
 ***
 
 # Exploring new boxes
