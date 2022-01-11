@@ -4,7 +4,7 @@ The following is a best faith effort to keep track of ATVs that work with either
 
 For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb version of x96 mini or a95x f1 and expect it to run well, if at all.
 
-As long as it runs, boxes with the same chip will perform in a manner that is indistinguishable from another box that has the same chip.  For example, we started with the tx9s 2/8 s912.  Another found some 3/16 s912 that worked.  I found another 3/16 that works well.  Then I found the ihomelife s912 2/8, which is a tx9s clone.  Moral of the story is to do some research, buy one box and test it.
+As long as it runs, boxes with the same chip will perform in a manner that is indistinguishable from another box that has the same chip.  For example, we started with the tx9s 2/8 s912.  Another found some 3/16 s912 that worked.  I found another 3/16 that works well.  Then I found the ihomelife s912 2/8, which is a tx9s clone.  Moral of the story is to do some research, buy one box and test it.  I would propose a variant of the "he who smelt it, dealt it" principle: if you are willing to ask about one potentially working, you should be willing to try it.
 
 # Known working
 
