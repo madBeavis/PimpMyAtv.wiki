@@ -104,3 +104,13 @@ The examples are as follows:
      * `pm2 start name_fetcher.js --cron-restart "10 */1 * * *" --interpreter "node" --name "name_fetcher" --no-autorestart`
 1. Command line parameters
 There are many, google for them or check from some of the links provided above.  For example, `pm2 start start.py -v` does not work as intended.  To do command line parameters, you must specify them as say `pm2 start start.py -- -cf SomeCrazy2ndConfigRunningMadFromSameDirectory.ini` to start a second instance of mad from the same directory by specifying a different config file.
+
+# Cron Commands
+
+I didn't don't have enough material to make a specific cron page, but wanted to throw a few nice commands that can help your setup.
+
+1. Restart my main mad instance with cron every day (be sure to point to your node and pm2 on your distro)
+   1. 1 0 * * * /usr/bin/node /usr/local/bin/pm2 restart mad
+1. Update the wizard to latest versions, handy so you don't even have to mess with wizard once new versions of software when they become available
+   1. 0 19 * * * curl -X POST --user 'MadminUsername:MadminPassword' -H 'Content-Type: application/json-rpc' -d '{"call": "search_download"}' http://192.168.8.200/api/mad_apk >> /home/user/mad>
+
