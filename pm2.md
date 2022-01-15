@@ -113,4 +113,5 @@ I didn't don't have enough material to make a specific cron page, but wanted to 
    1. 1 0 * * * /usr/bin/node /usr/local/bin/pm2 restart mad
 1. Update the wizard to latest versions, handy so you don't even have to mess with wizard once new versions of software when they become available
    1. 0 19 * * * curl -X POST --user 'MadminUsername:MadminPassword' -H 'Content-Type: application/json-rpc' -d '{"call": "search_download"}' http://192.168.8.200/api/mad_apk >> /home/user/mad>
+   1. source on [discord](https://discord.com/channels/465247740553592832/523602714244939787/921444416433057902)
 
