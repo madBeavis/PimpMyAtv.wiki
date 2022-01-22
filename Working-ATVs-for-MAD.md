@@ -76,3 +76,4 @@ As long as it runs, boxes with the same chip will perform in a manner that is in
    1. 32bit madrom is based off ATV Experience
 1. the 64bit roms came from khadas.com to start.  the s905d3 variant has not been explored, could work since it is a s905y3 variant.
 1. building custom roms is not for the faint of heart, but there are guides on the internet on how to do such
+1. good luck has been had with s912 2/8 and 3/16gb versions, can't say there has been one that has failed to take 32bit madrom and most can do 64bit madrom.  look for ones with android 7.1 version.
