@@ -7,9 +7,9 @@ Use at your own discretion.
 
 # x96 mini
 
-https://blog.danman.eu/bricking-and-unbricking-vontar-x96-mini/
-https://forum.xda-developers.com/t/need-help-with-soft-bricked-x96-2gb-16gb-version.3817102/
-https://www.youtube.com/watch?v=wnfBGAiZtcY&t=144s
+1. https://blog.danman.eu/bricking-and-unbricking-vontar-x96-mini/
+1. https://forum.xda-developers.com/t/need-help-with-soft-bricked-x96-2gb-16gb-version.3817102/
+1. https://www.youtube.com/watch?v=wnfBGAiZtcY&t=144s
 
 # h96 pro+
 
