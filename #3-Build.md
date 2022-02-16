@@ -54,3 +54,6 @@ The following are the commands direct from my config file for controlling said d
 * PowerOFF_Device_055: /usr/bin/snmpset -v2c -c CommunityString 192.168.8.4 1.3.6.1.2.1.105.1.1.1.3.1.12 i 2
 * PowerON_Device_081: /usr/bin/snmpset -v2c -c CommunityString  192.168.8.3 1.3.6.1.2.1.105.1.1.1.3.1.12 i 1
 * PowerOFF_Device_081: /usr/bin/snmpset -v2c -c CommunityString  192.168.8.3 1.3.6.1.2.1.105.1.1.1.3.1.12 i 2
+
+# Update 2021-02-01
+Second POE switch I bought used died, hopefully replacement works longer than 3 months.
