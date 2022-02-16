@@ -13,6 +13,9 @@ LiquidArrogance aka "Private Particleboard"
 * [wiki wip build](https://github.com/LiquidArrogance/iwantmyatv/wiki)
 * [original setup](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Setups/LiquidArrogance01.jpg)
 
+KRZAXI
+* Modular x96 build - [Discord](https://discord.com/channels/465247740553592832/590787129458688000/942670371222589451)
+
 And1
 * x96 mini build in computer case - [Discord](https://discord.com/channels/465247740553592832/590787129458688000/837568705491632128)
 
