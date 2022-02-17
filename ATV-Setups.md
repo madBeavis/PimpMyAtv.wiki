@@ -15,6 +15,7 @@ LiquidArrogance aka "Private Particleboard"
 
 KRZAXI
 * Modular x96 build - [Discord](https://discord.com/channels/465247740553592832/590787129458688000/942670371222589451)
+*[3D printed parts](https://www.thingiverse.com/thing:4965489)
 
 And1
 * x96 mini build in computer case - [Discord](https://discord.com/channels/465247740553592832/590787129458688000/837568705491632128)
