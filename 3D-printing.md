@@ -35,6 +35,8 @@ x96 mini:
   * [Wiki](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/DexterKo%20--%20AshMap_Toolkit_v24_x96mini_6x-sidestand.stl)
 * Snoopy
   * [Thingiverse](https://www.thingiverse.com/thing:4600242)
+* KRZAXI
+  *[Thingiverse](https://www.thingiverse.com/thing:4965489)
 
 a95x f1:
 * rjgeyer
