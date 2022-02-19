@@ -17,8 +17,9 @@ Why I prefer the x96 versus a95x:
 Known working version on my devices:
 1. [Q6X V2.3 18186](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Atv/x96%20mini/Q6X%20V2.3%2018186.jpg)
 
-Others have verified per [DexterKo on discord](https://discord.com/channels/465247740553592832/590787129458688000/770055356990095402):
-1. [Q6X V4.0 17392](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Atv/x96%20mini/Q6X%20V4.0%2017392.jpg)
+Others have verified:
+1. [Q6X V4.0 17392](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Atv/x96%20mini/Q6X%20V4.0%2017392.jpg) per [DexterKo on discord](https://discord.com/channels/465247740553592832/590787129458688000/770055356990095402)
+1. [Q5W V1.0 17394](https://discord.com/channels/465247740553592832/590787129458688000/943787187240075265) per [LewisTheLion on discord](https://discord.com/channels/465247740553592832/590787129458688000/944632034612109373)
 
 Suspect/avoid:
 1. Q6X V2.2 17355
