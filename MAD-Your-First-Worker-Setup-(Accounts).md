@@ -23,6 +23,8 @@ The different modes in MAD have different level requirements.  The values and wh
 
 I have had mixed luck buying accounts.  Almost every PTC account I have bought without having the recovery email account also has been stolen.  I have bought several cheap Gmail accounts and have not had any issue with them being stolen.  If you go the Gmail route, make sure you have the recovery information set to an account you own.
 
+For PTC accounts, others and I have used https://levelthirty.com to purchase level 30s.
+
 # Creating acounts
 
 Given the risks with buying accounts, I would suggest making your own.  For Pokemon, you can make PTC (Pokemon Trainer) ones, but given past problems with running them unlinked, I would just skip them.  It used to be that PTC was highly unreliable, constant login issues and log outs and bugs - it was a nightmare.  You can also link a PTC account to Facebook or Google, but why do more work in, just start with a Google account.  You will need one to setup your ATV (Android TV device), so might as well make it quick and right, so do a Google.
