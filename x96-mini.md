@@ -26,6 +26,7 @@ Suspect/avoid:
 
 Versions not working:
 1. Q9M V1.8 18112
+1. x9x v1.0 0424
 
 # State of x96mini April 2021
 1. MOTOBenz purchased an ATV sold as an x96mini [Discord](https://discord.com/channels/465247740553592832/590787129458688000/834845973183594546)
