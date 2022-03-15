@@ -20,7 +20,7 @@ Make a decision where you want to install virtual environments.  Some say in one
 
 # Utilizing your venv
 
-To use pip3 or python3 for your venv, you must reference it specifically.  If you do just plain old `python3', it will reference your system's python3 unless you have changed shit up.  To use your venv python3, you have to do `PathToVenv/bin/python3`.  Just copy and paste commands in the following sections, you should figure it out.
+To use pip3 or python3 for your venv, you must reference it specifically.  If you do just plain old `python3`, it will reference your system's python3 unless you have changed shit up.  To use your venv python3, you have to do `PathToVenv/bin/python3`.  Just copy and paste commands in the following sections, you should figure it out.
 
 # Make a venv for MAD
 
