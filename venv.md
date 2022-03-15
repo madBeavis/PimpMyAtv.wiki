@@ -24,7 +24,7 @@ To use pip3 or python3 for your venv, you must reference it specifically.  If yo
 
 # Make a venv for MAD
 
-Change the the directory that you installed MAD.  Issue the following command to make a venv for MAD, `python3.8 -m venv venv`.  It will do some operations and make a venv for MAD.  Then install the requirements for MAD with `./venv/bin/python3 pip3 install -r requirements.txt` and let it do its thing.  You can start MAD with `./venv/bin/python3 start.py` to give MAD a test run.  Running MAD in a console is for plebes, so do a command with [pm2](https://github.com/madBeavis/PimpMyAtv/wiki/pm2).
+Change the the directory that you installed MAD.  Issue the following command to make a venv for MAD, `python3.8 -m venv venv`.  It will do some operations and make a venv for MAD.  Then install the requirements for MAD with `./venv/bin/python3 pip3 install -r requirements.txt` and let it do its thing.  You can start MAD with `./venv/bin/python3 start.py` to give MAD a test run.  Running MAD in a console is for plebes, so run it with [pm2](https://github.com/madBeavis/PimpMyAtv/wiki/pm2).
 
 # Make a venv for other programs
 
