@@ -1,8 +1,8 @@
 # What is and why use a virtual environment
 
-A virtual environment allows you to have python dependencies on a per project basis.  Your distro will have a specific python and dependency requirements, which you should not mess with.  Another case of just cause you can tinker with it doesn't mean you should.
+A virtual environment allows you to have python dependencies on a per project basis.  Your distro will have a specific python and dependency requirements, which you should not mess with.  It could be a theme, but this is another case of just cause you can tinker with it doesn't mean you should.
 
-You use a venv for each python project, such as MAD and PokeAlarm, so that each program has the proper dependencies it requires and does not muck up your system python.  Each project may even have different python version requirements.  Shit gets messy quick, so just do virtual environments.
+You use a venv for each python project, such as MAD and PokeAlarm, so that each program has the proper dependencies it requires and does not muck up your system python and/or both other programs.  Each project may even have different python version requirements.  Shit gets messy quick, so just do virtual environments.
 
 # MAD python
 
@@ -18,6 +18,8 @@ Issue the command `pip3 install --upgrade pip` to upgrade pip3.  Then install vi
 
 Make a decision where you want to install virtual environments.  Some say in one folder for all projects, some say in the program that you make the virtual environment for, such as in the MAD folder.  It is up to you, not my pig and not my farm.  I am lazy, so I like easy references so I just do it in say MAD's directory for its venv.  For the following examples, I will presume the MAD folder for MAD's venv and say PokeAlarm's folder for its venv.
 
+There is no need to activate your venv if done like outlined here.  If you have to ask, just forget it was even brought up.  Our purpose here is to get running and have separate venv for each program.
+
 # Utilizing your venv
 
 To use pip3 or python3 for your venv, you must reference it specifically.  If you do just plain old `python3`, it will reference your system's python3 unless you have changed shit up.  To use your venv python3, you have to do `PathToVenv/bin/python3`.  Just copy and paste commands in the following sections, you should figure it out.
@@ -29,3 +31,7 @@ Change the the directory that you installed MAD.  Issue the following command to
 # Make a venv for other programs
 
 Figure it out based off the prior commands, pitter patter.  Adjust for directories and different python version requirements.
+
+# Further reading
+
+The prior is a quick and simple to get you going, nothing more.  Google to find more.
