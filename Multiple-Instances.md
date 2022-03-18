@@ -1,12 +1,14 @@
 # Foreword
 
-MAD is capable of being run in multiple instances.  There may even be reasons that you would want to use multiple instances.  I run several instances, one for my main tasks in my local town, a second for leveling in NYC, a third custom instance and will be adding a fourth to cover another town that doesn't need have access to my local town.
+MAD is capable of being run in multiple instances.  There may even be reasons that you would want to use multiple instances.  I run several instances, one for my main tasks in my local town, a second for leveling in NYC and a third custom instance.  I am considering adding a fourth to cover another town that doesn't need have access to my local town, since I won't be able to look members in the eye to determine if they are good people.
 
-Others often run a separate instance when they reach 50 or so devices they seem to encounter MITM problems.  It is hard for me to say if it can be assigned to a VPS related issue, a VM issue, db tuning, MAD issue, python issue and/or setup idiosyncrasies.  I run on actual hardware with no VM with a fast NVME ssd on a tuned db.  Several of us run 50+ on a single instance when using real hardware and have no issues.  I personally run 125 atvs on a single instance of MAD.
+Others often run a separate instance when they reach 50 or so devices they seem to encounter MITM problems.  It is hard for me to say if it can be assigned to a VPS related issue, a VM issue, db tuning, MAD issue, python issue(s), setup idiosyncrasies and/or a combination of the aforementioned.
+
+I run on actual hardware with no VM with a fast NVME ssd on a tuned db.  Several of us run 50+ on a single instance when using real hardware and have no issues.  I personally run 125 atvs on a single instance of MAD.
 
 # General Setup
 
-There are a variety of ways to setup multiple instances.  You can run from the same directory with a different config file by specifying the config file from the command line.  You can run the same or different instance ID if you share the db.  You can run from a different MAD directory.  You can use the same or a different database.  Of course, don't forget venv fun however you choose to set things up.  You may or may not (most likely not) want to use the same redis cache instance.
+There are a variety of ways to setup multiple instances.  You can run from the same directory with a different config file by specifying the config file from the command line.  You can run from a different MAD directory.  You can use the same or a different database using different instance name specified in the config file.  Don't forget venv fun however you choose to set things up.  You may or most likely not want to use the same redis cache instance.  Of course, separate instances will need to have different rgc and pd ports.
 
 The following list outlines the above with benefits and detractions.  This is from my perspective, so may not apply to you.
 
@@ -20,8 +22,7 @@ The following list outlines the above with benefits and detractions.  This is fr
   * `-` More space taken up by MAD on hard drive
   * `-` More things to maintain
 * Same database
-  * `+` Can share fences, areas, etc if setup on same instance ID in MAD
-  * `+` or `-` Users can see other areas on maps
+  * `-` Users can see other areas on maps
 * Different database
   * `+` Limit data you have to query
   * `+` Completely isolated between instances
@@ -50,7 +51,7 @@ The following is a quick overview on setting up a second instance for leveling. 
 
 # Custom Instances
 
-My custom instance is based off MAD code and db schema that is over a year old.  Obviously this requires a separate install directory and a different db.  It runs well enough and takes too much work to update, so I keep things as they are, why fix what isn't broke.  When I do update, it is only a snapshot in time, mainline MAD may evolve along with the db schema, so it will always be setup as it is.
+My custom instance is based off MAD code and db schema that is over two years old.  Obviously this requires a separate install directory, a different db and seperate venv.  It runs well enough and takes too much work to update, so I keep things as they are, why fix what isn't broke.  When I do update, it is only a snapshot in time, mainline MAD may evolve along with the db schema, so it will always be setup as it is.
 
 # Moving devices between instances
 
