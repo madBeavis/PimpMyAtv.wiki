@@ -2,7 +2,7 @@
 
 MAD is capable of being run in multiple instances.  There may even be reasons that you would want to use multiple instances.  I run several instances, one for my main tasks in my local town, a second for leveling in NYC, a third custom instance and will be adding a fourth to cover another town that doesn't need have access to my local town.
 
-Others often run a separate instance when they reach 50 or so devices they seem to encounter MITM problems.  It is hard for me to say if it can be assigned to a VPS related issue, a VM issue, db tuning, MAD issue, python issue and/or setup idiosyncrasies.  I run on actual hardware with no VM with a fast NVME ssd on a tuned db.  Several of us run 50+ on a single instance when using real hardware and have no issues.  I would really like to see how many devices I could run, but good luck procuring devices and my internet is too weak to support many more devices.
+Others often run a separate instance when they reach 50 or so devices they seem to encounter MITM problems.  It is hard for me to say if it can be assigned to a VPS related issue, a VM issue, db tuning, MAD issue, python issue and/or setup idiosyncrasies.  I run on actual hardware with no VM with a fast NVME ssd on a tuned db.  Several of us run 50+ on a single instance when using real hardware and have no issues.  I personally run 125 atvs on a single instance of MAD.
 
 # General Setup
 
@@ -26,7 +26,7 @@ The following list outlines the above with benefits and detractions.  This is fr
   * `+` Limit data you have to query
   * `+` Completely isolated between instances
   * `-` More to maintain
-  * `-` Can't share fences, areas, etc
+  * `+` Can isolate maps for presentation
 
 # Leveling Instance Overview
 
