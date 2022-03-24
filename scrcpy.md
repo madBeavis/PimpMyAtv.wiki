@@ -32,6 +32,10 @@ A full example commands is as follows: `scrcpy -b4M -m1024 --window-title atv056
 
 The link to one of my batch files is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Windows/scrcpy_startup.bat).  A basic bash file for linux is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Linux/scrcpy_startup.sh).
 
+# Pogo settings
+
+Some of us have had success with setting pogo to utilize native refresh rate.  Find it in advanced settings in the app.
+
 # Problems / Troubleshooting
 
 ATVs aren't exactly highend devices, particularly the s905w based ones.  You will have disconnects and the display may stutter or freeze.  Don't be surprised scrcpy gets worse when pogo is in the foreground.  A device may struggle with scrcpy right after flashing, but tends to clear up in time.
