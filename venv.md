@@ -12,13 +12,13 @@ Since MAD requires Python 3.7 or 3.8, you have to install one of them if your di
 
 Make sure your distro is up to date with `apt update` and then `apt upgrade`.
 
-Issue the command `pip3 install --upgrade pip` to upgrade pip3.  Then install virtualenv with the following command `pip3 install virtualenv`.
+Issue the command `pip3 install --upgrade pip` to upgrade pip3.  Then install virtualenv with the following command `pip3 install virtualenv`.  If you already have virtualenv installed, you can upgrade it with `pip3 install --upgrade virtualenv`.
 
 # Where to make venv
 
 Make a decision where you want to install virtual environments.  Some say in one folder for all projects, some say in the program that you make the virtual environment for, such as in the MAD folder.  It is up to you, not my pig and not my farm.  I am lazy, so I like easy references so I just do it in say MAD's directory for its venv.  For the following examples, I will presume the MAD folder for MAD's venv and say PokeAlarm's folder for its venv.
 
-There is no need to activate your venv if done like outlined here.  If you have to ask, just forget it was even brought up.  Our purpose here is to get running and have separate venv for each program.
+There is no need to activate your venv if done like outlined here.  If you have to ask, just forget it was even brought up.  Our purpose here is to get running and have separate venv for each program, adding them to your path does not make sense in our usage circumstance.
 
 # Utilizing your venv
 
@@ -34,4 +34,8 @@ Figure it out based off the prior commands, pitter patter.  Adjust for directori
 
 # Further reading
 
-The prior is a quick and simple to get you going, nothing more.  Google to find more.
+The prior is a quick and simple to get you going, nothing more.  Below are some reference materials, otherwise use up some of that always limited googlefoo.
+
+* https://docs.python.org/3/library/venv.html
+* https://www.infoworld.com/article/3239675/virtualenv-and-venv-python-virtual-environments-explained.html
+* https://realpython.com/python-virtual-environments-a-primer/
