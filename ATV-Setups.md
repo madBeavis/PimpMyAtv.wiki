@@ -16,6 +16,7 @@ LiquidArrogance aka "Private Particleboard"
 
 G3neRal
 * 12HU Rack, Cisco SF350 48 Port POE Switch, 16 x96 per level (48 overall), 48v POE to 5V splitter, 12v Fans cooling the minis and the POE splitter - [Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/G3neRal_Setup_01.jpg)
+* G3neRaL (3d printed enclosure for x96mini with fan) - [picture1](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Setups/G3neRaL01.jpg) - [picture2](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Setups/G3neRaL02.jpg)
 
 KRZAXI
 * Modular x96 build - [Discord](https://discord.com/channels/465247740553592832/590787129458688000/942670371222589451)
@@ -102,10 +103,6 @@ Viking
 
 mimik (straighforward desktop setup)
 * [picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Setups/mimik01.jpg)
-
-G3neRaL (3d printed enclosure for x96mini with fan)
-* [picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Setups/G3neRaL01.jpg)
-* [picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Setups/G3neRaL02.jpg)
 
 Cherry314159
 * [picture](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Setups/cherry314159_01.jpg)
