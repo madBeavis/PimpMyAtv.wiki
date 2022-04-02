@@ -15,7 +15,7 @@ LiquidArrogance aka "Private Particleboard"
 
 
 G3neRal
-* 12HU Rack, Cisco SF350 48 Port POE Switch, 16 x96 per level (48 over all), 48v POE to 5V splitter, 12v Fans cooling the minis and the POE splitter - [Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/G3neRal_Setup_01.jpg)
+* 12HU Rack, Cisco SF350 48 Port POE Switch, 16 x96 per level (48 overall), 48v POE to 5V splitter, 12v Fans cooling the minis and the POE splitter - [Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/G3neRal_Setup_01.jpg)
 
 KRZAXI
 * Modular x96 build - [Discord](https://discord.com/channels/465247740553592832/590787129458688000/942670371222589451)
