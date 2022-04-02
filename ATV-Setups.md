@@ -14,7 +14,7 @@ LiquidArrogance aka "Private Particleboard"
 * [original setup](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Setups/LiquidArrogance01.jpg)
 
 
-G3neRal
+G3neRal - 2022-04-02
 * 12HU Rack, Cisco SF350 48 Port POE Switch, 16 x96 per level (48 overall), 48v POE to 5V splitter, 12v Fans cooling the minis and the POE splitter - [Picture](https://github.com/madBeavis/PimpMyAtv/blob/master/Pictures/Setups/G3neRal_Setup_01.jpg)
 * G3neRaL (3d printed enclosure for x96mini with fan) - [picture1](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Setups/G3neRaL01.jpg) - [picture2](https://raw.githubusercontent.com/madBeavis/PimpMyAtv/master/Pictures/Setups/G3neRaL02.jpg)
 
