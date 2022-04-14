@@ -1,6 +1,6 @@
 # Foreward
 
-Scrcpy is a program used to monitor and interact with ATVs.  It is a program you run on your PC.  Beyond having ADB setup on your device (madroms for ATVs come with this on), nothing else is required or installed on the device.
+Scrcpy is a program used to monitor and interact with ATVs or phones.  It is a program you run on your PC.  Beyond having ADB setup and enabled on your device (madroms for ATVs come with this on), nothing else is required or installed on the device.
 
 [TeamViewer](www.teamviewer.com) is an alternative that has been discussed, but I have never used it so can't comment or advise further.  The same goes for [AirDroid](https://www.airdroid.com).
 
@@ -22,15 +22,16 @@ You will need to use adb to connect to the ATV.  The roms come configured for it
 
 There are various options, but just a few for getting going:
 1. `-m1024` sets the max resolution.  I historically used '-m512' once i get them setup and interact minimally.  LiquidArrogance has had good luck with -m768.  I am currently testing '-m256' to just view.
-2. `-b4m` sets the bit rate
+2. `-b4m` sets the bit rate 4 mega bits per second
 3. `--window-title atv056` sets the window title so you can know which ATV you are observing
 4. `--render-driver=opengl` sets the render driver to opengl, seems more stable on my windows laptop, default on mint.  Try it with or without, go with what works better
+5. `--max-fps=30` sets a limit for frames per second for the session.  According to scrcpy docs, it may not be supported before Android 10
 
-A full example commands is as follows: `scrcpy -b4M -m1024 --window-title atv056 --render-driver=opengl`
+A full example commands is as follows: `scrcpy -b4M -m1024 --window-title atv056 --render-driver=opengl --max-fps=30`
 
 # Batch file
 
-The link to one of my batch files is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Windows/scrcpy_startup.bat).  A basic bash file for linux is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Linux/scrcpy_startup.sh).
+The link to one of my batch files is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Windows/).  A basic bash file for linux is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Linux/scrcpy_startup.sh).
 
 # Pogo settings
 
@@ -48,4 +49,4 @@ If things get wonky and the prior hasn't helped enough, don't be afraid try some
 * Verify your video drivers are up to date
 * Try a different version of scrcpy
 * Did you fix the ip address for your devices?  Hard to connect to something that can change, silly to look at router and if it can't connect to MAD you can't run a job to get ip.  Just fix your ip addresses.
-* if you did not specify -m followed by a value, things won't work.  Set a reasonable value and try again.
+* if you did not specify -m followed by a value, things won't work for ATVs.  Set a reasonable value and try again.
