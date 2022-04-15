@@ -27,13 +27,11 @@ There are various options, but just a few for getting going:
 4. `--render-driver=opengl` sets the render driver to opengl, seems more stable on my windows laptop, default on mint.  Try it with or without, go with what works better
 5. `--max-fps=30` sets a limit for frames per second for the session.  According to scrcpy docs, it may not be supported before Android 10
 
-A full example commands is as follows: `scrcpy -b4M -m1024 --window-title atv056 --render-driver=opengl --max-fps=30`
+A full example commands is as follows: `scrcpy --tcpip=192.168.8.103 -b8m -m1024 --window-title atv003 --render-driver=opengl --max-fps=30`
 
 # Batch file
 
-The link to one of my batch files is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Windows/).  A basic bash file for linux is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Linux/scrcpy_startup.sh).
-
-An example command in total can be `scrcpy --tcpip=192.168.8.103 -b8m -m1024 --window-title atv003 --render-driver=opengl --max-fps=30`.
+The link to one of my batch files for Windows is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Windows/).  A basic bash file or two for linux is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Linux/).
 
 # Pogo settings
 
