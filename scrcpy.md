@@ -21,17 +21,17 @@ The most basic usage is one ATV at a time.  For that I use batch files on my win
 You will need to use adb to connect to the ATV.  The roms come configured for it already, so you just need to issue the appropriate command.
 
 There are various options, but just a few for getting going:
-1. `-m1024` sets the max resolution.  I historically used '-m512' once i get them setup and interact minimally.  LiquidArrogance has had good luck with -m768.
-2. `-b4m` sets the bit rate 4 mega bits per second
-3. `--window-title atv056` sets the window title so you can know which ATV you are observing
+1. `-m1024` sets the max resolution.  The lower the resolution, the higher the performance and stability.
+2. `-b4m` sets the bit rate 4 mega bits per second, the default is -b8m
+3. `--window-title=atv056` sets the window title so you can know which ATV you are observing
 4. `--render-driver=opengl` sets the render driver to opengl, seems more stable on my windows laptop, default on mint.  Try it with or without, go with what works better
 5. `--max-fps=30` sets a limit for frames per second for the session.  According to scrcpy docs, it may not be supported before Android 10
 
-A full example commands is as follows: `scrcpy --tcpip=192.168.8.103 -b8m -m1024 --window-title atv003 --render-driver=opengl --max-fps=30`
+A full example commands is as follows: `scrcpy --tcpip=192.168.8.103 -b8m -m1024 --window-title=atv003 --render-driver=opengl --max-fps=30`
 
 # Batch file
 
-The link to one of my batch files for Windows is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Windows/).  A basic bash file or two for linux is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Linux/).
+The link to example Windows batch files are [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Windows/).  A basic bash file or two for linux is [here](https://github.com/madBeavis/PimpMyAtv/blob/master/scripts/simple/Linux/).
 
 # Pogo settings
 
@@ -50,3 +50,9 @@ If things get wonky and the prior hasn't helped enough, don't be afraid try some
 * Try a different version of scrcpy
 * Did you fix the ip address for your devices?  Hard to connect to something that can change, silly to look at router and if it can't connect to MAD you can't run a job to get ip.  Just fix your ip addresses.
 * if you did not specify -m followed by a value, things won't work for ATVs.  Set a reasonable value and try again.
+
+Random Hints/Tips
+* Read the github page for scrcpy, plenty of options not covered here
+* You can use the clipboard to copy from say Windows to the ATV to enter passwords using Ctrl-V key combo
+* Drag apk onto the scrcpy window to install that apk to the device
+* `--print-fps` will show fps in the console
