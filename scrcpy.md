@@ -56,3 +56,4 @@ Random Hints/Tips
 * You can use the clipboard to copy from say Windows to the ATV to enter passwords using Ctrl-V key combo
 * Drag apk onto the scrcpy window to install that apk to the device
 * `--print-fps` will show fps in the console
+* `--record=file.mp4` will record the scrcpy window to a mp4 file
