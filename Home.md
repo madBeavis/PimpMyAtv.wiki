@@ -56,4 +56,4 @@ There is a page dedicated to MAD user setups, head on over to the [ATV setup](ht
 
 # Further Reading
 
-Browse the wiki page links on the right for further documents.  Do hit expand to see all the pages.
+Browse the wiki page links on the right for further documents.  Do hit expand to see all the pages by clicking on `show * more pages`.
