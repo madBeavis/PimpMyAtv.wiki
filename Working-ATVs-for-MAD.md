@@ -6,6 +6,10 @@ For any atv to be used with MAD, 2gb of ram is the minimum.  Do not buy the 1gb 
 
 As long as it runs, boxes with the same chip will perform in a manner that is indistinguishable from another box that has the same chip.  For example, we started with the tx9s 2/8 s912.  Another found some 3/16 s912 that worked.  I found another 3/16 that works well.  Then I found the ihomelife s912 2/8, which is a tx9s clone.  Moral of the story is to do some research, buy one box and test it.  I would propose a variant of the "he who smelt it, dealt it" principle: if you are willing to ask about one potentially working, you should be willing to try it.
 
+# Regarding use in Atlas
+
+MADrom is designed to provide an easy solution to flashing and setting up ATVs with MAD.  That being said, MADrom has some very specific requirements and works on a limited selection of hardware.  Being good mappers, we procured most of the useable stock of the below ATVs.  For Atlas, one can perhaps find some NOS (new old stock) of the below working ATVs or you will have to venture out on your own to root an ATV with Magisk and then get Atlas running on it.
+
 # Known working for MAD
 
 1. Ihomelife HLQ Max
