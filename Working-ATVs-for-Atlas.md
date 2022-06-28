@@ -6,7 +6,7 @@ Please respect others privacy, we don't exist to placate to your whims, your cri
 
 # The Soup Nazi
 
-I am old and crusty, think of me as the soup nazi equivalent for ATVs.  There will be no videos from me, if you can't follow written directions, scanning might not be for you.  Time for a joke: how do you tell a pogo player is alive? They are complaining.  As my local players know, I wouldn't take shit from them in real life and definitely won't take shit from them in something I do for fun.  Treat people and the process here with respect and they will treat you with respect back.
+I am old and crusty, think of me as the soup nazi equivalent for ATVs.  There will be no videos from me, if you can't follow written directions, scanning might not be for you.  Time for a joke: how do you tell a pogo player is alive? They are complaining.  As my local players know, I wouldn't take shit from them in real life and definitely won't take shit from them in something I do for fun, which includes this wiki.  Treat people and the process here with respect and they will treat you with respect back.
 
 # Foreward
 
