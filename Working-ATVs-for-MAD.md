@@ -12,6 +12,9 @@ MADrom is designed to provide an easy solution to flashing and setting up ATVs w
 
 # Known working for MAD
 
+1. x96 mini+
+   1. confirmed working for madrom july 2022.
+   1. s905w4 is just a rebranded s905w, might even be slower
 1. Ihomelife HLQ Max
    1. appears to be a tx9s clone, only tested on 64bit madrom by myself.
    1. i am currently running 30+ of them, they work fine.
