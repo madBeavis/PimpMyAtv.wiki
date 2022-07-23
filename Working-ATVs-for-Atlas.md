@@ -22,3 +22,8 @@ Below are some general pages to get one started in the process.
 
 1. https://www.droidwin.com/patch-stock-boot-image-flash-magisk/
 1. https://www.google.com/search?hl=en&q=patch%20boot%20image%20using%20magisk
+1. https://discord.com/channels/603592836046389259/965993320511844412/1000216290641842237
+1. https://github.com/dkmur/aconf
+
+# Specific Instructions for ATVs
+1. [MXQ S905W](https://docs.google.com/document/d/1PusB45JXq6WyolvezFZgAtQLZN_fPcvJ2FvAbAGihh0/edit)
