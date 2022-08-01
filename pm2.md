@@ -24,7 +24,7 @@ Disadvantages:
 
 # Installation of pm2
 
-Installation of pm2 is easy, done with the following [directions](https://www.npmjs.com/package/pm2).  I will assume that you have an appropriate version of npm already, since it is required for programs associated with MAD.
+Installation of pm2 is easy, done with the following [directions](https://www.npmjs.com/package/pm2).  I will assume that you have an appropriate version of npm already, since it is required for programs associated with MAD.  The command to install is simply `pm2 install pm2-logrotate`.
 
 There is a lot you can do with pm2.  Once you have got things installed, one can refer to the [pm2 page](https://www.npmjs.com/package/pm2) and/or the following [quick start](https://pm2.keymetrics.io/docs/usage/quick-start/) for anything beyond the basics described here.
 
