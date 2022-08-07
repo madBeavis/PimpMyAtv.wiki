@@ -13,14 +13,15 @@ Use at your own discretion.
 
 # h96 pro+
 
-https://discord.com/channels/465247740553592832/590787129458688000/809597215743016971
+1.  https://discord.com/channels/465247740553592832/590787129458688000/809597215743016971
 
 # tx9s
 
-https://discord.com/channels/465247740553592832/720947041156464651/744293249740570726
-https://forum.freaktab.com/forum/main-category/main-forum/637675-nand-chip-mask-rom-mode-short-location/page34
+1.  https://discord.com/channels/465247740553592832/720947041156464651/744293249740570726
+1.  https://forum.freaktab.com/forum/main-category/main-forum/637675-nand-chip-mask-rom-mode-short-location/page34
+1.  https://forum.freaktab.com/node/811127
 
 # general information
 
-https://www.youtube.com/watch?v=OyZJVD5SbSY
-https://www.youtube.com/watch?v=CUfKNNgxb9E
+1.  https://www.youtube.com/watch?v=OyZJVD5SbSY
+1.  https://www.youtube.com/watch?v=CUfKNNgxb9E
