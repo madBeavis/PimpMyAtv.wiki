@@ -2,16 +2,17 @@
 
 If you have gotten this far and ready to go extreme on an atv, make sure you have exhausted all the normal troubleshooting, such as:
 
-1.  use a good a-a cable, such as ugreen
+1.  use a short quality usb a-a cable, such as ugreen 1.5ft one
 2.  try a different cable
 3.  reboot computer
-4.  try different ports on computer
+4.  try different ports on computer same
 5.  try a different computer
-6.  power the box during flash process
+6.  power the box during flash process, no power if you tried that prior
 7.  use and not use reset button during start of flash
 8.  try stock rom for your box
-9.  try different madrom
-10. try the sd-card method, only if you know you have a working rom for the device
+9.  try different madrom, either 32bit or 64bit
+10. try the sd-card method, but only if you know you have a working rom for the device
+11. erase the bootloader if you are swapping android versions on the flash
 
 # a95x f1
 
