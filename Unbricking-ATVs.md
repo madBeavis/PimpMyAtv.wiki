@@ -1,4 +1,17 @@
-Use at your own discretion.
+# Use at your own discretion!
+
+If you have gotten this far and ready to go extreme on an atv, make sure you have exhausted all the normal troubleshooting, such as:
+
+1.  use a good a-a cable, such as ugreen
+2.  try a different cable
+3.  reboot computer
+4.  try different ports on computer
+5.  try a different computer
+6.  power the box during flash process
+7.  use and not use reset button during start of flash
+8.  try stock rom for your box
+9.  try different madrom
+10. try the sd-card method, only if you know you have a working rom for the device
 
 # a95x f1
 
