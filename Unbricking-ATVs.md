@@ -20,6 +20,7 @@ Use at your own discretion.
 1.  https://discord.com/channels/465247740553592832/720947041156464651/744293249740570726
 1.  https://forum.freaktab.com/forum/main-category/main-forum/637675-nand-chip-mask-rom-mode-short-location/page34
 1.  https://forum.freaktab.com/node/811127
+1.  https://xdastockrom.com/download-tanix-tx9s-stock-firmware
 
 # general information
 
