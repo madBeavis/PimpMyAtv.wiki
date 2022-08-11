@@ -29,7 +29,7 @@ Versions not working:
 1. x9x v1.0 0424
 
 Mac address method
-1. i don't hold stock in this method as 100% effective.  as suppliers and makers are known to swap things around to deceive folks in order to make sales, just open the box and check for actual version.  sort of looking at a picture of someone and seeing crazy eyes.  sometimes you just have to see it in person to verify.
+1. i don't hold stock in this method as 100% effective.  as suppliers and makers are known to swap things around to deceive folks in order to make sales, just open the box and check for actual version.  sort of looking at a picture of someone and seeing crazy eyes.  no matter it appeals to you externally, sometimes you just have to see crazy in person to verify.
 
 
 # State of x96mini April 2021
