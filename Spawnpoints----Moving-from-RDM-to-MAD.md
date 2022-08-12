@@ -8,7 +8,7 @@ MAD does routes very nicely, so might as well make use of it.
 
 1. Create a separate instance of MAD and associated venv
 1. Properly install ortools
-1. Run it to create the proper tables in the database
+1. Run MAD to create the proper tables in the database
 1. Transfer over the spawnpoints from RDM to MAD via queries below
 1. Create the geofences in MAD
 1. Create the areas in MAD
