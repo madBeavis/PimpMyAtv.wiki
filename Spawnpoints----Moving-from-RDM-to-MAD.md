@@ -20,7 +20,7 @@ MAD does routes very nicely, so might as well make use of it.
 Some further points
 
 1. One can adjust the circles that MAD uses for finding routes
-   1. In the file MappingManager.py (located in MAD/mapadroid/utils ) there is a spot at the top where you can set the radius MAD uses for route calcs
+   1. In the file MappingManager.py (located in MAD/mapadroid/utils ) there is a spot at the top where you can set the radius MAD uses for route calcs.  Restart MAD after making this change.
    1. You can edit routes within the MAD map
 
 # Query to transfer spawnpoints from RDM to MAD
