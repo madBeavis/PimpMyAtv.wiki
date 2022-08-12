@@ -1,8 +1,8 @@
-#Foreward
+# Foreward
 
 Doing routes and such is difficult.  The following is one alternative to using RDM tools for doing routes.
 
-#MAD code
+# MAD code
 
 MAD does routes very nicely, so might as well make use of it.
 
@@ -16,7 +16,7 @@ MAD does routes very nicely, so might as well make use of it.
 8. Check lap times for route
 9. Iterate if needed, adjust geofences in MAD, recalc routes and put into RDM
 
-#Queries to transfer spawnpoints from RDM to MAD
+# Queries to transfer spawnpoints from RDM to MAD
 
 MAD stores data in timestamps and RDM stores times in epoch seconds.  MAD tth time is in "minutes:seconds" from top of hour and RDM stores times in seconds from top of hour.
 
