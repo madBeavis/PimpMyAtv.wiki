@@ -29,3 +29,6 @@ Below are some general pages to get one started in the process.
 1. https://discord.com/channels/603592836046389259/965993320511844412/1000216290641842237
 1. https://github.com/dkmur/aconf
 
+# Misc stuff for Atlas
+
+1. https://github.com/Zero-day0001/ATVController
