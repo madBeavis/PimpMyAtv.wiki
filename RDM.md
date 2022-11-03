@@ -10,7 +10,7 @@ You will have to initialized the geofence area prior to running findy.  A good i
 
 The following are some tuning points.  You need to find how many seconds it takes for the devices to get data from a point.  I use Atlas, so adb shell into it and cat /data/local/tmp/atlas.log and it will tell you the time.  My system is at 3 seconds per hop.  Knowing that TTH is only propogated in the last 90 seconds of a spawn, having one device one 30 points will find TTH in a rapid manner.  So for starting an area, I would assign enough devices to give 50 points per monsters if you are able to monitor and reassign devices for efficient use.  If you are running findy over night, I would utilize a large area that won't run out of points to interrogate prior to you waking up.
 
-The following is future considerations.  I am not a micro-optimization person, I seek maximum benefit from minimum work.
+The following are future considerations.  I am not a micro-optimization person, I seek maximum benefit from minimum work.
 1. I could make the case for very rudimentary clustering.  I would take the point found on the query from the db.  From then, I would make circles 65m away from the point, with the first at noon, the second at 1:30, the third at 3:00 and so on.  Then run the points from the db and see which one covers the most points, then put that into the list that findy utilizes.
 2. Limit the working list based off how many devices and spawns one has in the area.  For overnight, I would put my pile of devices onto once massive area.  Findy would still query the db to get the full list, but only put 50*device count into the working list.
 3. Configuration options for tuning to your particular sitation.  This doesn't seem to be a RDM paradigm, but I like to give folks choices to better suit their situation than my use case.
@@ -18,4 +18,9 @@ The following is future considerations.  I am not a micro-optimization person, I
 
 # Jumpy Pokemon
 
-This mode was designed to yield 28+ minute timers if one has it setup properly and assign enough devices.  I do not spoof, so I have to drive to spawns, so I require good timers.  Circle modes are good for some, such as those that are device poor (want more spawns per device) and don't mind 20min timers. 
+This mode was designed to yield 28+ minute timers if one has it setup properly and assign enough devices.  I do not spoof, so I have to drive to spawns, so I require good timers.  Circle modes are good for some, such as those that are device poor (want more spawns per device) and don't mind 20min timers.
+
+I layed out my setup as follows.  I layed out fences and fired up jumpy at it.  This will tell you how many spawns you have for the area.  Given that Atlas takes 3 seconds per hop for me, I can do 1200 an hour assuming they are perfectly spaced.  Since this is not necessarily true, I assign one device per 1k spawnpoints.  This will yield 28+ minute timers for 30 minute spawnpoints.  60 minute spawnpoints are not considered such, as I am not aware the RDM monitors or determines such.
+
+The following are future considerations.  I am not a micro-optimization person, I seek maximum benefit from minimum work.
+1. Some form of clustering.  I rely on raw speed of Atlas and a simple list to cover more ground and collect more data than competitors.
