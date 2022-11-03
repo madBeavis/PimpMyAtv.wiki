@@ -1,6 +1,6 @@
 #Foreward
 
-This document describes random and not so random musings and such involving RDM.
+This document describes random and not so random musings and such involving RDM.   I also fracking despise doing route calculations, so I wanted automagically generated routes.  I can understand fetishes, but like feet, route generation is one that confounds me but I do respect folks predilections and idiosyncrasies.
 
 # Findy Pokemon
 
@@ -15,3 +15,7 @@ The following is future considerations.  I am not a micro-optimization person, I
 2. Limit the working list based off how many devices and spawns one has in the area.  For overnight, I would put my pile of devices onto once massive area.  Findy would still query the db to get the full list, but only put 50*device count into the working list.
 3. Configuration options for tuning to your particular sitation.  This doesn't seem to be a RDM paradigm, but I like to give folks choices to better suit their situation than my use case.
 4. Determine a way to integrate 60 minute timers.  In practice, I have observed them getting found with 35+ min timers.
+
+# Jumpy Pokemon
+
+This mode was designed to yield 28+ minute timers if one has it setup properly and assign enough devices.  I do not spoof, so I have to drive to spawns, so I require good timers.  Circle modes are good for some, such as those that are device poor (want more spawns per device) and don't mind 20min timers. 
