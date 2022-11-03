@@ -25,3 +25,4 @@ I layed out my setup as follows.  I layed out fences and fired up jumpy at it.  
 
 The following are future considerations.  I am not a micro-optimization person, I seek maximum benefit from minimum work.
 1. Some form of clustering.  I rely on raw speed of Atlas and a simple list to cover more ground and collect more data than competitors.
+2. Add capacity to RDM for 60 minute spawns.
