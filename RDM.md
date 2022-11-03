@@ -13,7 +13,7 @@ The following are some tuning points.  You need to find how many seconds it take
 The following are future considerations.  I am not a micro-optimization person, I seek maximum benefit from minimum work.
 1. I could make the case for very rudimentary clustering.  I would take the point found on the query from the db.  From then, I would make circles 65m away from the point, with the first at noon, the second at 1:30, the third at 3:00 and so on.  Then run the points from the db and see which one covers the most points, then put that into the list that findy utilizes.
 2. Limit the working list based off how many devices and spawns one has in the area.  For overnight, I would put my pile of devices onto once massive area.  Findy would still query the db to get the full list, but only put 50*device count into the working list.
-3. Configuration options for tuning to your particular sitation.  This doesn't seem to be a RDM paradigm, but I like to give folks choices to better suit their situation than my use case.
+3. Configuration options for tuning to your particular situation.  This doesn't seem to be a RDM paradigm, but I like to give folks choices to better suit their situation than my use case.  But with power to change values comes the responsibility to know ramifications of such changes.
 4. Determine a way to integrate 60 minute timers.  In practice, I have observed them getting found with 35+ min timers.
 5. Smarter determination of spawn times instead of just running over points over and over until TTH is found.  I could envision it where linked data in a list for minutes in the hour for each spawn is maintained.  When a device has visited the spot and not seen a monster there, it puts data into the linked list that it has visited that spot in that minute.  When the minute changes, it starts at the beginning of the list, checking each data point that has not been visited in that minute.  For this to work, I would have to utilize some swift caching code that can be serialized and/or put into db to persist across start/stops of RDM.
 
@@ -26,3 +26,4 @@ I layed out my setup as follows.  I layed out fences and fired up jumpy at it.  
 The following are future considerations.  I am not a micro-optimization person, I seek maximum benefit from minimum work.
 1. Some form of clustering.  I rely on raw speed of Atlas and a simple list to cover more ground and collect more data than competitors.
 2. Add capacity to RDM for 60 minute spawns.
+3. Configuration options for tuning to your particular situation.  This doesn't seem to be a RDM paradigm, but I like to give folks choices to better suit their situation than my use case.  But with power to change values comes the responsibility to know ramifications of such changes.
