@@ -15,6 +15,7 @@ The following are future considerations.  I am not a micro-optimization person, 
 2. Limit the working list based off how many devices and spawns one has in the area.  For overnight, I would put my pile of devices onto once massive area.  Findy would still query the db to get the full list, but only put 50*device count into the working list.
 3. Configuration options for tuning to your particular sitation.  This doesn't seem to be a RDM paradigm, but I like to give folks choices to better suit their situation than my use case.
 4. Determine a way to integrate 60 minute timers.  In practice, I have observed them getting found with 35+ min timers.
+5. Smarter determination of spawn times instead of just running over points over and over until TTH is found.  I could envision it where linked data in a list for minutes in the hour for each spawn is maintained.  When a device has visited the spot and not seen a monster there, it puts data into the linked list that it has visited that spot in that minute.  When the minute changes, it starts at the beginning of the list, checking each data point that has not been visited in that minute.  For this to work, I would have to utilize some swift caching code that can be serialized and/or put into db to persist across start/stops of RDM.
 
 # Jumpy Pokemon
 
