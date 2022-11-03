@@ -1,4 +1,4 @@
-#Foreward
+# Foreward
 
 This document describes random and not so random musings and such involving RDM.   I also fracking despise doing route calculations, so I wanted automagically generated routes.  I can understand fetishes, but like feet, route generation is one that confounds me but I do respect folks predilections and idiosyncrasies in pursuit of odd things as long as one doesn't hurt others.
 
