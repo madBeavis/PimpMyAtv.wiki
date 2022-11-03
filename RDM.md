@@ -1,0 +1,17 @@
+#Foreward
+
+This document describes random and not so random musings and such involving RDM.
+
+# Findy Pokemon
+
+Findy pokemon is a mode that I wrote for RDM to find TTH of spawnpoints with minimal interaction.  You set it up with a geofence that you are interested in finding TTH for spawnpoints.  You then throw devices at it.  The code queries the database for your area for spawnpoints that have a null TTH.  It then makes a list, sending devices to the coordinates and when it runs out of coords it goes back to the start.  In a quick attempt to increase the chance of finding TTH for spawnpoints, it requeries the databaes every 5min, which will drop out spawnpoints with found TTH and also keeps devices working over the start of the list, instead of the whole list, which should maximize the chance of finding TTH as it iterates over points towards the front of the list.
+
+You will have to initialized the geofence area prior to running findy.  A good initialization would be 4 passes across an area.  In practice 2 will work, assuming that spawnpoints are clustered.  If they are clustered, when findy goes to a spot and finds new spawnpoints, it will work them into the data list on the next requery.  If one did a quick initializations, do not be surprised if the amount of data points increase initially.
+
+The following are some tuning points.  You need to find how many seconds it takes for the devices to get data from a point.  I use Atlas, so adb shell into it and cat /data/local/tmp/atlas.log and it will tell you the time.  My system is at 3 seconds per hop.  Knowing that TTH is only propogated in the last 90 seconds of a spawn, having one device one 30 points will find TTH in a rapid manner.  So for starting an area, I would assign enough devices to give 50 points per monsters if you are able to monitor and reassign devices for efficient use.  If you are running findy over night, I would utilize a large area that won't run out of points to interrogate prior to you waking up.
+
+The following is future considerations.  I am not a micro-optimization person, I seek maximum benefit from minimum work.
+1. I could make the case for very rudimentary clustering.  I would take the point found on the query from the db.  From then, I would make circles 65m away from the point, with the first at noon, the second at 1:30, the third at 3:00 and so on.  Then run the points from the db and see which one covers the most points, then put that into the list that findy utilizes.
+2. Limit the working list based off how many devices and spawns one has in the area.  For overnight, I would put my pile of devices onto once massive area.  Findy would still query the db to get the full list, but only put 50*device count into the working list.
+3. Configuration options for tuning to your particular sitation.  This doesn't seem to be a RDM paradigm, but I like to give folks choices to better suit their situation than my use case.
+4. Determine a way to integrate 60 minute timers.  In practice, I have observed them getting found with 35+ min timers.
