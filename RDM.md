@@ -19,11 +19,11 @@ The following are future considerations.  I am not a micro-optimization person, 
 
 # Jumpy Pokemon
 
-This mode was designed to yield 28+ minute timers if one has it setup properly and assign enough devices.  I do not spoof, so I have to drive to spawns, so I require good timers.  Circle modes are good for some, such as those that are device poor (want more spawns per device) and don't mind 20min timers.
+This mode was designed to yield 28+ minute timers if one has it setup properly and assigns enough devices.  I do not spoof, so I have to drive to spawns, therefore I require good timers.  Circle modes are good for some, such as those that are device poor (want more spawns per device) and don't mind 20min timers.
 
 I layed out my setup as follows.  I layed out fences and fired up jumpy at it.  This will tell you how many spawns you have for the area.  Given that Atlas takes 3 seconds per hop for me, I can do 1200 an hour assuming they are perfectly spaced.  Since this is not necessarily true, I assign one device per 1k spawnpoints.  This will yield 28+ minute timers for 30 minute spawnpoints.  60 minute spawnpoints are not considered such, as I am not aware the RDM monitors or determines such.  Of course, do a good initialization for the area, as this mode will visit spots at specific times and may not randomly find TTH for points in the geofence that are missing TTH.
 
 The following are future considerations.  I am not a micro-optimization person, I seek maximum benefit from minimum work.
-1. Some form of clustering.  I rely on raw speed of Atlas and a simple list to cover more ground and collect more data than competitors.
+1. Some basic form of clustering.  I rely on raw speed of Atlas and a simple list to cover more ground and collect more data than competitors.
 2. Add capacity to RDM for 60 minute spawns.
 3. Configuration options for tuning to your particular situation.  This doesn't seem to be a RDM paradigm, but I like to give folks choices to better suit their situation than my use case.  But with power to change values comes the responsibility to know ramifications of such changes.
