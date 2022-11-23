@@ -55,4 +55,4 @@ Findy
    1. id - should be the same as created, just providing more options to sort
 1. other config values
    1. requery frequency
-   1. max query count - how many points you want db to feed the algorithm.  no point having 10k points if you have 1 worker.  for my 100 atv, they can see 30 spots in 90sec (tth window), so 3k/90sec for my 100atv.  so will default to 10k.
+   1. max query count - how many points you want db to feed the algorithm.  no point having 10k points if you have 1 worker.  for my 100 atv, they can see 30 spots in 90sec (tth window), so 3k/90sec for my 100atv.  so will default to 3k.
