@@ -47,6 +47,7 @@ Findy
 1. swapped over to clustering algorithm based of kneckter's python code on github.  no route calcs, as atlas doesn't care.
 1. status now shows position in route, clusters and total spawnpoints
 1. added debug code to show when tth found for a spawnpoint
+1. premise in setup is that it starts with large cluster size and works through them until there is just clusters of one
 1. added user config values:
    1. allow user to set how often to requery the db, defaults to 90sec, which is the time of tth existing for a spawn
    1. provide a method for user to sort data how they please, with it defaulting to random (aka shotgun).  the user can tune the way they want to sort the data to control how it works.  this will only be done for the first query upon instance startup.  this is somewhat negated by clustering.
