@@ -30,29 +30,26 @@ The following are future considerations.  I am not a micro-optimization person, 
 
 # V2
 
+Both
+1. add field to spawnpoint table to track more information, in this case it will be spawn time info so that rdm can determine which spawns are 30min and 60min.  this is not automatic nor would it work well using findy to determine, some would get done during init and remainders would be found using a route (so that visits to spawn would happen at various times through the hour, findy would only visit during specific times).  it simply does a bit for each quarter of the hour, so if mon was seen in all 4 quarter hours, it is a 60min and if seen in less, it is a 30min spawn.  the data size will be larger than i need to use for my purposes, so others can use it in the future.  i set to 32bit unsigned int, but am open to changing that to 16 bit.
+1. add a created field to spawnpoint.  this would allow easier tracking and to actually know when the spawnpoint was created, so in the case of spotlight hour ones, they can simply be deleted.
+
 Jumpy
-1. add field to spawnpoint table to track more information, in this case it will be spawn time info so that rdm can determine which spawns are 30min and 60min.  this is not automatic nor would it work well using findy to determine, some would get done during init and remainders would be found using a route (so that visits to spawn would happen at various times through the hour).  the data size will be larger than i need to use for my purposes, so others can use it in the future.  simple bit field.
-1. exclude fence.  as i don't believe the code for storing fences can store names, i will use the convention of fence 1 and include and fence 2 as exclude.
 1. add config values:
-   1. default lat/lon in case something gets wonky.  i would use coords of some piece of human garbage that i don't like, so it would look like they are the one scanning
-   1. make it so query to get points uses last_seen field, will default to 7200min.  in case you have event points in db, they would not be included in the data for jumps
-   1. set how often the db is requeried
+   1. default lat/lon in case something gets wonky, mad created enough spawns at 0,0.  i would use coords of someone's house i don't like, so it would look like they appear to be rubber banding back to their house.
+   1. make it so query to get points uses last_seen field, will default to 7200min.  in case you have event points in db, they would not be included in the data for jumps.  use a value of -1 to include all spawnpoints regardless of how recently seen.
+   1. set how often the db is requeried, default to 1hr
    1. set minimum spawn time, will default to 25min.  anything less, i think you should use routes.
    1. set time on how close the algorithm will get to calculated spawn time, ie buffer time, defaults to 20sec.  this is to avoid overrunning spawn times
    1. set how long algorithm sleeps when it gets to close to the buffer time, defaults to 10sec.  if it gets close, the mode will sleep for that time to backoff overrunning the actual spawn time
 
 Findy
-1. a created field will be added to spawnpoints table, to use in findy and also help user know when spot was created
-1. allow user to set how often to requery the db, defaults to 600sec
-1. upon requery, findy will only add in spots that were created since the instance started.  this will hopefully lessen hammering of db and gc
-1. tracks visits per minute for spot to not waste hops on visiting spawns it has already seen in that minute.  say a worker shows up between 0-1 min, it will store that so that it will not visit again.  and so on.  not planning on caching this value, so you restart the instance you lose such data
-1. provide a method for user to sort data how they please, with it defaulting to random (aka shotgun).  the user can tune the way they want to sort the data to control how it works.  this will only be done for the first query upon instance startup.
-   1. none - just take the data from db without any sorting.  the data should be in the order they were found, but could change after a re-index.  after indexing, i can't predict
-   1. random - default method, ie shotgun blast.  the data will come from sql server in random order, so workers will hop all over the place and spread out the work and the geofence
-   1. created - sort data by created
-   1. lastSeen - sort data by lastSeen
-   1. latitude, longitude, latlon, lonlat - self explanatory
-   1. id - should be the same as created, just providing more options to sort
-1. other config values
-   1. requery frequency
-   1. max query count - how many points you want db to feed the algorithm.  no point having 10k points if you have 1 worker.  for my 100 atv, they can see 30 spots in 90sec (tth window), so 3k/90sec for my 100atv.  so will default to 3k.
+1. swapped over to clustering algorithm based of kneckter's python code on github.  no route calcs, as atlas doesn't care.
+1. status now shows position in route, clusters and total spawnpoints
+1. added debug code to show when tth found for a spawnpoint
+1. added user config values:
+   1. allow user to set how often to requery the db, defaults to 90sec, which is the time of tth existing for a spawn
+   1. provide a method for user to sort data how they please, with it defaulting to random (aka shotgun).  the user can tune the way they want to sort the data to control how it works.  this will only be done for the first query upon instance startup.  this is somewhat negated by clustering.
+   1. max query count - how many points you want db to feed the algorithm.  no point having 10k points if you have 1 worker.  for my 100 atv, they can see 30 spots in 90sec (tth window), so 3k/90sec for my 100atv.  so will default to 3k.  obviously lower values will speed up the clustering.
+   1. set starting cluster size, defaults to 8.  so the algorithm will create route points with large amount of spawns so they are found quicker.  as the data is whittled down, this cluster size will reduce down to minimum of 1.
+  1. set the size of route where code starts dropping cluster size.  there is no point in having just 20 points with 8 when one could say have 7 with 100.  user will have to use some intelligence in picking values.  say i have two workers on the geofence and they can do 50 hops per 90sec, i would set the value to say 75 so that points don't get visited multiple times in a 90sec window.
