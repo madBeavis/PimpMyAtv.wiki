@@ -10,6 +10,10 @@ If feel you have a design that should be here, send me a Discord message.
 
 The following is what has been posted regarding models that have been shared on Discord, Thingiverse or by direct message:
 
+mxq-s905x:
+*xCROv
+ *[10x holder](https://cdn.discordapp.com/attachments/965993320511844412/1054936661940781159/xCROv_-_MXQ_S905W_-_10_PCB_120mm.7z)
+
 tx9s:
 * tobaem - [Discord](https://discordapp.com/channels/465247740553592832/590787129458688000/759483567947907111)
   * [5x tx9s holder](https://github.com/madBeavis/PimpMyAtv/blob/master/Files/3D%20Printing/tobaem%20--%20halerung_tx9s_x5.stl)
