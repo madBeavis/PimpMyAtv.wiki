@@ -20,6 +20,7 @@ As of June 2022, it is sort of the wild west for ATVs.  Just going to have to sa
 1. [X96 Max Plus 5](https://docs.google.com/document/d/1SdaiJKAs2fJVMGLSI-TdORvwDh_THPAP8nqQbtEluno/edit#heading=h.oelb25v5f8ex) by BoomEX
 1. [MXQ S905W](https://docs.google.com/document/d/1PusB45JXq6WyolvezFZgAtQLZN_fPcvJ2FvAbAGihh0/edit) by geekygreek7
 1. [X96Mini & X96Q with h313](https://github.com/mzsmakr/ATVConfiguration/blob/main/X96Mini_X96Q_h313.md) by mizu
+1. TX3 Mini H313 Boxes, see pinned post in #atlas-support by sync
 
 # General concept
 
