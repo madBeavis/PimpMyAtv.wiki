@@ -22,6 +22,7 @@ As of June 2022, it is sort of the wild west for ATVs.  Just going to have to sa
 1. [X96Mini & X96Q with h313](https://github.com/mzsmakr/ATVConfiguration/blob/main/X96Mini_X96Q_h313.md) by mizu
 1. TX3 Mini H313 Boxes, see pinned post in #atlas-support by sync
 1. T96D per [0senteyutn0](https://discord.com/channels/603592836046389259/965993320511844412/1095411671968776374) works with 64bit madrom for x96mini
+1. H96 Max by [Zaxos](https://discord.com/channels/603592836046389259/1128661242773520404/1131711406392221756)
 
 # General concept
 
