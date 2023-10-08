@@ -19,6 +19,7 @@ The second and likely cheaper option is using a USB A to barrel connector.  The 
 * [tx9s s912 - 5.5mm x 2.1mm](https://www.amazon.com/gp/product/B073SNC45F/)
 * [ihomelife s912 - 5.5mm x 2.1mm](https://www.amazon.com/gp/product/B073SNC45F/)
 * [rbox s912 - 5.5mm x 2.1mm](https://www.amazon.com/gp/product/B073SNC45F/)
+* [H96 Max - 5.5mm x 2.1mm](https://www.amazon.com/gp/product/B073SNC45F/)
 * Obscure/obsolete
   * [sammix r95s - 4mm x 1.7mm](https://www.amazon.com/dp/B07PN2B861)
   * [t95-s1 - 5.5mm x 2.1mm](https://www.amazon.com/gp/product/B073SNC45F/)
